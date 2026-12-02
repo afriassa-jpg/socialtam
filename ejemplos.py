@@ -12,6 +12,7 @@ from busqueda import distancias_desde
 from criticas import puentes
 from grafo import Grafo
 from solidez import arbol_mas_solido
+from sugerencias import sugerir_amigos
 from trie import normalizar
 
 MAX_FUENTES = 20    # fuentes que se prueban para el par «más sólida con más saltos» (cada una O((n+m) log n))
@@ -26,6 +27,7 @@ class Ejemplos:
     solida: tuple[int, int] | None = None           # cadena más sólida con más saltos que la más corta
     puente: tuple[int, int, int, int] | None = None  # (a, b, interacciones, separados)
     prefijo: str | None = None
+    sugerido: int | None = None                     # primera sugerencia del hub (demo de descartar)
     notas: dict[str, str] = field(default_factory=dict)
 
     def variables(self) -> dict[str, str]:
@@ -43,6 +45,8 @@ class Ejemplos:
             v["puente_a"], v["puente_b"] = map(str, self.puente[:2])
         if self.prefijo:
             v["prefijo"] = self.prefijo
+        if self.sugerido is not None:
+            v["sugerido"] = str(self.sugerido)
         return v
 
 
@@ -80,6 +84,7 @@ def elegir(g: Grafo) -> Ejemplos:
     - puente: el que más usuarios separa (criticas.puentes), O(n + m).
     - prefijo: 3 primeras letras normalizadas del menor id cuyo nombre empieza con
       letra acentuada (muestra que «osc» encuentra a «Óscar»); si no hay, del hub.
+    - sugerido: primera sugerencia del hub (para la demo de descartar), O(Σ grado de sus amigos).
     Tiempo O(MAX_FUENTES (n + m) log n); en grande, del orden de décimas de segundo.
     """
     e = Ejemplos()
@@ -103,4 +108,7 @@ def elegir(g: Grafo) -> Ejemplos:
                       if g.nombre(u)[:1].casefold() != normalizar(g.nombre(u))[:1]), None)
     base = acentuado if acentuado is not None else e.hub
     e.prefijo = normalizar(g.nombre(base))[:3] or None
+    sugerencias = sugerir_amigos(g, e.hub)
+    if sugerencias:
+        e.sugerido = sugerencias[0][0]
     return e
