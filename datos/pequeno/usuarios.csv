@@ -1,0 +1,31 @@
+id,nombre,carrera,semestre
+1,Javier Peña Moreno,Ingeniería en Negocios,9
+2,Gloria Campos Soto,Matemáticas Aplicadas,1
+3,Paula Fuentes Gómez,Actuaría,9
+4,Renata Martínez Cervantes,Computación,2
+5,Renata Díaz Luna,Relaciones Internacionales,2
+6,Eduardo Ibarra Gutiérrez,Administración,1
+7,Jorge Ortiz Soto,Ciencia Política,9
+8,Eduardo Jiménez Vargas,Actuaría,9
+9,Marco Castillo Martínez,Derecho,4
+10,Miguel López Salazar,Actuaría,6
+11,Óscar Gómez Medina,Ingeniería en Negocios,5
+12,Natalia Herrera Sánchez,Matemáticas Aplicadas,5
+13,Carlos Sánchez Mendoza,Ciencia de Datos,7
+14,Karla Ramírez Peña,Actuaría,8
+15,Elena Vargas Ramírez,Computación,7
+16,Adrián Vázquez Soto,Ciencia de Datos,8
+17,Elena Pérez Rivera,Administración,1
+18,Diego Pérez González,Contaduría,6
+19,Jorge Guerrero García,Computación,1
+20,Iván Salazar Rojas,Computación,3
+21,Fabián Cervantes Castro,Relaciones Internacionales,3
+22,Óscar Ortiz Flores,Matemáticas Aplicadas,9
+23,Paula Domínguez Domínguez,Ciencia Política,8
+24,Paulina Ortiz Romero,Relaciones Internacionales,1
+25,Gloria Castro Aguilar,Administración,5
+26,Andrés Gómez Reyes,Matemáticas Aplicadas,10
+27,Diego Luna Domínguez,Ingeniería en Negocios,3
+28,Santiago Herrera Flores,Ciencia Política,8
+29,Mónica Salazar Mendoza,Ciencia Política,8
+30,Rosa Medina Ávila,Ciencia Política,8
