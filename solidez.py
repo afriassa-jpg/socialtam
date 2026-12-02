@@ -35,17 +35,8 @@ def costo(w: int, K: float) -> float:
 def cadena_mas_solida(g: Grafo, a: int, b: int) -> tuple[float, list[int]] | None:
     """Cadena a → b que maximiza la solidez Π p(e); devuelve (solidez, ids) o None.
 
-    Dijkstra con heapq e inserción perezosa: heapq no tiene decrease-key, así
-    que al mejorar v se inserta una entrada nueva y las viejas se descartan al
-    sacarlas (están "obsoletas" si no coinciden con la mejor etiqueta de v).
-    Etiqueta de cada usuario: (costo, saltos, predecesor). Se compara en ese
-    orden: con igual solidez gana la cadena de menos saltos y luego el menor
-    predecesor. El heap guarda (costo, saltos, id). Así el resultado no depende
-    del orden de las filas del CSV ni del orden de iteración de los dicts.
-    Parada temprana: cuando b sale del heap su costo ya es definitivo.
-    Tiempo O((n + m) log n): cada amistad inserta a lo sumo una entrada
-    (≤ 2m entradas, log(2m) = O(log n)). Espacio O(n + m) por las entradas
-    perezosas.
+    Dijkstra (ver arbol_mas_solido) con parada temprana: cuando b sale del heap
+    su costo ya es definitivo. Tiempo O((n + m) log n), espacio O(n + m).
     La solidez devuelta se recalcula como producto sobre la cadena (no como
     exp(−costo)) para que coincida exactamente con Π p(e).
     Casos borde: a == b → (1.0, [a]); componentes distintas o aislado → None
@@ -55,8 +46,35 @@ def cadena_mas_solida(g: Grafo, a: int, b: int) -> tuple[float, list[int]] | Non
     g.validar_id(b)
     if a == b:
         return 1.0, [a]
+    etiqueta = arbol_mas_solido(g, a, b)
+    if b not in etiqueta:
+        return None                         # b no es alcanzable desde a
+    cadena = [b]
+    while cadena[-1] != a:
+        cadena.append(etiqueta[cadena[-1]][2])
+    cadena.reverse()
+    return solidez_de(g, cadena), cadena
+
+
+def arbol_mas_solido(g: Grafo, a: int, b: int | None = None) -> dict[int, tuple[float, int, int]]:
+    """Dijkstra desde a sobre costos −ln p(e): etiqueta[v] = (costo, saltos, predecesor).
+
+    Heapq con inserción perezosa: heapq no tiene decrease-key, así que al
+    mejorar v se inserta una entrada nueva y las viejas se descartan al sacarlas
+    (están "obsoletas" si no coinciden con la mejor etiqueta de v). Las
+    etiquetas se comparan como tuplas: con igual solidez gana la cadena de menos
+    saltos y luego el menor predecesor; el heap guarda (costo, saltos, id). Así
+    el resultado no depende del orden de las filas ni del orden de los dicts.
+    Con b, se detiene cuando b sale del heap (su etiqueta ya es definitiva);
+    sin b, calcula el árbol completo de cadenas más sólidas desde a (lo usa el
+    comando ejemplos). Las etiquetas de vértices no cerrados (solo posibles con
+    parada temprana) pueden no ser definitivas; las de b y su cadena sí.
+    Tiempo O((n + m) log n): cada amistad inserta a lo sumo una entrada
+    (≤ 2m entradas, log(2m) = O(log n)). Espacio O(n + m).
+    Precondición: a existe (lo valida quien llama).
+    """
     K = g.K
-    etiqueta: dict[int, tuple[float, int, int]] = {a: (0.0, 0, a)}   # v → (costo, saltos, predecesor)
+    etiqueta: dict[int, tuple[float, int, int]] = {a: (0.0, 0, a)}
     cerrado: set[int] = set()
     heap: list[tuple[float, int, int]] = [(0.0, 0, a)]
     while heap:
@@ -73,13 +91,7 @@ def cadena_mas_solida(g: Grafo, a: int, b: int) -> tuple[float, list[int]] | Non
             if v not in etiqueta or nueva < etiqueta[v]:
                 etiqueta[v] = nueva
                 heapq.heappush(heap, nueva[:2] + (v,))
-    else:
-        return None                         # el heap se vació sin sacar a b
-    cadena = [b]
-    while cadena[-1] != a:
-        cadena.append(etiqueta[cadena[-1]][2])
-    cadena.reverse()
-    return solidez_de(g, cadena), cadena
+    return etiqueta
 
 
 def solidez_de(g: Grafo, cadena: list[int]) -> float:

@@ -1,0 +1,59 @@
+# Demo de SocialTAM (4 min). Funciona con cualquier conjunto: «ejemplos» elige
+# los ids del conjunto cargado y los guarda como $variables.
+# Windows: py -3 socialtam.py <carpeta> --script demo.txt
+ejemplos
+info $hub
+info $aislado
+
+# 3.1 Grados de separación. Borde: componentes distintas y a == b
+separacion $solida_a $solida_b
+separacion $sep_a $sep_b
+separacion $hub $hub
+
+# 3.1 Usuarios a ≤ k saltos. Borde: aislado y k = 0
+ksaltos $puente_b 2
+ksaltos $aislado 3
+ksaltos $hub 0
+
+# 3.2 Cadena más sólida: aquí tiene más saltos que la más corta. Borde: sin camino
+solida $solida_a $solida_b -v
+solida $sep_a $sep_b
+
+# 3.3 Red troncal: un árbol por componente (el aislado es un árbol sin amistades)
+troncal --archivo troncal_demo.csv
+
+# 3.4 Sugerencias. Borde: un aislado no tiene amigos de amigos
+sugerir $hub 5
+sugerir $aislado
+
+# 3.5 Búsqueda por prefijo: sin acentos ni mayúsculas. Borde: prefijo sin resultados
+buscar $prefijo
+buscar zzzz
+
+# 3.6 Ranking. Borde: k = 0
+ranking 5
+ranking 0
+
+# Actualizar la red: agregar y eliminar se reflejan de inmediato en ranking y separación
+agregar $hub $aislado 50
+ranking 1
+separacion $aislado $solida_b
+eliminar $hub $aislado
+ranking 1
+eliminar $puente_a $puente_b
+separacion $puente_a $puente_b
+agregar $puente_a $puente_b 0
+separacion $puente_a $puente_b
+
+# Bordes de actualizar: autoamistad, ya son amigos, no son amigos, id inexistente, interacciones inválidas
+agregar $hub $hub 3
+agregar $puente_a $puente_b 7
+eliminar $sep_a $sep_b
+agregar $hub 99999999 3
+agregar $hub $aislado -4
+
+# Entradas inválidas: mensaje, nunca traceback
+separacion uno dos
+ranking
+volar 1 2
+salir

@@ -29,9 +29,29 @@ En Linux y macOS también funciona `python socialtam.py datos/grande < demo.txt`
     ranking k             los k usuarios con más amigos como (id, número_de_amigos); empate: menor id
     agregar a b interacciones   agrega la amistad y actualiza el ranking en la misma operación
     eliminar a b          elimina la amistad y actualiza el ranking
-    ayuda | salir
+    info u                nombre, carrera, semestre y amigos (id, interacciones) de u
+    ejemplos              elige del conjunto cargado: el usuario de mayor grado, un aislado, un par en
+                          componentes distintas, un par cuya cadena más sólida tiene más saltos que la
+                          más corta, el puente que más usuarios separa y un prefijo con acento
+    ayuda | salir         (# inicia un comentario; los comandos aceptan acentos: «separación»)
 
-Estado: fases 1 a 4. La consola completa llega en la fase 5.
+Ninguna entrada inválida muestra un traceback: cada comando responde con `Error: ...` y la consola sigue.
+
+### `ejemplos` y `$variables`: la demo con cualquier conjunto
+
+`ejemplos` guarda cada elección como variable: `$hub`, `$aislado`, `$sep_a $sep_b`, `$solida_a $solida_b`,
+`$puente_a $puente_b` y `$prefijo`. Cualquier comando puede usarlas (`solida $solida_a $solida_b -v`), así
+`demo.txt` no depende de los ids de un conjunto. Al leer de un archivo, el eco muestra el comando ya
+sustituido: `> separacion $sep_a $sep_b   [separacion 1 341]`. Si el conjunto no tiene ese caso (por
+ejemplo, ningún aislado), el comando que la usa responde con un error claro y la demo continúa.
+
+## Demo
+
+`demo.txt` cubre las 8 operaciones con un caso borde cada una, `info`, `ejemplos`, agregar y eliminar
+(incluido quitar un puente y volver a ponerlo) y entradas inválidas. Escribe `troncal_demo.csv` en el
+directorio actual. Con el conjunto sorpresa en otra carpeta (Windows, desde la carpeta del repositorio):
+
+    py -3 socialtam.py "C:\ruta\a\sorpresa" --script demo.txt
 
 ## Windows (terminal de VS Code)
 
@@ -81,6 +101,9 @@ Los tests usan `datos/pequeno` y `datos/grande`; otra ubicación se indica con l
 | `skiplist.py` | Skip List propia con la misma interfaz que el AVL (O(log n) esperado), para comparar tiempos |
 | `ranking.py` | 3.6: claves (−grado, id) en el AVL; un cambio de grado borra y reinserta, O(log n) |
 | `analisis/pares_reporte.py` | Genera los pares de pequeño del reporte (producto contra cuello de botella contra menos saltos) en `resultados/` |
-| `socialtam.py` | Punto de entrada, consola de comandos, `--script` y configuración UTF-8 |
+| `criticas.py` | Puentes con Tarjan iterativo (low-link), O(n + m), y cuántos usuarios separa cada uno; lo usa `ejemplos` |
+| `ejemplos.py` | Comando `ejemplos`: elige casos del conjunto cargado (BFS y Dijkstra completos desde pocas fuentes, puentes) |
+| `socialtam.py` | Punto de entrada, consola de comandos, `$variables`, `--script` y configuración UTF-8 |
+| `demo.txt` | Guion de la demo; funciona con cualquier conjunto gracias a `ejemplos` |
 | `tests/` | `python -m unittest`: hechos verificados de los datos, conjunto sintético, oráculos de fuerza bruta |
 | `datos/` | Conjuntos `pequeno` (30 usuarios) y `grande` (3000 usuarios) |
