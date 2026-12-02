@@ -16,9 +16,13 @@ Después del resumen abre una consola que lee comandos (también de un archivo: 
     separacion a b        saltos de amistad entre a y b, o "sin camino"
     ksaltos u k           conteo y lista ascendente de usuarios a k saltos o menos de u (sin u)
     sugerir u [limite]    pares (id, amigos_en_comun); limite solo recorta lo que se muestra
+    solida a b [-v]       cadena de máxima solidez Π p(e) con 4 decimales y sus ids, o "sin camino";
+                          -v muestra cada salto con nombres, interacciones y p(e)
+    troncal [--archivo ruta]  bosque de peso máximo: peso total, amistades, árboles y lista (a, b, interacciones);
+                          en pantalla se muestran 30, --archivo guarda la lista completa en CSV
     ayuda | salir
 
-Estado: fases 1 y 2. La consola completa llega en la fase 5.
+Estado: fases 1, 2 y 3. La consola completa llega en la fase 5.
 
 ## Tests
 
@@ -34,6 +38,9 @@ Los tests usan `datos/pequeno` y `datos/grande`; otra ubicación se indica con l
 | `grafo.py` | Clase `Grafo`: adyacencia `dict[int, dict[int, int]]`, `agregar_amistad`, `eliminar_amistad`, componentes, resumen, K fijo |
 | `busqueda.py` | 3.1: BFS con parada temprana (separación) y BFS con límite de profundidad (k saltos), O(n + m) |
 | `sugerencias.py` | 3.4: contador hash sobre amigos de amigos, O(Σ grado(v) + c log c) |
+| `solidez.py` | 3.2: p(e) = (w+1)/(w+1+K), Dijkstra con costos −ln p(e) y heapq perezoso, O((n + m) log n) |
+| `troncal.py` | 3.3: Prim con clave −w reiniciado por componente (bosque de peso máximo), O(m log m) |
+| `analisis/pares_reporte.py` | Genera los pares de pequeño del reporte: producto contra cuello de botella contra menos saltos |
 | `socialtam.py` | Punto de entrada y consola de comandos |
 | `tests/` | `python -m unittest`: hechos verificados de los datos, conjunto sintético, oráculos de fuerza bruta |
 | `datos/` | Conjuntos `pequeno` (30 usuarios) y `grande` (3000 usuarios) |
