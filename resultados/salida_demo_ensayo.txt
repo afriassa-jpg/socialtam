@@ -1,0 +1,239 @@
+# Generado por presentacion/generar_presentacion.py: socialtam.py sorpresa_ensayo --script demo.txt, corrido desde otro directorio con una copia renombrada de datos/grande
+Usuarios: 3,000   Amistades: 19,345
+Componentes: 3 (mayores: 2987, 12, 1)
+Aislados: 1 (1064)
+Amistades con 0 interacciones: 387
+Grado máximo: 240 (id 2666)   Grado mediano: 12
+K = max(1, mediana de interacciones) = 19
+Advertencias: ninguna
+Tiempo de carga: 86.1 ms
+# Demo de SocialTAM (4 min). Funciona con cualquier conjunto: «ejemplos» elige
+# los ids del conjunto cargado y los guarda como $variables.
+# Windows: py -3 socialtam.py <carpeta> --script demo.txt
+> ejemplos
+Ejemplos del conjunto cargado (variable → valor):
+  $hub = 2666: mayor número de amigos (240), Sebastián López Juárez
+  $aislado = 1064: sin amigos, Adrián Rivera Ortiz
+  $sep_a $sep_b = 1 341: componentes distintas
+  $solida_a $solida_b = 2666 714: 1 salto como mínimo, 4 saltos por la cadena más sólida
+  $puente_a $puente_b = 630 1376: amistad puente con 18 interacciones; eliminarla separa a 150 usuarios
+  $prefijo = osc: prefijo para buscar
+  $sugerido = 52: primera sugerencia para $hub
+> info $hub   [info 2666]
+Usuario 2666: Sebastián López Juárez
+  Carrera: Ingeniería en Negocios   Semestre: 4
+  Amigos: 240
+  (id, interacciones): [(6, 21), (14, 13), (16, 16), (32, 14), (50, 19), (69, 41), (76, 10), (81, 16), (85, 35), (105, 3), (110, 14), (113, 32), (120, 18), (126, 7), (130, 14), (146, 9), (200, 0), (225, 27), (230, 21), (270, 26)] … 20 de 240
+> info $aislado   [info 1064]
+Usuario 1064: Adrián Rivera Ortiz
+  Carrera: Ciencia de Datos   Semestre: 3
+  Amigos: 0 (aislado)
+
+# 3.1 Grados de separación. Borde: componentes distintas y a == b
+> separacion $solida_a $solida_b   [separacion 2666 714]
+Grados de separación entre 2666 y 714: 1
+> separacion $sep_a $sep_b   [separacion 1 341]
+Grados de separación entre 1 y 341: sin camino
+> separacion $hub $hub   [separacion 2666 2666]
+Grados de separación entre 2666 y 2666: 0
+
+# 3.1 Usuarios a ≤ k saltos. Borde: aislado y k = 0
+> ksaltos $puente_b 2   [ksaltos 1376 2]
+Usuarios a 2 saltos o menos de 1376: 15
+[18, 274, 284, 603, 630, 734, 1067, 1660, 1704, 1817, 1972, 2404, 2408, 2575, 2862]
+> ksaltos $aislado 3   [ksaltos 1064 3]
+Usuarios a 3 saltos o menos de 1064: 0
+[]
+> ksaltos $hub 0   [ksaltos 2666 0]
+Usuarios a 0 saltos o menos de 2666: 0
+[]
+
+# 3.2 Cadena más sólida: aquí tiene más saltos que la más corta. Borde: sin camino
+> solida $solida_a $solida_b -v   [solida 2666 714 -v]
+Cadena más sólida entre 2666 y 714: solidez 0.3332, 4 saltos
+[2666, 1206, 555, 2235, 714]
+  2666 Sebastián López Juárez → 1206 Tomás Jiménez Medina: 60 interacciones, p = 0.7625
+  1206 Tomás Jiménez Medina → 555 Héctor Pérez Martínez: 79 interacciones, p = 0.8081
+  555 Héctor Pérez Martínez → 2235 Paula Gómez Ávila: 101 interacciones, p = 0.8430
+  2235 Paula Gómez Ávila → 714 Karla Moreno Pérez: 33 interacciones, p = 0.6415
+> solida $sep_a $sep_b   [solida 1 341]
+Cadena más sólida entre 1 y 341: sin camino
+
+# 3.3 Red troncal: un árbol por componente (el aislado es un árbol sin amistades)
+> troncal --archivo troncal_demo.csv
+Red troncal: peso total 172,175, 2,997 amistades, 3 árboles
+(a, b, interacciones):
+(1, 228, 46)
+(2, 401, 48)
+(2, 1109, 54)
+(2, 2061, 53)
+(3, 2086, 73)
+(4, 1405, 71)
+(4, 1560, 78)
+(5, 1774, 29)
+(6, 81, 52)
+(6, 679, 65)
+(7, 154, 135)
+(7, 635, 95)
+(8, 855, 10)
+(8, 953, 3)
+(9, 1173, 18)
+(10, 132, 90)
+(11, 445, 31)
+(11, 1073, 16)
+(11, 1106, 98)
+(11, 1526, 68)
+(11, 2053, 44)
+(12, 1341, 108)
+(13, 195, 109)
+(13, 1377, 50)
+(13, 1686, 53)
+(14, 1952, 57)
+(15, 483, 52)
+(15, 2516, 50)
+(15, 2734, 68)
+(16, 1971, 43)
+… se muestran 30 de 2,997; usa «troncal --archivo ruta» para guardar la lista completa
+Lista completa guardada en troncal_demo.csv
+
+# 3.4 Sugerencias. Borde: un aislado no tiene amigos de amigos
+> sugerir $hub 5   [sugerir 2666 5]
+Sugerencias para 2666, como (id, amigos_en_comun): 382 (se muestran 5)
+[(52, 16), (1744, 14), (2235, 14), (880, 13), (1653, 13)]
+> sugerir $aislado   [sugerir 1064]
+Sugerencias para 1064, como (id, amigos_en_comun): 0
+[]
+
+# 3.5 Búsqueda por prefijo: sin acentos ni mayúsculas. Borde: prefijo sin resultados
+> buscar $prefijo   [buscar osc]
+Usuarios cuyo nombre empieza con «osc»: 41
+[22, 37, 63, 74, 112, 135, 444, 481, 490, 501, 615, 702, 818, 851, 870, 1034, 1161, 1426, 1480, 1492, 1515, 1526, 1635, 1766, 1819, 1996, 2154, 2166, 2246, 2270, 2280, 2286, 2332, 2358, 2368, 2413, 2421, 2474, 2527, 2627, 2892]
+  22 Óscar Mendoza Herrera
+  37 Óscar Torres Reyes
+  63 Óscar Pérez García
+  74 Óscar González Ruiz
+  112 Óscar Vargas Rivera
+  135 Óscar Morales Campos
+  444 Óscar González Guerrero
+  481 Óscar Herrera Fuentes
+  490 Óscar Gómez Aguilar
+  501 Óscar Álvarez Ruiz
+  … nombres de 10 de 41
+> buscar zzzz
+Usuarios cuyo nombre empieza con «zzzz»: 0
+[]
+
+# 3.6 Ranking. Borde: k = 0
+> ranking 5
+Top 5 por número de amigos, como (id, número_de_amigos): 5
+[(2666, 240), (1720, 231), (2279, 222), (635, 220), (2827, 220)]
+> ranking 0
+Top 0 por número de amigos, como (id, número_de_amigos): 0
+[]
+
+# Actualizar la red: agregar y eliminar se reflejan de inmediato en ranking y separación
+> agregar $hub $aislado 50   [agregar 2666 1064 50]
+Amistad 2666–1064 agregada con 50 interacciones; ahora 2666 tiene 241 amigos y 1064 tiene 1 amigo
+> ranking 1
+Top 1 por número de amigos, como (id, número_de_amigos): 1
+[(2666, 241)]
+> separacion $aislado $solida_b   [separacion 1064 714]
+Grados de separación entre 1064 y 714: 2
+> eliminar $hub $aislado   [eliminar 2666 1064]
+Amistad 2666–1064 eliminada (tenía 50 interacciones); ahora 2666 tiene 240 amigos y 1064 tiene 0 amigos
+> ranking 1
+Top 1 por número de amigos, como (id, número_de_amigos): 1
+[(2666, 240)]
+> eliminar $puente_a $puente_b   [eliminar 630 1376]
+Amistad 630–1376 eliminada (tenía 18 interacciones); ahora 630 tiene 12 amigos y 1376 tiene 1 amigo
+> separacion $puente_a $puente_b   [separacion 630 1376]
+Grados de separación entre 630 y 1376: sin camino
+> agregar $puente_a $puente_b 0   [agregar 630 1376 0]
+Amistad 630–1376 agregada con 0 interacciones; ahora 630 tiene 13 amigos y 1376 tiene 2 amigos
+> separacion $puente_a $puente_b   [separacion 630 1376]
+Grados de separación entre 630 y 1376: 1
+
+# Bordes de actualizar: autoamistad, ya son amigos, no son amigos, id inexistente, interacciones inválidas
+> agregar $hub $hub 3   [agregar 2666 2666 3]
+Error: un usuario no puede ser amigo de sí mismo
+> agregar $puente_a $puente_b 7   [agregar 630 1376 7]
+Error: 630 y 1376 ya son amigos
+> eliminar $sep_a $sep_b   [eliminar 1 341]
+Error: 1 y 341 no son amigos
+> agregar $hub 99999999 3   [agregar 2666 99999999 3]
+Error: no existe el usuario 99999999
+> agregar $hub $aislado -4   [agregar 2666 1064 -4]
+Error: las interacciones no pueden ser negativas
+
+# Extra: el temario aplicado a la red (≈ 15 s cada pieza; las salidas obligatorias no cambian)
+# 1. Aleatorizado: propagación de etiquetas, modularidad Q y estabilidad con 3 semillas
+> comunidades
+Comunidades (propagación de etiquetas, semilla 2026): 18 grupos de 5 o más usuarios; periferia: 100 usuarios
+Iteraciones: 8 (convergió)   Modularidad Q = 0.8748 (pesos w + 1)
+  tamaño  menor id  carrera dominante
+     355         1  Ingeniería Industrial (139 de 355, 39%)
+     355         2  Derecho (135 de 355, 38%)
+     355         3  Contaduría (131 de 355, 37%)
+     355         6  Administración (143 de 355, 40%)
+     355        10  Relaciones Internacionales (144 de 355, 41%)
+     354         7  Ingeniería Industrial (142 de 354, 40%)
+     354        17  Ingeniería en Negocios (134 de 354, 38%)
+     354        27  Ciencia de Datos (145 de 354, 41%)
+       9       353  Ciencia Política (2 de 9, 22%)
+       8       134  Derecho (2 de 8, 25%)
+       7       216  Actuaría (2 de 7, 29%)
+       7       295  Ciencia Política (2 de 7, 29%)
+       6        18  Computación (2 de 6, 33%)
+       6       144  Actuaría (2 de 6, 33%)
+       5       183  Actuaría (1 de 5, 20%)
+       5       305  Administración (1 de 5, 20%)
+       5       365  Contaduría (2 de 5, 40%)
+       5       953  Ciencia de Datos (2 de 5, 40%)
+Estabilidad con 3 semillas:
+  semilla 2026: 18 grupos, periferia 100, Q = 0.8748, 8 iteraciones
+  semilla 2027: 18 grupos, periferia 103, Q = 0.8748, 6 iteraciones
+  semilla 2028: 18 grupos, periferia 100, Q = 0.8748, 6 iteraciones
+  Rand ajustado 2026–2027: 1.0000
+  Rand ajustado 2026–2028: 1.0000
+  Rand ajustado 2027–2028: 1.0000
+# 2. DFS: puentes con usuarios separados (★ = une comunidades) y puntos de articulación, Tarjan iterativo
+> criticas 5
+Amistades críticas (puentes): 157; 41 unen comunidades distintas (★)
+(a, b, interacciones, usuarios que quedarían separados), de más a menos separados:
+  ★ (630, 1376, 0, 150)
+    (18, 1376, 14, 149)
+    (18, 2575, 10, 148)
+    (2110, 2575, 10, 147)
+  ★ (2057, 2110, 4, 144)
+  … se muestran 5 de 157
+Usuarios críticos (puntos de articulación): 111, como (id, piezas en que queda su componente sin él):
+[(302, 4), (479, 4), (561, 4), (1311, 4), (1516, 4)] … 5 de 111
+# 3. Probabilístico: $hub descarta su primera sugerencia (Bloom Filter); sugerir no cambia, sugerir_nuevas la omite
+> descartar $hub $sugerido   [descartar 2666 52]
+2666 descartó la sugerencia 52: sugerir_nuevas 2666 ya no la mostrará
+Bloom: 1 descartes, m = 1,437,759 bits (176 KB), k = 7, falsos positivos esperados ≈ 6.48e-38
+> sugerir $hub 3   [sugerir 2666 3]
+Sugerencias para 2666, como (id, amigos_en_comun): 382 (se muestran 3)
+[(52, 16), (1744, 14), (2235, 14)]
+> sugerir_nuevas $hub 3   [sugerir_nuevas 2666 3]
+Sugerencias nuevas para 2666 (sin descartadas), como (id, amigos_en_comun): 381 (se muestran 3)
+[(1744, 14), (2235, 14), (880, 13)]
+> descartar $hub $sugerido   [descartar 2666 52]
+52 ya figuraba como descartada para 2666 (o es un falso positivo del filtro)
+Bloom: 1 descartes, m = 1,437,759 bits (176 KB), k = 7, falsos positivos esperados ≈ 6.48e-38
+# 4. Programación dinámica: cadenas mínimas distintas; a 2 saltos son los amigos en común
+> separacion $hub $sugerido -v   [separacion 2666 52 -v]
+Grados de separación entre 2666 y 52: 2
+Cadenas mínimas distintas (de 2 saltos): 16
+> separacion $hub $puente_b -v   [separacion 2666 1376 -v]
+Grados de separación entre 2666 y 1376: 7
+Cadenas mínimas distintas (de 7 saltos): 30
+
+# Entradas inválidas: mensaje, nunca traceback
+> separacion uno dos
+Error: a debe ser un entero, no 'uno'
+> ranking
+Error: uso: ranking k
+> volar 1 2
+Comando desconocido: volar. Escribe «ayuda».
+> salir

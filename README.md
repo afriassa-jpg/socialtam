@@ -117,6 +117,19 @@ detiene en lugar de inventar un valor. Al final cuenta las páginas del PDF y re
 LibreOffice, abre el .docx en Word y guárdalo como PDF. Usa Calibri (LibreOffice la sustituye por Carlito,
 con las mismas medidas), así que el número de páginas coincide en Word.
 
+## Presentación (`presentacion/`)
+
+    python presentacion/generar_presentacion.py    # ≈ 2 s
+
+Corre `demo.txt` con una copia renombrada de `datos/grande` desde otro directorio (falla si hay un traceback;
+la salida queda en `resultados/salida_demo_ensayo.txt`) y escribe, sin números a mano:
+`presentacion/diapositivas.pptx` (portada y 3 diapositivas de diseño con notas del orador),
+`presentacion/guion_demo.md` (10 minutos, comandos exactos de PowerShell) y `presentacion/banco_preguntas.md`.
+El texto se edita en `presentacion/plantillas/`; los números salen de `resultados/` y de los datos
+(`presentacion/datos_presentacion.py`). Necesita `pip install python-pptx`. En Windows:
+
+    py -3 presentacion\generar_presentacion.py
+
 ## Medición de tiempos (`bench.py`)
 
     python bench.py datos/grande        # ≈ 25 s; escribe resultados/tiempos.md y resultados/tiempos.csv
@@ -163,6 +176,7 @@ Los tests usan `datos/pequeno` y `datos/grande`; otra ubicación se indica con l
 | `analisis/extra_reporte.py` | Genera los resultados del extra para el reporte en `resultados/extra_<conjunto>.md` |
 | `ejemplos.py` | Comando `ejemplos`: elige casos del conjunto cargado (BFS y Dijkstra completos desde pocas fuentes, puentes) |
 | `reporte/generar_reporte.py` | Genera el reporte técnico (.docx y .pdf) desde `resultados/`, sin números escritos a mano |
+| `presentacion/` | Diapositivas, guion de la demo y banco de preguntas, generados desde `resultados/` |
 | `bench.py` | Medición: operaciones, alternativas, escalamiento y experimento de K → `resultados/tiempos.md` y `.csv` |
 | `socialtam.py` | Punto de entrada, consola de comandos, `$variables`, `--script` y configuración UTF-8 |
 | `demo.txt` | Guion de la demo; funciona con cualquier conjunto gracias a `ejemplos` |
