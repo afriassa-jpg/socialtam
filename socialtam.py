@@ -1,14 +1,15 @@
-"""Punto de entrada: python socialtam.py <carpeta>
+"""Punto de entrada: python socialtam.py <carpeta> [--script archivo]
 
-Carga la red, imprime el resumen y abre una REPL que lee comandos de stdin
-(funciona también con `python socialtam.py <carpeta> < demo.txt`).
-Fases 2 y 3: separacion, ksaltos, sugerir, solida, troncal. La REPL completa llega en la fase 5.
+Carga la red, imprime el resumen y abre una REPL que lee comandos de stdin, o del
+archivo de --script (UTF-8, con o sin BOM). Entrada y salida se configuran en
+UTF-8 para que los acentos funcionen igual en Windows que en Linux.
+Fases 2 a 4: separacion, ksaltos, sugerir, solida, troncal, buscar, ranking,
+agregar, eliminar. La REPL completa llega en la fase 5.
 """
 from __future__ import annotations
 
 import sys
-
-from typing import Callable
+from typing import Callable, Iterable
 
 from busqueda import grados_separacion, usuarios_a_k_saltos
 from carga import ErrorCarga
@@ -124,12 +125,62 @@ def cmd_troncal(g: Grafo, args: list[str]) -> str:
     return "\n".join(lineas)
 
 
+MOSTRAR_NOMBRES = 10    # buscar imprime todos los ids y los nombres de los primeros
+
+
+def cmd_buscar(g: Grafo, args: list[str]) -> str:
+    if not args:
+        raise ValueError("uso: buscar texto")
+    texto = " ".join(args)
+    ids = g.trie.buscar(texto)
+    lineas = [f"Usuarios cuyo nombre empieza con «{texto}»: {len(ids)}", str(ids)]
+    lineas += [f"  {u} {g.nombre(u)}" for u in ids[:MOSTRAR_NOMBRES]]
+    if len(ids) > MOSTRAR_NOMBRES:
+        lineas.append(f"  … nombres de {MOSTRAR_NOMBRES} de {len(ids)}")
+    return "\n".join(lineas)
+
+
+def cmd_ranking(g: Grafo, args: list[str]) -> str:
+    _args(args, 1, 1, "ranking k")
+    k = _entero(args[0], "k")
+    pares = g.ranking.top(k)
+    return f"Top {k} por número de amigos, como (id, número_de_amigos): {len(pares)}\n{pares}"
+
+
+def _amigos(g: Grafo, u: int) -> str:
+    d = g.grado(u)
+    return f"{u} tiene {d} amigo{'' if d == 1 else 's'}"
+
+
+def _grados(g: Grafo, a: int, b: int) -> str:
+    return f"ahora {_amigos(g, a)} y {_amigos(g, b)}"
+
+
+def cmd_agregar(g: Grafo, args: list[str]) -> str:
+    _args(args, 3, 3, "agregar a b interacciones")
+    a, b = _entero(args[0], "a"), _entero(args[1], "b")
+    w = _entero(args[2], "interacciones")
+    g.agregar_amistad(a, b, w)
+    return f"Amistad {a}–{b} agregada con {w} interacciones; {_grados(g, a, b)}"
+
+
+def cmd_eliminar(g: Grafo, args: list[str]) -> str:
+    _args(args, 2, 2, "eliminar a b")
+    a, b = _entero(args[0], "a"), _entero(args[1], "b")
+    w = g.eliminar_amistad(a, b)
+    return f"Amistad {a}–{b} eliminada (tenía {w} interacciones); {_grados(g, a, b)}"
+
+
 AYUDA = """Comandos:
   separacion a b        saltos de amistad entre a y b, o "sin camino"
   ksaltos u k           usuarios a k saltos o menos de u (sin incluir a u)
   sugerir u [limite]    amigos de amigos de u, por amigos en común (limite solo recorta lo mostrado)
   solida a b [-v]       cadena de máxima solidez Π p(e); -v muestra cada salto
   troncal [--archivo ruta]  bosque de peso máximo; --archivo guarda la lista en CSV
+  buscar texto          ids cuyo nombre completo empieza con texto (sin importar mayúsculas ni acentos)
+  ranking k             los k usuarios con más amigos, como (id, número_de_amigos)
+  agregar a b interacciones   agrega la amistad a–b (actualiza grafo y ranking)
+  eliminar a b          elimina la amistad a–b (actualiza grafo y ranking)
   ayuda                 esta lista
   salir                 termina"""
 
@@ -139,6 +190,10 @@ COMANDOS: dict[str, Callable[[Grafo, list[str]], str]] = {
     "sugerir": cmd_sugerir,
     "solida": cmd_solida,
     "troncal": cmd_troncal,
+    "buscar": cmd_buscar,
+    "ranking": cmd_ranking,
+    "agregar": cmd_agregar,
+    "eliminar": cmd_eliminar,
 }
 
 
@@ -165,21 +220,33 @@ def ejecutar(g: Grafo, linea: str) -> str | None:
         return f"Error inesperado ({type(e).__name__}): {e}"
 
 
-def repl(g: Grafo) -> None:
-    """Lee comandos de stdin hasta «salir» o fin de archivo."""
-    interactivo = sys.stdin.isatty()
-    if interactivo:
-        print("\nEscribe «ayuda» para ver los comandos.")
+def _lineas_stdin() -> Iterable[str]:
+    """Líneas de la consola con prompt «> »; termina en fin de archivo o Ctrl+C."""
     while True:
         try:
-            linea = input("> " if interactivo else "")
-        except EOFError:
-            break
-        except KeyboardInterrupt:
+            yield input("> ")
+        except (EOFError, KeyboardInterrupt):
             print()
-            break
+            return
+
+
+def repl(g: Grafo, lineas: Iterable[str] | None = None) -> None:
+    """Ejecuta comandos hasta «salir» o hasta que se acaben las líneas.
+
+    lineas = None: lee de stdin (con prompt si es una consola). Si las líneas
+    vienen de un archivo (--script o stdin redirigido) cada comando se imprime
+    con eco «> comando», para que la salida muestre qué se ejecutó.
+    """
+    interactivo = lineas is None and sys.stdin.isatty()
+    if interactivo:
+        print("\nEscribe «ayuda» para ver los comandos.")
+        lineas = _lineas_stdin()
+    elif lineas is None:
+        lineas = sys.stdin
+    for linea in lineas:
+        linea = linea.rstrip("\r\n")
         if not interactivo and linea.strip():
-            print(f"> {linea.strip()}")     # eco: con < demo.txt se ve qué se ejecutó
+            print(f"> {linea.strip()}")
         salida = ejecutar(g, linea)
         if salida is None:
             break
@@ -187,22 +254,70 @@ def repl(g: Grafo) -> None:
             print(salida)
 
 
-def main(argv: list[str]) -> int:
-    """Carga la carpeta de argv[1] e imprime el resumen. Devuelve el código de salida."""
-    if len(argv) != 2:
-        print("uso: python socialtam.py <carpeta con usuarios.csv y amistades.csv>")
-        return 1
+USO = "uso: python socialtam.py <carpeta con usuarios.csv y amistades.csv> [--script archivo]"
+
+
+def leer_script(ruta: str) -> list[str]:
+    """Líneas de un archivo de comandos en UTF-8 (tolera BOM y CRLF). ValueError si no se puede leer."""
     try:
-        g = Grafo.desde_carpeta(argv[1])
+        with open(ruta, encoding="utf-8-sig") as f:
+            return f.read().splitlines()
+    except UnicodeDecodeError:
+        raise ValueError(f"{ruta} no está codificado en UTF-8") from None
+    except OSError as e:
+        raise ValueError(f"no se pudo leer {ruta}: {e.strerror}") from None
+
+
+def main(argv: list[str]) -> int:
+    """python socialtam.py <carpeta> [--script archivo]. Devuelve el código de salida.
+
+    Código 1 (con mensaje, sin traceback) si los argumentos son incorrectos, si
+    falta un archivo o columna de datos o si el script no se puede leer.
+    """
+    args = argv[1:]
+    script = None
+    if "--script" in args:
+        i = args.index("--script")
+        if i + 1 >= len(args):
+            print(USO)
+            return 1
+        script = args[i + 1]
+        del args[i:i + 2]
+    if len(args) != 1:
+        print(USO)
+        return 1
+    lineas = None
+    if script is not None:
+        try:
+            lineas = leer_script(script)    # antes de cargar: un script ausente falla rápido
+        except ValueError as e:
+            print(f"Error en --script: {e}")
+            return 1
+    try:
+        g = Grafo.desde_carpeta(args[0])
     except ErrorCarga as e:
         print(f"Error al cargar: {e}")
         return 1
     print(texto_resumen(g))
-    repl(g)
+    repl(g, lineas)
     return 0
 
 
+def configurar_utf8() -> None:
+    """Entrada y salida en UTF-8, sin importar la página de códigos de la consola.
+
+    En Windows, Python usa cp1252 cuando la salida se redirige a un archivo o a
+    otro programa, y stdin redirigido también se decodifica con cp1252: «Óscar»
+    se leería mal. utf-8-sig en stdin además descarta un BOM al inicio (el Bloc
+    de notas lo agrega). errors="replace" en la salida: un carácter que la
+    terminal no pueda mostrar se reemplaza en vez de tumbar la demo.
+    """
+    if sys.stdin is not None:
+        sys.stdin.reconfigure(encoding="utf-8-sig", errors="replace")
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
+
 if __name__ == "__main__":
-    # En una consola de Windows (cp1252) un carácter no representable no debe tumbar la demo.
-    sys.stdout.reconfigure(errors="replace")
+    configurar_utf8()
     sys.exit(main(sys.argv))

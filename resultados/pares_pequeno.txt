@@ -1,0 +1,33 @@
+# Generado con: python analisis/pares_reporte.py datos/pequeno
+K = 20
+pares conectados: 328
+producto con más saltos que el camino más corto: 115
+producto, cuello y saltos con óptimos disjuntos: 62
+
+Más saltos (mayor diferencia):
+19 -> 29
+  producto  19-17-27-8-30-29  saltos=5 producto=0.0897 cuello=11 interacciones=[69, 34, 11, 34, 62]
+  cuello    19-17-27-8-30-29  saltos=5 producto=0.0897 cuello=11 interacciones=[69, 34, 11, 34, 62]
+  saltos    19-1-29  saltos=2 producto=0.0301 cuello=2 interacciones=[2, 5]
+1 -> 4
+  producto  1-28-2-17-4  saltos=4 producto=0.0885 cuello=6 interacciones=[57, 6, 41, 41]
+  cuello    1-14-10-30-8-27-17-4  saltos=7 producto=0.0262 cuello=11 interacciones=[33, 32, 36, 34, 11, 34, 41]
+  saltos    1-19-4  saltos=2 producto=0.0618 cuello=2 interacciones=[2, 17]
+3 -> 29
+  producto  3-10-30-29  saltos=3 producto=0.2737 cuello=24 interacciones=[24, 36, 62]
+  cuello    3-23-8-30-29  saltos=4 producto=0.1838 cuello=28 interacciones=[28, 35, 34, 62]
+  saltos    3-29  saltos=1 producto=0.2000 cuello=4 interacciones=[4]
+
+Tres criterios distintos:
+1 -> 4
+  producto  1-28-2-17-4  saltos=4 producto=0.0885 cuello=6 interacciones=[57, 6, 41, 41]
+  cuello    1-14-10-30-8-27-17-4  saltos=7 producto=0.0262 cuello=11 interacciones=[33, 32, 36, 34, 11, 34, 41]
+  saltos    1-19-4  saltos=2 producto=0.0618 cuello=2 interacciones=[2, 17]
+3 -> 29
+  producto  3-10-30-29  saltos=3 producto=0.2737 cuello=24 interacciones=[24, 36, 62]
+  cuello    3-23-8-30-29  saltos=4 producto=0.1838 cuello=28 interacciones=[28, 35, 34, 62]
+  saltos    3-29  saltos=1 producto=0.2000 cuello=4 interacciones=[4]
+4 -> 16
+  producto  4-17-2-28-1-16  saltos=5 producto=0.0706 cuello=6 interacciones=[41, 41, 6, 57, 78]
+  cuello    4-17-27-8-30-10-14-1-16  saltos=8 producto=0.0209 cuello=11 interacciones=[41, 34, 11, 34, 36, 32, 33, 78]
+  saltos    4-27-23-16  saltos=3 producto=0.0565 cuello=9 interacciones=[13, 9, 13]
