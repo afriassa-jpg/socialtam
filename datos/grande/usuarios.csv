@@ -1,0 +1,3001 @@
+id,nombre,carrera,semestre
+1,Renata Salazar Chávez,Computación,7
+2,Diego Ramírez Sánchez,Derecho,3
+3,Valeria Pacheco López,Ingeniería Industrial,3
+4,Alejandro Campos Díaz,Contaduría,3
+5,Mateo Torres Campos,Actuaría,10
+6,Mónica Castro Aguilar,Ciencia Política,4
+7,Marcela Cruz Salazar,Ingeniería Industrial,6
+8,Elena Moreno Ortiz,Contaduría,8
+9,Patricia Cruz Castillo,Contaduría,2
+10,Adrián Rodríguez Ruiz,Relaciones Internacionales,9
+11,Tomás Peña Luna,Ingeniería Industrial,8
+12,Patricia Navarro Fuentes,Ingeniería Industrial,6
+13,Valeria Juárez Herrera,Matemáticas Aplicadas,6
+14,Raúl Salazar Medina,Ciencia Política,6
+15,Fernanda Peña Juárez,Relaciones Internacionales,5
+16,Valeria González Torres,Administración,6
+17,Daniela Pérez Cervantes,Ingeniería en Negocios,4
+18,Mónica Fuentes Aguilar,Derecho,8
+19,Julia Romero Fuentes,Contaduría,6
+20,Pablo Fuentes Ruiz,Computación,4
+21,Julia García Gómez,Contaduría,6
+22,Óscar Mendoza Herrera,Ingeniería en Negocios,6
+23,Diana Sánchez Hernández,Actuaría,3
+24,Alma Moreno Campos,Ingeniería Industrial,6
+25,Raúl Flores Castillo,Economía,6
+26,Alma Soto Rojas,Ingeniería Industrial,6
+27,Rodrigo Vargas Reyes,Contaduría,4
+28,Natalia Jiménez Pacheco,Ingeniería en Negocios,9
+29,Claudia Peña García,Ingeniería en Negocios,7
+30,Daniel Martínez Ruiz,Derecho,5
+31,Silvia Soto Reyes,Ingeniería en Negocios,7
+32,Julia Domínguez Castillo,Ciencia Política,3
+33,Gabriel Navarro Soto,Ciencia de Datos,1
+34,Daniela Fuentes García,Derecho,9
+35,Víctor Cruz López,Ingeniería en Negocios,5
+36,Mateo Domínguez Herrera,Ciencia de Datos,3
+37,Óscar Torres Reyes,Ingeniería en Negocios,5
+38,Marco Ramírez Aguilar,Ingeniería en Negocios,7
+39,Gloria Gómez Ruiz,Economía,6
+40,Diana Rojas Rojas,Computación,3
+41,Patricia Salazar Pérez,Computación,4
+42,Camila Domínguez Chávez,Ingeniería en Negocios,4
+43,Rodrigo Romero Ramírez,Ciencia de Datos,2
+44,Sebastián Romero García,Derecho,4
+45,Mariana Martínez García,Matemáticas Aplicadas,7
+46,Adrián González Domínguez,Ciencia de Datos,2
+47,Leonardo Rodríguez Guerrero,Ingeniería Industrial,6
+48,Tomás Gómez López,Ingeniería en Negocios,5
+49,Paulina Gutiérrez Luna,Ingeniería Industrial,4
+50,Jorge Medina Ibarra,Ciencia Política,2
+51,Ricardo Torres García,Actuaría,10
+52,Mateo Guerrero Guerrero,Ciencia Política,6
+53,Ximena Torres Ávila,Contaduría,2
+54,Camila Fuentes Vargas,Economía,6
+55,Leonardo Torres Salazar,Administración,2
+56,Natalia Rodríguez Mendoza,Derecho,4
+57,Mariana Navarro Sánchez,Contaduría,4
+58,Gabriel Castillo Hernández,Economía,7
+59,Joaquín Hernández García,Ingeniería en Negocios,5
+60,Bárbara Luna Gutiérrez,Administración,5
+61,Alma Castro Mendoza,Contaduría,3
+62,Daniel Pacheco Ibarra,Relaciones Internacionales,3
+63,Óscar Pérez García,Computación,4
+64,Raúl Martínez Salazar,Ciencia de Datos,1
+65,Ricardo Soto Jiménez,Contaduría,3
+66,Iván Martínez Díaz,Economía,6
+67,Gloria Rojas Ruiz,Ingeniería en Negocios,7
+68,Ximena Pacheco Soto,Relaciones Internacionales,7
+69,Luisa Castillo Ibarra,Ciencia Política,3
+70,Leonardo Rivera Peña,Ciencia de Datos,4
+71,Isabel Salazar Castro,Ciencia Política,8
+72,Regina Díaz Gómez,Derecho,5
+73,Emilio Aguilar Herrera,Ingeniería Industrial,8
+74,Óscar González Ruiz,Economía,6
+75,Alejandro Álvarez Campos,Ingeniería en Negocios,7
+76,Mónica Domínguez García,Ciencia Política,7
+77,Pablo Martínez Romero,Derecho,7
+78,Regina Rodríguez López,Derecho,3
+79,Diana Rodríguez Ruiz,Actuaría,4
+80,Claudia García Fuentes,Ingeniería en Negocios,3
+81,Pablo Ortiz Campos,Ciencia Política,4
+82,Mariana García Herrera,Ciencia de Datos,5
+83,Daniel Ortiz Cruz,Ingeniería Industrial,7
+84,Eduardo Ruiz Navarro,Matemáticas Aplicadas,5
+85,Gloria Fuentes Rivera,Ciencia Política,5
+86,Jorge Medina Jiménez,Economía,10
+87,Karla Herrera Ramírez,Contaduría,5
+88,Alejandro Campos Álvarez,Ingeniería en Negocios,5
+89,Rosa Álvarez Álvarez,Relaciones Internacionales,6
+90,Tomás Castro Reyes,Computación,4
+91,Camila Ortiz Fuentes,Economía,8
+92,Eduardo Sánchez Cervantes,Administración,4
+93,Ana Jiménez Fuentes,Computación,4
+94,Ricardo Pacheco Gutiérrez,Actuaría,1
+95,Joaquín Pacheco Domínguez,Ingeniería Industrial,7
+96,Alma Álvarez Peña,Economía,4
+97,Paula Navarro Luna,Economía,6
+98,Luisa Domínguez Cervantes,Ciencia de Datos,2
+99,Marcela Pacheco López,Relaciones Internacionales,4
+100,Joaquín Hernández Chávez,Ingeniería en Negocios,3
+101,Mariana Herrera Torres,Ingeniería Industrial,8
+102,Lucía Luna Luna,Ingeniería Industrial,8
+103,Fernanda Luna Herrera,Ingeniería Industrial,7
+104,Miguel Gómez Ávila,Matemáticas Aplicadas,5
+105,Raúl Reyes Hernández,Administración,2
+106,Julia Fuentes Aguilar,Matemáticas Aplicadas,7
+107,Mónica Vargas Álvarez,Actuaría,2
+108,Javier Domínguez Hernández,Ingeniería en Negocios,6
+109,Mateo Castro Romero,Derecho,3
+110,Alma Flores Ibarra,Ciencia Política,4
+111,Mónica Torres Pacheco,Derecho,3
+112,Óscar Vargas Rivera,Economía,7
+113,Luisa Chávez Álvarez,Administración,5
+114,Karla Aguilar Torres,Derecho,6
+115,Eduardo Medina Ibarra,Actuaría,3
+116,Ana Rivera Pacheco,Ingeniería en Negocios,3
+117,Emilio Soto López,Derecho,7
+118,Karla Chávez Flores,Economía,8
+119,Karla Navarro Álvarez,Matemáticas Aplicadas,9
+120,Adrián Soto Medina,Administración,2
+121,Alejandro Ávila Álvarez,Economía,6
+122,Joaquín Castro Juárez,Contaduría,5
+123,Isabel Castro Ramírez,Derecho,7
+124,Daniela Romero Mendoza,Administración,6
+125,Claudia Jiménez Hernández,Ciencia de Datos,4
+126,Raúl Juárez García,Ciencia Política,6
+127,Gabriel García Herrera,Economía,1
+128,Silvia Ruiz Moreno,Ingeniería en Negocios,5
+129,Patricia Rivera Díaz,Matemáticas Aplicadas,7
+130,Ricardo Juárez Mendoza,Ciencia Política,4
+131,Javier Hernández Gutiérrez,Ingeniería Industrial,6
+132,Ricardo Ibarra Cruz,Ingeniería en Negocios,6
+133,Gloria Rivera Guerrero,Actuaría,1
+134,Miguel Ramírez González,Ingeniería Industrial,6
+135,Óscar Morales Campos,Relaciones Internacionales,9
+136,Alma Morales Pacheco,Relaciones Internacionales,1
+137,Joaquín Pérez Campos,Contaduría,4
+138,Valeria Sánchez Vázquez,Economía,10
+139,Sebastián Hernández Fuentes,Economía,6
+140,Mariana Vázquez Luna,Derecho,3
+141,Gabriel Romero Pérez,Ciencia de Datos,4
+142,Ana Jiménez Ortiz,Ingeniería Industrial,8
+143,Víctor Torres Herrera,Relaciones Internacionales,1
+144,Gabriel Ruiz Álvarez,Actuaría,1
+145,Sofía Ortiz Reyes,Matemáticas Aplicadas,6
+146,Camila Gutiérrez Luna,Ciencia Política,6
+147,Paulina Martínez López,Ciencia Política,5
+148,Tomás Soto González,Matemáticas Aplicadas,8
+149,Joaquín Ibarra Vázquez,Ciencia de Datos,1
+150,Renata López Luna,Administración,1
+151,Ana Mendoza Navarro,Relaciones Internacionales,5
+152,Eduardo López Cruz,Computación,5
+153,Valeria Romero Aguilar,Ciencia Política,6
+154,Miguel Cervantes Castillo,Ingeniería Industrial,7
+155,Elena Juárez Peña,Derecho,5
+156,Valeria Gutiérrez Morales,Ingeniería Industrial,9
+157,Jorge Ávila Salazar,Ingeniería en Negocios,3
+158,Diego Díaz González,Derecho,7
+159,Rodrigo Morales Hernández,Matemáticas Aplicadas,7
+160,Isabel Juárez Mendoza,Matemáticas Aplicadas,9
+161,Elena Pacheco Pérez,Relaciones Internacionales,7
+162,Rosa Castillo Ibarra,Derecho,4
+163,Silvia Vázquez Castillo,Ciencia de Datos,6
+164,Isabel Mendoza Ruiz,Ciencia Política,6
+165,Alejandro García Ávila,Contaduría,9
+166,Víctor Castro Cervantes,Relaciones Internacionales,7
+167,Adrián Torres Rojas,Ingeniería en Negocios,5
+168,Ángel Soto Cruz,Contaduría,3
+169,Fabián Aguilar Campos,Economía,10
+170,Luisa Rivera Soto,Ciencia de Datos,2
+171,Daniela Vargas Peña,Ciencia de Datos,3
+172,Daniela Pacheco Rojas,Derecho,6
+173,Karla Moreno Martínez,Ingeniería en Negocios,6
+174,Miguel Guerrero Jiménez,Computación,2
+175,Alma Moreno Aguilar,Ingeniería Industrial,7
+176,Pablo Chávez Díaz,Relaciones Internacionales,9
+177,Valeria Castro Campos,Contaduría,8
+178,Héctor Pérez López,Economía,4
+179,Verónica Álvarez Hernández,Ingeniería en Negocios,6
+180,Natalia Cervantes Aguilar,Economía,1
+181,Ximena Castro Ávila,Relaciones Internacionales,9
+182,Elena Jiménez Castro,Relaciones Internacionales,8
+183,Paulina Hernández Vázquez,Contaduría,10
+184,Patricia Pacheco Herrera,Matemáticas Aplicadas,5
+185,Eduardo Pérez Jiménez,Computación,2
+186,Paulina Pacheco Rivera,Ciencia de Datos,4
+187,Karla Castro Vázquez,Ingeniería Industrial,6
+188,Paula Vargas Pacheco,Administración,3
+189,Sofía Domínguez Hernández,Ingeniería en Negocios,3
+190,Daniel Ortiz Pérez,Ciencia Política,3
+191,Leonardo Medina Vázquez,Ingeniería en Negocios,5
+192,Renata Vázquez Reyes,Economía,5
+193,Sofía Castillo Álvarez,Ingeniería Industrial,4
+194,Regina Romero Herrera,Matemáticas Aplicadas,5
+195,Emilio Peña Cervantes,Matemáticas Aplicadas,9
+196,Jorge Pérez Gómez,Matemáticas Aplicadas,5
+197,Paula Torres Flores,Actuaría,4
+198,Sofía Navarro Herrera,Economía,7
+199,Iván Gutiérrez Luna,Economía,8
+200,Daniel Martínez González,Administración,3
+201,Marcela Ruiz Gómez,Derecho,4
+202,Ana Guerrero Ortiz,Administración,6
+203,Joaquín Herrera Navarro,Ciencia de Datos,2
+204,Mariana González Mendoza,Ingeniería Industrial,7
+205,Fabián Soto Moreno,Ciencia Política,4
+206,Fernanda Domínguez Romero,Economía,6
+207,Jorge Gutiérrez Navarro,Ciencia de Datos,1
+208,Lucía Díaz Campos,Matemáticas Aplicadas,6
+209,Jorge López Aguilar,Matemáticas Aplicadas,5
+210,Rodrigo Guerrero Aguilar,Matemáticas Aplicadas,3
+211,Leonardo Luna Flores,Relaciones Internacionales,6
+212,Javier Torres Ortiz,Ciencia de Datos,6
+213,Carlos Mendoza López,Relaciones Internacionales,3
+214,Andrea Castillo Vázquez,Relaciones Internacionales,6
+215,Isabel Luna Rojas,Computación,3
+216,Paulina Cervantes Sánchez,Actuaría,3
+217,Julia Mendoza Moreno,Derecho,7
+218,Natalia Ibarra Luna,Ingeniería en Negocios,7
+219,Ana Mendoza Castillo,Economía,7
+220,Héctor Moreno Vargas,Ingeniería Industrial,10
+221,Carlos Vázquez González,Matemáticas Aplicadas,8
+222,Santiago Navarro Navarro,Ingeniería en Negocios,7
+223,Fernanda Hernández Chávez,Computación,6
+224,Silvia Soto Mendoza,Economía,5
+225,Julia García Romero,Administración,3
+226,Diana Ramírez Cervantes,Matemáticas Aplicadas,9
+227,Pablo Romero Jiménez,Economía,5
+228,Gabriel Álvarez Morales,Administración,10
+229,Mariana Ramírez Romero,Economía,10
+230,Sebastián Mendoza Álvarez,Administración,2
+231,Rodrigo Pérez Guerrero,Ingeniería Industrial,4
+232,Andrea Guerrero Ortiz,Ciencia Política,7
+233,Rosa Navarro González,Relaciones Internacionales,7
+234,Daniela Salazar Campos,Ingeniería Industrial,4
+235,Camila Martínez Rojas,Derecho,4
+236,Javier López Díaz,Ingeniería Industrial,8
+237,Víctor Fuentes López,Economía,5
+238,Mariana Soto Hernández,Contaduría,7
+239,Emilio Chávez Domínguez,Contaduría,10
+240,Renata García Peña,Actuaría,2
+241,Alejandro Fuentes Álvarez,Computación,6
+242,Sebastián Reyes López,Ingeniería Industrial,4
+243,Bárbara Peña Luna,Contaduría,3
+244,Ximena Hernández Peña,Ingeniería en Negocios,4
+245,Jorge Rodríguez Ramírez,Relaciones Internacionales,3
+246,Silvia Ruiz Guerrero,Ingeniería en Negocios,7
+247,Diana Hernández Martínez,Ingeniería en Negocios,3
+248,Regina Vázquez Gutiérrez,Computación,6
+249,Diego Díaz Rivera,Ingeniería en Negocios,7
+250,Pablo Pérez Salazar,Derecho,6
+251,Valeria García Medina,Ingeniería Industrial,6
+252,Ana Morales Torres,Contaduría,3
+253,Marco Vázquez Fuentes,Administración,6
+254,Alejandro Flores Aguilar,Contaduría,6
+255,Patricia Ruiz Guerrero,Derecho,3
+256,Sebastián Salazar Medina,Derecho,4
+257,Bárbara Flores Cruz,Administración,2
+258,Marco Aguilar Medina,Computación,4
+259,Javier Jiménez Domínguez,Relaciones Internacionales,6
+260,Rosa Moreno Campos,Ingeniería en Negocios,7
+261,Andrea Castillo Torres,Computación,6
+262,Miguel Vázquez Flores,Derecho,4
+263,Sebastián Ortiz Guerrero,Ciencia de Datos,5
+264,Miguel Flores Soto,Ingeniería Industrial,6
+265,Eduardo Aguilar Álvarez,Relaciones Internacionales,8
+266,Julia Aguilar Cervantes,Actuaría,3
+267,Ximena Álvarez Gómez,Administración,6
+268,Héctor Cervantes Juárez,Relaciones Internacionales,8
+269,Mariana Ruiz Aguilar,Computación,5
+270,Iván Chávez Hernández,Administración,6
+271,Claudia Herrera Aguilar,Contaduría,1
+272,Iván Ibarra Campos,Derecho,6
+273,Daniela Rojas Aguilar,Relaciones Internacionales,3
+274,Víctor Romero Ibarra,Matemáticas Aplicadas,5
+275,Santiago Gutiérrez Medina,Ciencia de Datos,3
+276,Ana Ortiz López,Ciencia Política,5
+277,Luisa Fuentes Morales,Computación,3
+278,Tomás Juárez Ruiz,Ingeniería Industrial,10
+279,Patricia Vargas Ibarra,Administración,7
+280,Fabián Medina Sánchez,Economía,7
+281,Paulina Romero Ortiz,Ingeniería Industrial,7
+282,Marco Navarro Gómez,Derecho,7
+283,Diana Moreno Sánchez,Economía,4
+284,Natalia Aguilar Castro,Computación,9
+285,Iván Juárez Torres,Ingeniería Industrial,7
+286,Javier Medina Ramírez,Ingeniería Industrial,8
+287,Adrián Salazar Gutiérrez,Derecho,3
+288,Alejandro Cruz Ortiz,Ingeniería Industrial,5
+289,Joaquín Salazar Gómez,Contaduría,2
+290,Marcela Ávila Cervantes,Ingeniería Industrial,6
+291,Raúl Álvarez Fuentes,Derecho,5
+292,Lucía Vázquez Guerrero,Computación,6
+293,Mariana Pérez Rojas,Economía,6
+294,Eduardo Romero Aguilar,Ingeniería Industrial,6
+295,Bárbara García Ibarra,Computación,2
+296,Ricardo Soto Álvarez,Computación,6
+297,Fernanda García Navarro,Matemáticas Aplicadas,7
+298,Mateo Navarro Vázquez,Ciencia Política,5
+299,Raúl Rojas Ramírez,Derecho,3
+300,Joaquín Rivera Campos,Ciencia de Datos,2
+301,Miguel López Rojas,Relaciones Internacionales,3
+302,Andrea Castillo Jiménez,Matemáticas Aplicadas,2
+303,Adrián Peña Flores,Ingeniería Industrial,2
+304,Silvia Torres Medina,Ciencia de Datos,4
+305,Joaquín Rojas Rodríguez,Derecho,5
+306,Héctor Salazar Peña,Ingeniería en Negocios,4
+307,Diego Vargas Castro,Derecho,7
+308,Natalia Castillo Ávila,Ingeniería Industrial,6
+309,Sebastián Domínguez Luna,Economía,7
+310,Renata López Sánchez,Derecho,5
+311,Karla Luna Soto,Matemáticas Aplicadas,3
+312,Iván Salazar Campos,Ingeniería en Negocios,5
+313,Lucía Juárez Ortiz,Ciencia de Datos,4
+314,Paula Salazar Pacheco,Ingeniería en Negocios,7
+315,Joaquín Castro Aguilar,Ciencia Política,5
+316,Eduardo Sánchez Martínez,Administración,6
+317,Marcela Guerrero Pacheco,Relaciones Internacionales,7
+318,Valeria Salazar Salazar,Administración,2
+319,Natalia Castillo Chávez,Contaduría,4
+320,Emilio Castro Soto,Contaduría,6
+321,Javier Campos Chávez,Ingeniería en Negocios,4
+322,Elena Guerrero Martínez,Relaciones Internacionales,7
+323,Regina Peña Juárez,Contaduría,4
+324,Luisa Mendoza Flores,Matemáticas Aplicadas,6
+325,Daniela Pacheco Fuentes,Ingeniería Industrial,6
+326,Julia Pérez Domínguez,Economía,6
+327,Valeria Campos Ramírez,Ingeniería en Negocios,3
+328,Andrea Pacheco Sánchez,Matemáticas Aplicadas,3
+329,Diana Salazar Castillo,Relaciones Internacionales,6
+330,Renata Campos López,Ingeniería en Negocios,7
+331,Raúl Navarro Domínguez,Derecho,4
+332,Patricia Herrera Reyes,Matemáticas Aplicadas,4
+333,Marco Rojas Gómez,Economía,7
+334,Marco Domínguez Mendoza,Derecho,3
+335,Karla Juárez Soto,Contaduría,6
+336,Verónica Gómez Chávez,Matemáticas Aplicadas,9
+337,Santiago García López,Ciencia de Datos,9
+338,Iván Martínez Herrera,Ingeniería en Negocios,7
+339,Andrea Vázquez Romero,Ingeniería Industrial,6
+340,Valeria Castro García,Ciencia de Datos,2
+341,Ximena Ibarra Cruz,Actuaría,2
+342,Elena Reyes Morales,Computación,4
+343,Adrián Martínez Ibarra,Derecho,7
+344,Julia Martínez Pacheco,Derecho,4
+345,Paula Mendoza Chávez,Actuaría,4
+346,Héctor Pacheco Juárez,Matemáticas Aplicadas,8
+347,Natalia Gómez Flores,Economía,10
+348,Ximena Herrera Aguilar,Ingeniería en Negocios,6
+349,Paula Ávila Medina,Derecho,3
+350,Fernanda Vázquez Rojas,Ciencia Política,4
+351,Paulina Juárez Chávez,Actuaría,1
+352,Daniela Hernández García,Ingeniería en Negocios,7
+353,Fernanda Juárez Álvarez,Derecho,8
+354,Regina Ramírez Chávez,Actuaría,1
+355,Daniel López Domínguez,Ingeniería Industrial,7
+356,Raúl Medina Sánchez,Ciencia de Datos,4
+357,Silvia Castillo Vázquez,Ingeniería Industrial,10
+358,Alma Mendoza Soto,Computación,3
+359,Sebastián Herrera Chávez,Ingeniería Industrial,9
+360,Emilio Soto Chávez,Ingeniería en Negocios,6
+361,Sofía Flores Hernández,Relaciones Internacionales,5
+362,Julia Ibarra González,Actuaría,3
+363,Ana Castro Álvarez,Relaciones Internacionales,6
+364,Karla Chávez López,Relaciones Internacionales,5
+365,Daniela Rivera Ramírez,Derecho,7
+366,Karla Mendoza Moreno,Ingeniería Industrial,8
+367,Ana Peña Pérez,Administración,2
+368,Andrea Torres González,Actuaría,6
+369,Bárbara Vargas Pacheco,Ciencia de Datos,4
+370,Héctor González Ramírez,Economía,7
+371,Mariana Navarro Ávila,Relaciones Internacionales,4
+372,Andrés Gómez Pacheco,Contaduría,8
+373,Javier Cruz Castro,Economía,7
+374,Ximena Cruz García,Derecho,6
+375,Santiago Martínez Reyes,Ingeniería en Negocios,7
+376,Isabel Gómez González,Ingeniería en Negocios,2
+377,Natalia Pacheco Rivera,Contaduría,3
+378,Mónica Rojas Ávila,Derecho,3
+379,Regina Díaz Pérez,Ciencia Política,1
+380,Joaquín Rojas Herrera,Administración,1
+381,Daniela Romero Reyes,Relaciones Internacionales,8
+382,Paulina Ruiz Cervantes,Ciencia Política,4
+383,Andrés Cervantes Vázquez,Contaduría,4
+384,Fernanda Jiménez Medina,Derecho,7
+385,Javier Juárez Reyes,Administración,7
+386,Daniel Ramírez Campos,Economía,3
+387,Fabián Moreno Mendoza,Matemáticas Aplicadas,5
+388,Mateo Ruiz Torres,Actuaría,5
+389,Camila Peña Flores,Ingeniería en Negocios,6
+390,Andrés Álvarez Ortiz,Ingeniería en Negocios,7
+391,Diego Torres Pacheco,Economía,6
+392,Daniel Morales Romero,Contaduría,6
+393,Natalia Chávez Sánchez,Economía,2
+394,Javier Martínez Vázquez,Economía,10
+395,Alejandro Cervantes Navarro,Contaduría,6
+396,Pablo Peña Pacheco,Relaciones Internacionales,2
+397,Mateo González Moreno,Ingeniería Industrial,5
+398,Fernanda Ibarra Ibarra,Matemáticas Aplicadas,1
+399,Marcela Pérez Álvarez,Ingeniería Industrial,4
+400,Karla Fuentes Navarro,Contaduría,5
+401,Santiago Peña Gómez,Ingeniería en Negocios,5
+402,Santiago Salazar Salazar,Derecho,6
+403,Andrea García Herrera,Ingeniería en Negocios,7
+404,Santiago Navarro Gutiérrez,Ingeniería en Negocios,3
+405,Bárbara Cruz Medina,Economía,6
+406,Sofía Juárez Pacheco,Administración,5
+407,Alejandro Díaz Álvarez,Ingeniería en Negocios,5
+408,Carlos Ibarra Medina,Matemáticas Aplicadas,2
+409,Elena Álvarez Soto,Derecho,3
+410,Fernanda Castillo Romero,Contaduría,2
+411,Bárbara Hernández González,Contaduría,4
+412,Silvia Navarro Rojas,Computación,5
+413,Héctor Herrera Jiménez,Relaciones Internacionales,1
+414,Sebastián Rodríguez Luna,Ingeniería en Negocios,3
+415,Mateo Ruiz Martínez,Economía,1
+416,Víctor Vázquez Mendoza,Relaciones Internacionales,6
+417,Diana Domínguez Rojas,Ingeniería Industrial,8
+418,Andrea Vázquez Rivera,Ingeniería Industrial,5
+419,Miguel Ortiz Martínez,Economía,7
+420,Regina Vargas Gómez,Matemáticas Aplicadas,5
+421,Sofía Gutiérrez Salazar,Ingeniería en Negocios,4
+422,Jorge Pérez Cervantes,Matemáticas Aplicadas,5
+423,Regina Moreno Martínez,Ingeniería en Negocios,3
+424,Silvia Gómez Hernández,Administración,4
+425,Claudia Chávez Reyes,Economía,4
+426,Marco López Morales,Derecho,5
+427,Claudia Ibarra Pacheco,Ciencia de Datos,1
+428,Diana Díaz Reyes,Ingeniería Industrial,7
+429,Verónica Jiménez Cruz,Economía,10
+430,Santiago Gómez Medina,Ingeniería Industrial,3
+431,Ana Pérez Martínez,Ciencia de Datos,1
+432,Marcela Chávez García,Relaciones Internacionales,8
+433,Bárbara Castro Rivera,Matemáticas Aplicadas,4
+434,Paula Rodríguez Peña,Computación,3
+435,Andrés Pacheco Mendoza,Matemáticas Aplicadas,1
+436,Sebastián Guerrero López,Economía,3
+437,Ana Chávez Reyes,Derecho,4
+438,Jorge Ortiz Luna,Ingeniería Industrial,7
+439,Claudia Peña Soto,Administración,6
+440,Santiago Álvarez Domínguez,Derecho,5
+441,Jorge Pérez Mendoza,Ingeniería en Negocios,4
+442,Bárbara Luna Domínguez,Ciencia de Datos,1
+443,Verónica Domínguez Salazar,Ingeniería Industrial,5
+444,Óscar González Guerrero,Relaciones Internacionales,7
+445,Víctor Romero Guerrero,Relaciones Internacionales,8
+446,Tomás Peña Salazar,Computación,8
+447,Karla Reyes Gómez,Ingeniería Industrial,6
+448,Isabel García Fuentes,Relaciones Internacionales,6
+449,Iván Jiménez Díaz,Economía,7
+450,Valeria Navarro Soto,Derecho,7
+451,Ximena Mendoza López,Administración,6
+452,Ximena Pacheco Morales,Ciencia Política,2
+453,Jorge Ibarra López,Ingeniería Industrial,5
+454,Alejandro Torres Cervantes,Ingeniería Industrial,7
+455,Mariana Ortiz Mendoza,Matemáticas Aplicadas,5
+456,Iván Aguilar Reyes,Ciencia de Datos,2
+457,Víctor Rojas Herrera,Administración,3
+458,Adrián Moreno Navarro,Ingeniería Industrial,8
+459,Víctor Ortiz Torres,Ingeniería en Negocios,6
+460,Rosa Peña Guerrero,Derecho,6
+461,Rodrigo Castro González,Administración,8
+462,Pablo Álvarez Pacheco,Matemáticas Aplicadas,7
+463,Julia Cervantes Fuentes,Ciencia de Datos,1
+464,Eduardo Herrera Peña,Ingeniería en Negocios,4
+465,Silvia Castillo Ortiz,Matemáticas Aplicadas,6
+466,Valeria Cruz Ortiz,Ingeniería Industrial,10
+467,Daniela Castillo Campos,Ingeniería en Negocios,5
+468,Camila Vázquez García,Contaduría,4
+469,Alma Martínez Álvarez,Relaciones Internacionales,3
+470,Regina Herrera Ramírez,Ingeniería en Negocios,7
+471,Rodrigo Guerrero Rodríguez,Matemáticas Aplicadas,7
+472,Paulina Ramírez Medina,Ingeniería en Negocios,6
+473,Daniela Aguilar Cervantes,Computación,2
+474,Bárbara Morales Campos,Derecho,7
+475,Raúl Aguilar Cervantes,Ciencia Política,3
+476,Sofía Álvarez Morales,Administración,4
+477,Emilio Domínguez Guerrero,Actuaría,7
+478,Diana Hernández Rivera,Derecho,5
+479,Elena Medina Torres,Derecho,2
+480,Elena González Vázquez,Derecho,5
+481,Óscar Herrera Fuentes,Economía,4
+482,Natalia Ramírez Navarro,Relaciones Internacionales,8
+483,Valeria Peña Campos,Contaduría,5
+484,Gloria Jiménez Ramírez,Administración,3
+485,Silvia Rojas Morales,Relaciones Internacionales,6
+486,Lucía Díaz Herrera,Administración,4
+487,Diego Aguilar Vázquez,Matemáticas Aplicadas,4
+488,Bárbara López Díaz,Ingeniería Industrial,8
+489,Raúl Aguilar Vázquez,Economía,7
+490,Óscar Gómez Aguilar,Relaciones Internacionales,10
+491,Leonardo Medina Medina,Ingeniería Industrial,10
+492,Mateo García Sánchez,Actuaría,1
+493,Julia Navarro Pacheco,Administración,2
+494,Bárbara Gutiérrez López,Ingeniería en Negocios,3
+495,Ricardo Reyes Díaz,Ingeniería en Negocios,7
+496,Mariana Moreno Vázquez,Computación,3
+497,Gloria Ibarra García,Ingeniería en Negocios,7
+498,Javier Mendoza González,Economía,6
+499,Marcela Morales Domínguez,Matemáticas Aplicadas,6
+500,Julia Chávez Salazar,Computación,5
+501,Óscar Álvarez Ruiz,Ingeniería Industrial,9
+502,Rosa Pacheco Castro,Ingeniería Industrial,6
+503,Eduardo Cervantes Rivera,Ingeniería en Negocios,5
+504,Luisa Guerrero Vargas,Matemáticas Aplicadas,5
+505,Joaquín Rojas Aguilar,Ciencia de Datos,1
+506,Sebastián Medina Herrera,Ingeniería Industrial,6
+507,Javier Pacheco Jiménez,Computación,4
+508,Víctor Morales Ramírez,Derecho,5
+509,Renata Díaz Álvarez,Actuaría,1
+510,Mariana Aguilar Salazar,Ingeniería Industrial,8
+511,Sebastián Castro Domínguez,Ciencia Política,4
+512,Andrés Juárez Mendoza,Ingeniería en Negocios,7
+513,Héctor Moreno Moreno,Derecho,6
+514,Verónica Rodríguez Medina,Ingeniería en Negocios,10
+515,Fabián Ruiz Fuentes,Economía,8
+516,Ricardo Navarro Martínez,Economía,6
+517,Eduardo Peña Navarro,Actuaría,1
+518,Lucía Chávez López,Economía,6
+519,Carlos Herrera Castillo,Computación,6
+520,Mónica Chávez Ávila,Ingeniería en Negocios,1
+521,Ángel Luna Moreno,Contaduría,2
+522,Ximena Gutiérrez Campos,Ingeniería Industrial,3
+523,Gabriel Castillo Castillo,Matemáticas Aplicadas,7
+524,Raúl Pérez Ibarra,Ingeniería Industrial,7
+525,Regina Aguilar Gómez,Administración,5
+526,Bárbara Ávila Ruiz,Derecho,5
+527,Karla Rivera Moreno,Ciencia de Datos,3
+528,Bárbara González Pacheco,Ingeniería Industrial,8
+529,Patricia Romero Campos,Economía,9
+530,Verónica Campos Ramírez,Contaduría,4
+531,Eduardo Sánchez Chávez,Contaduría,9
+532,Karla Chávez Díaz,Derecho,5
+533,Daniela Pérez González,Ciencia de Datos,1
+534,Alejandro Cervantes Ibarra,Ciencia Política,3
+535,Valeria Ruiz Sánchez,Ingeniería en Negocios,6
+536,Mateo Chávez Herrera,Ciencia Política,2
+537,Andrea Rodríguez Reyes,Contaduría,6
+538,Tomás López Sánchez,Ciencia Política,6
+539,Alejandro Castillo Torres,Ciencia Política,9
+540,Luisa Domínguez Hernández,Ciencia Política,5
+541,Mónica Ortiz Vargas,Ciencia de Datos,7
+542,Ángel Salazar Ruiz,Ingeniería en Negocios,7
+543,Silvia Torres Peña,Actuaría,2
+544,Gabriel Peña García,Ingeniería en Negocios,8
+545,Ricardo Mendoza Gutiérrez,Ingeniería en Negocios,4
+546,Andrés Hernández Luna,Derecho,2
+547,Leonardo Rivera Ramírez,Relaciones Internacionales,2
+548,Javier Reyes Ortiz,Ingeniería en Negocios,6
+549,Daniela Reyes Fuentes,Relaciones Internacionales,5
+550,Isabel Luna Luna,Ingeniería Industrial,5
+551,Isabel Castro Castillo,Ingeniería Industrial,10
+552,Andrea Sánchez Rivera,Administración,3
+553,Víctor Moreno Medina,Economía,9
+554,Joaquín Díaz Fuentes,Ingeniería Industrial,8
+555,Héctor Pérez Martínez,Administración,4
+556,Natalia Rojas Vargas,Ciencia Política,6
+557,Paulina Rivera Hernández,Derecho,6
+558,Natalia Gómez Gutiérrez,Relaciones Internacionales,5
+559,Claudia Vázquez Salazar,Computación,4
+560,Patricia Pérez Gómez,Actuaría,1
+561,Camila Vargas Gómez,Ciencia de Datos,1
+562,Julia Medina Sánchez,Matemáticas Aplicadas,2
+563,Bárbara Fuentes Luna,Ciencia Política,2
+564,Santiago Flores Flores,Matemáticas Aplicadas,8
+565,Héctor Navarro Luna,Derecho,6
+566,Claudia Ávila Díaz,Economía,7
+567,Mónica Salazar Herrera,Administración,3
+568,Carlos Vargas Chávez,Contaduría,4
+569,Miguel Gómez Herrera,Ciencia Política,6
+570,Daniela Ibarra Pacheco,Administración,3
+571,Gloria Fuentes Díaz,Contaduría,6
+572,Lucía Salazar Romero,Ingeniería en Negocios,5
+573,Miguel Campos Ávila,Economía,8
+574,Mariana Domínguez Reyes,Actuaría,2
+575,Leonardo Herrera Ortiz,Derecho,7
+576,Pablo Medina Hernández,Computación,3
+577,Ana Rojas Gutiérrez,Economía,4
+578,Ángel Fuentes López,Actuaría,3
+579,Alma Torres Castillo,Ingeniería en Negocios,6
+580,Fernanda Rivera Rivera,Derecho,4
+581,Leonardo Peña Gómez,Matemáticas Aplicadas,9
+582,Rosa Fuentes Álvarez,Derecho,5
+583,Santiago Rodríguez Reyes,Ciencia Política,3
+584,Jorge Herrera Navarro,Actuaría,3
+585,Camila Rodríguez Navarro,Computación,7
+586,Eduardo Hernández Medina,Matemáticas Aplicadas,7
+587,Diego Medina Vázquez,Administración,3
+588,Emilio Jiménez Martínez,Ciencia Política,1
+589,Regina Romero González,Relaciones Internacionales,6
+590,Claudia Romero Reyes,Ingeniería en Negocios,6
+591,Eduardo Díaz Rojas,Contaduría,3
+592,Pablo Juárez Sánchez,Relaciones Internacionales,8
+593,Isabel Vázquez Ramírez,Economía,8
+594,Bárbara Rivera Castro,Economía,7
+595,Mateo Herrera Díaz,Derecho,7
+596,Marco Chávez Rojas,Ciencia Política,5
+597,Regina Chávez Pacheco,Ingeniería en Negocios,6
+598,Ana Hernández Díaz,Ciencia de Datos,2
+599,Natalia Pérez Rodríguez,Derecho,5
+600,Fernanda Reyes Vázquez,Computación,4
+601,Víctor Cervantes Chávez,Administración,2
+602,Leonardo Vargas Gómez,Ingeniería Industrial,7
+603,Santiago Cruz Martínez,Matemáticas Aplicadas,5
+604,Javier Gómez Navarro,Economía,6
+605,Silvia Rojas Gómez,Economía,8
+606,Adrián Cruz Castillo,Economía,10
+607,Isabel Flores Ramírez,Contaduría,8
+608,Marcela Rojas Guerrero,Ciencia de Datos,1
+609,Valeria Torres Torres,Actuaría,1
+610,Verónica Navarro García,Economía,4
+611,Leonardo Salazar Ibarra,Computación,9
+612,Eduardo Cruz Peña,Ingeniería en Negocios,7
+613,Paulina Cervantes Cruz,Ciencia de Datos,3
+614,Daniela Guerrero Hernández,Derecho,2
+615,Óscar Castillo Herrera,Ingeniería en Negocios,7
+616,Paulina Soto Gómez,Ingeniería en Negocios,7
+617,Elena Chávez Domínguez,Ingeniería Industrial,7
+618,Daniela López Chávez,Matemáticas Aplicadas,8
+619,Ángel Jiménez Pérez,Actuaría,1
+620,Eduardo Pacheco Ruiz,Contaduría,1
+621,Eduardo Moreno Juárez,Economía,7
+622,Paula Domínguez Domínguez,Ciencia de Datos,3
+623,Lucía Pérez Vázquez,Derecho,2
+624,Paula Ávila Torres,Administración,5
+625,Silvia Díaz Álvarez,Actuaría,2
+626,Alejandro Rodríguez Ávila,Relaciones Internacionales,7
+627,Sofía Sánchez Cruz,Ciencia Política,4
+628,Eduardo Juárez Pérez,Ciencia Política,3
+629,Fabián Ávila Chávez,Ingeniería Industrial,6
+630,Emilio Romero Moreno,Matemáticas Aplicadas,8
+631,Adrián Castro Morales,Ingeniería Industrial,5
+632,Marcela Díaz Pacheco,Ingeniería en Negocios,7
+633,Eduardo Soto Juárez,Derecho,4
+634,Renata Herrera Sánchez,Ingeniería en Negocios,3
+635,Verónica Castro Ibarra,Ingeniería Industrial,7
+636,Verónica Vargas Ortiz,Contaduría,4
+637,Ángel Castillo Rojas,Relaciones Internacionales,7
+638,Andrés Mendoza Morales,Derecho,3
+639,Joaquín Pérez Aguilar,Computación,8
+640,Ricardo González Díaz,Ciencia de Datos,4
+641,Héctor López Moreno,Computación,3
+642,Mónica Gutiérrez Gómez,Economía,6
+643,Mariana Álvarez Luna,Actuaría,3
+644,Ricardo Castro Ruiz,Derecho,3
+645,Mateo Castro Martínez,Ciencia de Datos,4
+646,Carlos Álvarez Aguilar,Relaciones Internacionales,6
+647,Gabriel Cervantes Aguilar,Ingeniería en Negocios,7
+648,Rodrigo Ramírez Romero,Ingeniería Industrial,6
+649,Verónica Díaz Campos,Contaduría,7
+650,Ana Jiménez Morales,Matemáticas Aplicadas,8
+651,Ximena Cervantes Ruiz,Economía,7
+652,Ana Chávez Ramírez,Ciencia Política,6
+653,Mónica Ibarra Álvarez,Ingeniería Industrial,6
+654,Ana Jiménez Gutiérrez,Ingeniería Industrial,7
+655,Jorge Jiménez Morales,Matemáticas Aplicadas,8
+656,Diego Hernández Rodríguez,Contaduría,4
+657,Alejandro Guerrero Fuentes,Ingeniería en Negocios,2
+658,Santiago Domínguez Rojas,Contaduría,4
+659,Lucía Vázquez Luna,Ciencia Política,3
+660,Ana Ruiz Moreno,Ingeniería en Negocios,4
+661,Natalia Castillo Peña,Derecho,3
+662,Héctor Reyes Romero,Contaduría,2
+663,Claudia Herrera Hernández,Relaciones Internacionales,5
+664,Andrea Torres Cervantes,Computación,8
+665,Diego Soto Fuentes,Relaciones Internacionales,8
+666,Mateo Vargas Vargas,Relaciones Internacionales,9
+667,Víctor Campos Ramírez,Relaciones Internacionales,8
+668,Silvia Soto Álvarez,Computación,2
+669,Pablo Chávez Martínez,Derecho,5
+670,Miguel Reyes Mendoza,Actuaría,4
+671,Mateo Cervantes Torres,Actuaría,2
+672,Emilio Castillo Pérez,Matemáticas Aplicadas,7
+673,Mateo Torres Pacheco,Ingeniería Industrial,10
+674,Gabriel Reyes Romero,Economía,6
+675,Rodrigo Rivera Domínguez,Actuaría,1
+676,Julia Aguilar Rivera,Contaduría,5
+677,Adrián Gutiérrez Gómez,Administración,4
+678,Raúl Medina Gutiérrez,Computación,2
+679,Ana Morales Rivera,Administración,6
+680,Tomás Jiménez Romero,Ingeniería Industrial,4
+681,Marco Morales Martínez,Ciencia de Datos,7
+682,Sebastián Álvarez Ávila,Contaduría,6
+683,Bárbara Díaz Ortiz,Actuaría,4
+684,Paulina López Reyes,Ingeniería Industrial,8
+685,Lucía Juárez Martínez,Ciencia Política,5
+686,Lucía Vázquez Torres,Contaduría,6
+687,Claudia Ruiz Morales,Contaduría,6
+688,Paula Gutiérrez Jiménez,Economía,7
+689,Andrea Juárez Martínez,Derecho,2
+690,Claudia Luna Pérez,Derecho,5
+691,Marco Ramírez Vázquez,Matemáticas Aplicadas,3
+692,Gabriel Ávila Guerrero,Relaciones Internacionales,6
+693,Andrés Herrera Ávila,Ingeniería en Negocios,6
+694,Alma Medina Vargas,Actuaría,2
+695,Fernanda Martínez Cruz,Economía,6
+696,Camila Jiménez Jiménez,Relaciones Internacionales,6
+697,Rodrigo Soto Rodríguez,Administración,4
+698,Mateo Cervantes Castro,Ingeniería en Negocios,5
+699,Rosa González Jiménez,Economía,5
+700,Ana Flores Díaz,Relaciones Internacionales,9
+701,Adrián Aguilar Rivera,Matemáticas Aplicadas,6
+702,Óscar Domínguez Soto,Ciencia Política,2
+703,Daniel López Medina,Ciencia de Datos,1
+704,Ana Ramírez Navarro,Economía,3
+705,Mariana Rivera Torres,Ciencia de Datos,4
+706,Natalia Vázquez Chávez,Ciencia de Datos,2
+707,Natalia Salazar Álvarez,Relaciones Internacionales,4
+708,Paula Domínguez Gutiérrez,Relaciones Internacionales,3
+709,Silvia Díaz Guerrero,Ciencia Política,6
+710,Carlos Vargas Vázquez,Contaduría,3
+711,Valeria Pacheco Mendoza,Ingeniería Industrial,5
+712,Daniela Ramírez López,Ingeniería Industrial,7
+713,Sofía Morales Ávila,Actuaría,6
+714,Karla Moreno Pérez,Relaciones Internacionales,3
+715,Rodrigo Pacheco Salazar,Matemáticas Aplicadas,7
+716,Mateo Luna Flores,Ingeniería Industrial,7
+717,Mateo Díaz Sánchez,Ingeniería en Negocios,4
+718,Verónica Hernández Ramírez,Matemáticas Aplicadas,7
+719,Patricia Ortiz Chávez,Actuaría,3
+720,Carlos Ortiz Jiménez,Contaduría,2
+721,Iván Pacheco Cervantes,Matemáticas Aplicadas,6
+722,Santiago Campos Ibarra,Ciencia Política,5
+723,Andrés López Jiménez,Economía,8
+724,Camila González López,Ingeniería en Negocios,4
+725,Alejandro Castillo Cervantes,Ciencia Política,2
+726,Marcela González Domínguez,Economía,8
+727,Paulina Guerrero Vázquez,Economía,9
+728,Julia Navarro Fuentes,Contaduría,3
+729,Alma Díaz Díaz,Ciencia Política,9
+730,Mónica Medina Castro,Ingeniería en Negocios,5
+731,Julia Juárez López,Ingeniería Industrial,9
+732,Diana Hernández Campos,Ciencia de Datos,3
+733,Miguel Castillo Castro,Ciencia Política,5
+734,Gabriel Vargas Rodríguez,Matemáticas Aplicadas,6
+735,Patricia Juárez Rodríguez,Ciencia de Datos,7
+736,Lucía Moreno Romero,Ingeniería Industrial,5
+737,Ximena Cervantes Martínez,Actuaría,4
+738,Bárbara Rojas Díaz,Ingeniería en Negocios,4
+739,Marcela Pacheco Soto,Economía,7
+740,Bárbara Moreno Gómez,Administración,3
+741,Karla González Navarro,Ingeniería en Negocios,5
+742,Eduardo Ibarra Cruz,Ingeniería en Negocios,7
+743,Víctor Soto Flores,Actuaría,4
+744,Emilio Rojas Rivera,Matemáticas Aplicadas,9
+745,Leonardo Ávila Aguilar,Ciencia Política,3
+746,Alejandro Medina Castro,Actuaría,2
+747,Valeria González Sánchez,Derecho,3
+748,Gloria Sánchez Salazar,Ingeniería Industrial,5
+749,Daniel Álvarez González,Administración,5
+750,Bárbara Luna Pérez,Administración,5
+751,Mateo Salazar Vázquez,Ciencia Política,2
+752,Joaquín Gutiérrez Vázquez,Ingeniería Industrial,5
+753,Eduardo Vargas Pacheco,Ciencia de Datos,4
+754,Héctor Fuentes Peña,Actuaría,8
+755,Javier Gutiérrez Romero,Ingeniería en Negocios,7
+756,Jorge Torres Moreno,Ingeniería en Negocios,5
+757,Miguel Ortiz Ávila,Matemáticas Aplicadas,7
+758,Sofía Reyes Rivera,Administración,2
+759,Mónica Campos Navarro,Computación,2
+760,Joaquín Romero Rivera,Ingeniería en Negocios,6
+761,Karla Fuentes Rodríguez,Ciencia de Datos,3
+762,Eduardo García Sánchez,Relaciones Internacionales,5
+763,Marco Pacheco Salazar,Economía,4
+764,Karla Moreno Pacheco,Ingeniería Industrial,6
+765,Santiago González Sánchez,Ingeniería en Negocios,7
+766,Claudia Guerrero Soto,Derecho,7
+767,Ximena Castro Juárez,Ingeniería en Negocios,4
+768,Luisa Rodríguez Aguilar,Relaciones Internacionales,8
+769,Fabián Morales Domínguez,Derecho,4
+770,Ximena Peña Soto,Ingeniería en Negocios,7
+771,Verónica Flores Soto,Contaduría,7
+772,Andrea Rojas Gutiérrez,Administración,2
+773,Gloria Rivera Díaz,Derecho,3
+774,Luisa Domínguez Moreno,Ingeniería Industrial,4
+775,Eduardo Campos Luna,Computación,1
+776,Mónica Fuentes Gómez,Economía,8
+777,Andrés Mendoza Reyes,Matemáticas Aplicadas,5
+778,Elena Cruz Morales,Actuaría,2
+779,Andrea Cervantes Cervantes,Relaciones Internacionales,5
+780,Joaquín Vargas Gómez,Relaciones Internacionales,4
+781,Karla Romero Flores,Derecho,5
+782,Iván Campos López,Ingeniería Industrial,8
+783,Marco Juárez Peña,Derecho,7
+784,Regina González Cruz,Economía,6
+785,Sebastián Flores Flores,Ciencia Política,6
+786,Daniela Álvarez Romero,Administración,4
+787,Mariana Flores Torres,Contaduría,2
+788,Mateo Luna Navarro,Contaduría,7
+789,Claudia Díaz Chávez,Economía,9
+790,Andrea Herrera Medina,Ingeniería Industrial,8
+791,Pablo Gómez Fuentes,Relaciones Internacionales,5
+792,Adrián Soto Gutiérrez,Matemáticas Aplicadas,7
+793,Diego Reyes Ruiz,Actuaría,1
+794,Pablo Romero Rivera,Computación,7
+795,Ricardo Castro Castro,Relaciones Internacionales,8
+796,Verónica Cervantes Mendoza,Administración,3
+797,Javier Peña Martínez,Ciencia de Datos,4
+798,Claudia Díaz Pacheco,Ingeniería Industrial,10
+799,Ana Rivera Martínez,Contaduría,10
+800,Ricardo Juárez Aguilar,Economía,7
+801,Diana Guerrero Hernández,Economía,5
+802,Pablo Flores Ortiz,Derecho,4
+803,Mónica Ibarra Cervantes,Contaduría,4
+804,Paula Castillo Rojas,Contaduría,6
+805,Javier Ávila Flores,Ingeniería Industrial,2
+806,Jorge Juárez Peña,Ciencia de Datos,4
+807,Claudia Pérez Fuentes,Ingeniería Industrial,8
+808,Julia Ortiz Ibarra,Derecho,7
+809,Marcela Ramírez Soto,Economía,6
+810,Raúl Rivera Jiménez,Administración,6
+811,Eduardo Ramírez Díaz,Economía,8
+812,Alejandro Rivera Pérez,Administración,4
+813,Claudia Navarro García,Derecho,6
+814,Julia Luna Flores,Ciencia Política,6
+815,Marco Romero Rodríguez,Relaciones Internacionales,7
+816,Silvia Fuentes Ortiz,Derecho,4
+817,Patricia Peña Ortiz,Ingeniería Industrial,8
+818,Óscar Fuentes Ortiz,Administración,4
+819,Claudia Peña Guerrero,Derecho,4
+820,Fabián Navarro Herrera,Ingeniería Industrial,7
+821,Regina López Hernández,Relaciones Internacionales,9
+822,Paula Domínguez Sánchez,Economía,6
+823,Javier Ibarra Chávez,Relaciones Internacionales,6
+824,Adrián Rojas Hernández,Contaduría,2
+825,Marco Medina Pacheco,Economía,4
+826,Mariana Juárez Morales,Derecho,9
+827,Gloria Morales Jiménez,Economía,9
+828,Javier Martínez Navarro,Economía,5
+829,Leonardo Luna Reyes,Ciencia Política,6
+830,Mateo Díaz Flores,Ingeniería Industrial,4
+831,Emilio Fuentes Vargas,Economía,9
+832,Diego Torres Rojas,Actuaría,1
+833,Mateo Guerrero Rojas,Contaduría,4
+834,Camila Gutiérrez Gómez,Actuaría,1
+835,Sebastián Rodríguez Álvarez,Ingeniería Industrial,7
+836,Valeria Ávila Mendoza,Ingeniería en Negocios,5
+837,Luisa Chávez Salazar,Administración,2
+838,Sofía Chávez Ibarra,Derecho,4
+839,Gloria Herrera Flores,Ingeniería en Negocios,6
+840,Claudia Mendoza Navarro,Contaduría,4
+841,Mariana Morales Chávez,Actuaría,1
+842,Gloria Soto Gómez,Relaciones Internacionales,3
+843,Joaquín Ramírez Fuentes,Ciencia de Datos,7
+844,Adrián Morales Salazar,Actuaría,9
+845,Carlos González Ramírez,Ciencia de Datos,1
+846,Víctor Cervantes Ramírez,Ingeniería en Negocios,6
+847,Leonardo Jiménez Domínguez,Ciencia Política,9
+848,Silvia Chávez Soto,Ciencia de Datos,5
+849,Emilio Gutiérrez Cervantes,Ciencia Política,9
+850,Mónica Juárez Ramírez,Derecho,6
+851,Óscar Navarro Campos,Computación,1
+852,Gloria González Gutiérrez,Ingeniería en Negocios,6
+853,Ximena Pérez Álvarez,Economía,6
+854,Santiago Díaz Peña,Computación,9
+855,Gloria Álvarez Fuentes,Matemáticas Aplicadas,3
+856,Lucía Navarro Gutiérrez,Actuaría,1
+857,Santiago Gutiérrez Rodríguez,Ingeniería Industrial,4
+858,Andrés Pacheco Gutiérrez,Actuaría,2
+859,Natalia Rodríguez Gómez,Ingeniería Industrial,6
+860,Ángel Luna Díaz,Economía,4
+861,Andrea Martínez Ávila,Economía,6
+862,Jorge Chávez Torres,Derecho,6
+863,Ana Castro Ibarra,Actuaría,5
+864,Ana Ibarra Rodríguez,Ingeniería en Negocios,5
+865,Gloria Gutiérrez Mendoza,Matemáticas Aplicadas,9
+866,Patricia Álvarez Hernández,Matemáticas Aplicadas,8
+867,Diana González Castro,Administración,2
+868,Daniel Pérez Rodríguez,Ingeniería en Negocios,6
+869,Carlos Ávila Salazar,Actuaría,1
+870,Óscar Soto Moreno,Ingeniería Industrial,4
+871,Ximena Morales Ávila,Ingeniería Industrial,6
+872,Ricardo Rojas Ortiz,Ingeniería Industrial,6
+873,Mariana Vargas Romero,Ciencia Política,5
+874,Patricia Chávez Peña,Ciencia Política,2
+875,Jorge Fuentes Ruiz,Derecho,4
+876,Gabriel Navarro Mendoza,Ingeniería en Negocios,6
+877,Emilio Guerrero Chávez,Ciencia de Datos,2
+878,Rodrigo Ortiz Ruiz,Administración,6
+879,Luisa Guerrero Reyes,Ingeniería en Negocios,5
+880,Ángel Reyes Ibarra,Matemáticas Aplicadas,2
+881,Ricardo Moreno Salazar,Matemáticas Aplicadas,9
+882,Sebastián Rivera Herrera,Matemáticas Aplicadas,3
+883,Adrián Gutiérrez Vázquez,Computación,4
+884,Renata Domínguez Álvarez,Actuaría,1
+885,Joaquín Sánchez Díaz,Ingeniería en Negocios,7
+886,Ximena Romero Cruz,Ciencia de Datos,3
+887,Iván Morales Hernández,Actuaría,1
+888,Regina Juárez Ortiz,Relaciones Internacionales,10
+889,Diana Vázquez Luna,Administración,4
+890,Elena Gutiérrez Vázquez,Ingeniería Industrial,7
+891,Diana Cruz Álvarez,Administración,4
+892,Regina Salazar Navarro,Ingeniería en Negocios,3
+893,Mateo Romero Peña,Matemáticas Aplicadas,8
+894,Gabriel Díaz Rodríguez,Contaduría,3
+895,Mateo Rodríguez Álvarez,Ingeniería en Negocios,1
+896,Diego Pacheco Ruiz,Derecho,10
+897,Daniela Soto Ávila,Ciencia de Datos,9
+898,Sofía Castillo Hernández,Actuaría,10
+899,Héctor Reyes Flores,Ciencia de Datos,7
+900,Sebastián Castillo Flores,Relaciones Internacionales,7
+901,Daniel Hernández Medina,Ingeniería Industrial,8
+902,Jorge Ruiz Soto,Contaduría,5
+903,Adrián Pacheco Jiménez,Derecho,7
+904,Jorge Guerrero Campos,Contaduría,5
+905,Lucía García Soto,Contaduría,10
+906,Andrea Peña Reyes,Economía,4
+907,Renata Reyes Morales,Matemáticas Aplicadas,6
+908,Bárbara Medina Campos,Contaduría,4
+909,Andrea Juárez Luna,Ciencia Política,3
+910,Leonardo Cervantes Morales,Economía,10
+911,Pablo Medina Morales,Economía,8
+912,Valeria Morales Flores,Computación,5
+913,Bárbara Flores Martínez,Matemáticas Aplicadas,7
+914,Gloria Sánchez Peña,Derecho,4
+915,Marco Díaz Aguilar,Matemáticas Aplicadas,6
+916,Tomás Guerrero Hernández,Ciencia Política,2
+917,Adrián Vázquez Rivera,Derecho,4
+918,Ximena Ortiz Vargas,Derecho,8
+919,Alma Rojas Ruiz,Ingeniería en Negocios,7
+920,Alma Jiménez Pacheco,Ciencia Política,2
+921,Santiago García Castillo,Derecho,5
+922,Bárbara Hernández Navarro,Economía,7
+923,Pablo Campos Ruiz,Ingeniería Industrial,7
+924,Alejandro Ávila Medina,Economía,4
+925,Andrés Morales Chávez,Ingeniería Industrial,4
+926,Regina Álvarez Luna,Derecho,6
+927,Paula Reyes Rivera,Ciencia de Datos,2
+928,Alejandro Campos Vázquez,Derecho,4
+929,Daniela Reyes Sánchez,Ciencia Política,1
+930,Pablo Ávila Reyes,Ingeniería en Negocios,3
+931,Lucía Soto Mendoza,Ciencia Política,2
+932,Karla Rojas Chávez,Ingeniería Industrial,7
+933,Gloria Castillo Moreno,Ingeniería en Negocios,4
+934,Héctor Reyes Hernández,Ingeniería en Negocios,5
+935,Mateo López Ávila,Economía,4
+936,Tomás Ibarra Vázquez,Matemáticas Aplicadas,5
+937,Julia Soto Juárez,Actuaría,7
+938,Lucía Guerrero Vargas,Relaciones Internacionales,5
+939,Isabel González Rodríguez,Ingeniería en Negocios,5
+940,Leonardo Aguilar Chávez,Ingeniería en Negocios,5
+941,Ángel Moreno Luna,Matemáticas Aplicadas,5
+942,Héctor Hernández Fuentes,Ingeniería en Negocios,4
+943,Sofía Ortiz Guerrero,Ingeniería Industrial,8
+944,Raúl Gómez García,Matemáticas Aplicadas,8
+945,Elena Reyes Flores,Ingeniería en Negocios,5
+946,Fernanda Navarro Gómez,Actuaría,4
+947,Fabián Torres Sánchez,Ingeniería en Negocios,6
+948,Tomás Cruz Luna,Derecho,4
+949,Leonardo Vargas Jiménez,Ingeniería Industrial,4
+950,Karla Domínguez Pacheco,Ciencia Política,3
+951,Fabián Torres Díaz,Matemáticas Aplicadas,5
+952,Andrés Rodríguez Campos,Ingeniería Industrial,7
+953,Miguel Cervantes Luna,Ciencia de Datos,7
+954,Claudia Guerrero Álvarez,Relaciones Internacionales,7
+955,Fabián Vázquez Vargas,Economía,6
+956,Marcela Jiménez Moreno,Administración,5
+957,Renata Chávez Ruiz,Derecho,7
+958,Julia Moreno Ruiz,Contaduría,2
+959,Natalia Salazar Ramírez,Ciencia de Datos,4
+960,Mariana Salazar Mendoza,Relaciones Internacionales,7
+961,Paula Vargas Juárez,Derecho,7
+962,Eduardo Gómez Álvarez,Relaciones Internacionales,3
+963,Eduardo Ibarra Guerrero,Administración,5
+964,Andrés Ibarra Vargas,Actuaría,5
+965,Valeria López Peña,Ciencia Política,2
+966,Gabriel Navarro López,Derecho,3
+967,Mateo Martínez Chávez,Economía,6
+968,Daniela Jiménez Domínguez,Actuaría,5
+969,Iván González Romero,Contaduría,5
+970,Bárbara Ávila Reyes,Ciencia de Datos,1
+971,Leonardo García Soto,Relaciones Internacionales,6
+972,Alma Rodríguez Peña,Ingeniería Industrial,8
+973,Patricia Ortiz Flores,Ingeniería en Negocios,1
+974,Alma Sánchez Rojas,Derecho,6
+975,Iván Juárez Moreno,Ingeniería Industrial,6
+976,Santiago González Salazar,Contaduría,10
+977,Emilio Rojas Luna,Derecho,4
+978,Mateo Ruiz Rivera,Ciencia Política,6
+979,Ángel Hernández Cruz,Ingeniería en Negocios,6
+980,Julia González Ramírez,Relaciones Internacionales,6
+981,Mariana Flores Pérez,Matemáticas Aplicadas,7
+982,Silvia Chávez Ruiz,Ciencia Política,6
+983,Regina Pacheco Campos,Contaduría,4
+984,Eduardo Gutiérrez Vázquez,Administración,3
+985,Luisa Álvarez Ávila,Ciencia Política,4
+986,Héctor Ávila Ávila,Derecho,5
+987,Renata Romero Mendoza,Ingeniería Industrial,7
+988,Ximena Díaz Salazar,Economía,6
+989,Verónica Ortiz Mendoza,Derecho,5
+990,Julia Castro Domínguez,Matemáticas Aplicadas,4
+991,Andrés Reyes Álvarez,Relaciones Internacionales,8
+992,Silvia Pacheco Ramírez,Computación,5
+993,Paula Pacheco Ruiz,Relaciones Internacionales,7
+994,Isabel Navarro Guerrero,Economía,7
+995,Andrés Castro Rojas,Derecho,7
+996,Santiago Medina Reyes,Ciencia Política,10
+997,Rodrigo Medina Vargas,Matemáticas Aplicadas,4
+998,Gloria González Domínguez,Actuaría,3
+999,Jorge Reyes Torres,Derecho,6
+1000,Javier Hernández Fuentes,Ciencia Política,4
+1001,Alejandro Rodríguez Sánchez,Relaciones Internacionales,6
+1002,Paula Chávez Hernández,Ingeniería en Negocios,4
+1003,Patricia Martínez Reyes,Ciencia de Datos,4
+1004,Carlos Vargas Reyes,Administración,3
+1005,Isabel Moreno Castro,Actuaría,4
+1006,Alma Gómez Campos,Computación,9
+1007,Karla Chávez Ibarra,Ciencia Política,7
+1008,Leonardo Torres Campos,Contaduría,5
+1009,Julia Fuentes Gómez,Ingeniería Industrial,10
+1010,Patricia Ávila Fuentes,Contaduría,4
+1011,Jorge Soto Jiménez,Ciencia de Datos,5
+1012,Víctor García García,Derecho,5
+1013,Natalia Medina Cervantes,Ingeniería Industrial,9
+1014,Alejandro Ortiz Vargas,Economía,7
+1015,Emilio González Hernández,Ingeniería Industrial,9
+1016,Paula Hernández Gómez,Contaduría,2
+1017,Diana Soto Mendoza,Administración,5
+1018,Daniela Álvarez Jiménez,Contaduría,5
+1019,Emilio Hernández Cervantes,Administración,7
+1020,Regina Campos Salazar,Computación,6
+1021,Lucía Guerrero Guerrero,Actuaría,1
+1022,Ana Cruz Díaz,Economía,7
+1023,Andrea Cervantes Vázquez,Computación,6
+1024,Santiago Peña Hernández,Ingeniería Industrial,8
+1025,Mariana Soto Torres,Economía,8
+1026,Renata Domínguez Mendoza,Ingeniería Industrial,8
+1027,Alma Guerrero Álvarez,Derecho,7
+1028,Diego Domínguez Medina,Economía,3
+1029,Daniela Flores Rodríguez,Derecho,5
+1030,Paula Domínguez Pacheco,Contaduría,6
+1031,Lucía Moreno Pacheco,Economía,5
+1032,Rosa Guerrero Rivera,Derecho,4
+1033,Karla Vargas Torres,Ingeniería Industrial,6
+1034,Óscar Gómez Álvarez,Ciencia de Datos,3
+1035,Víctor Fuentes Martínez,Economía,4
+1036,Rodrigo García Sánchez,Derecho,7
+1037,Mónica Ruiz Díaz,Matemáticas Aplicadas,4
+1038,Sebastián Díaz González,Economía,6
+1039,Luisa Vargas Ramírez,Ciencia Política,6
+1040,Mónica Luna Ortiz,Relaciones Internacionales,6
+1041,Isabel Pérez Rodríguez,Ingeniería Industrial,5
+1042,Silvia Fuentes Flores,Economía,8
+1043,Gloria Díaz Torres,Economía,7
+1044,Verónica Juárez Jiménez,Ingeniería Industrial,6
+1045,Rodrigo Ramírez Medina,Relaciones Internacionales,6
+1046,Fernanda Hernández Reyes,Computación,5
+1047,Sebastián Herrera Vázquez,Ciencia Política,6
+1048,Alejandro Gómez Gutiérrez,Administración,2
+1049,Jorge Gómez Álvarez,Computación,5
+1050,Marcela Sánchez Gutiérrez,Ingeniería en Negocios,4
+1051,Pablo Gómez Martínez,Computación,5
+1052,Gabriel Sánchez Fuentes,Ciencia de Datos,7
+1053,Ángel Hernández Pacheco,Derecho,7
+1054,Marcela Cruz Ortiz,Actuaría,1
+1055,Elena Pacheco Ruiz,Relaciones Internacionales,5
+1056,Bárbara García Medina,Actuaría,5
+1057,Diana Díaz Luna,Computación,2
+1058,Regina Díaz Cervantes,Computación,4
+1059,Natalia Campos Castro,Contaduría,5
+1060,Marcela Flores Navarro,Derecho,6
+1061,Mateo Medina Vargas,Matemáticas Aplicadas,7
+1062,Rosa Vázquez Álvarez,Matemáticas Aplicadas,6
+1063,Leonardo Pérez Herrera,Ingeniería Industrial,4
+1064,Adrián Rivera Ortiz,Ciencia de Datos,3
+1065,Ximena Soto Ruiz,Matemáticas Aplicadas,9
+1066,Rodrigo Rojas Vázquez,Derecho,7
+1067,Eduardo Peña Guerrero,Matemáticas Aplicadas,5
+1068,Alejandro Campos Rodríguez,Computación,2
+1069,Emilio Salazar Sánchez,Relaciones Internacionales,6
+1070,Marcela Rivera López,Ciencia de Datos,1
+1071,Tomás Pacheco Pérez,Administración,2
+1072,Luisa Rojas Luna,Economía,6
+1073,Paulina Luna Cruz,Contaduría,8
+1074,Mateo Ramírez Hernández,Matemáticas Aplicadas,3
+1075,Paula Juárez Reyes,Derecho,4
+1076,Rodrigo Álvarez Torres,Computación,2
+1077,Héctor Torres Soto,Ciencia Política,10
+1078,Joaquín Torres Flores,Ingeniería en Negocios,6
+1079,Andrea Pacheco Navarro,Ingeniería Industrial,6
+1080,Ricardo Pérez Chávez,Actuaría,6
+1081,Sebastián Gómez Reyes,Economía,6
+1082,Mariana Gómez Gómez,Computación,3
+1083,Verónica Díaz Chávez,Economía,9
+1084,Silvia Campos Reyes,Actuaría,1
+1085,Natalia Vargas Navarro,Relaciones Internacionales,4
+1086,Eduardo Martínez Castillo,Computación,6
+1087,Marcela Romero Gutiérrez,Computación,8
+1088,Luisa Herrera Hernández,Derecho,7
+1089,Héctor Díaz Cervantes,Ingeniería Industrial,9
+1090,Andrés García Torres,Contaduría,9
+1091,Marco Hernández Pacheco,Computación,2
+1092,Silvia Flores Gutiérrez,Contaduría,3
+1093,Sofía Pacheco Rodríguez,Computación,2
+1094,Marcela Moreno Cervantes,Derecho,5
+1095,Luisa Rojas Domínguez,Relaciones Internacionales,8
+1096,Bárbara Pacheco Romero,Economía,6
+1097,Pablo Chávez Campos,Ingeniería en Negocios,4
+1098,Marco Rivera Navarro,Ingeniería Industrial,6
+1099,Tomás Cervantes García,Computación,1
+1100,Valeria Reyes Rivera,Actuaría,2
+1101,Rosa Soto Ramírez,Computación,8
+1102,Mariana Flores Hernández,Actuaría,7
+1103,Marco Navarro Cervantes,Ciencia de Datos,6
+1104,Camila Mendoza Díaz,Contaduría,5
+1105,Santiago Martínez Torres,Economía,7
+1106,Mónica Álvarez Cruz,Ingeniería Industrial,8
+1107,Rosa Torres Ruiz,Contaduría,6
+1108,Silvia Pacheco López,Computación,2
+1109,Verónica Hernández Medina,Relaciones Internacionales,7
+1110,Sebastián Soto García,Ingeniería Industrial,10
+1111,Luisa Ruiz Pérez,Ingeniería Industrial,9
+1112,Sofía Rivera Ávila,Ingeniería Industrial,6
+1113,Mariana Hernández Castillo,Derecho,3
+1114,Adrián Chávez Salazar,Ingeniería en Negocios,7
+1115,Javier Navarro Morales,Relaciones Internacionales,7
+1116,Diana González Gutiérrez,Derecho,3
+1117,Paula Rodríguez Rojas,Derecho,5
+1118,Daniela Reyes Álvarez,Ingeniería Industrial,7
+1119,Isabel Guerrero Luna,Ciencia de Datos,1
+1120,Rodrigo Castro Juárez,Ciencia de Datos,1
+1121,Natalia Medina Ibarra,Derecho,7
+1122,Ángel Herrera Ibarra,Ciencia Política,3
+1123,Regina Guerrero Hernández,Administración,6
+1124,Paulina Rodríguez Rojas,Ciencia de Datos,1
+1125,Raúl Ramírez Castillo,Contaduría,4
+1126,Ana Guerrero Chávez,Ciencia Política,5
+1127,Julia Rodríguez Álvarez,Administración,3
+1128,Luisa Rivera Sánchez,Derecho,7
+1129,Víctor Cruz Gómez,Ingeniería en Negocios,8
+1130,Tomás Rodríguez Ruiz,Relaciones Internacionales,8
+1131,Javier Luna Vázquez,Ingeniería Industrial,7
+1132,Karla Fuentes Pérez,Ciencia Política,4
+1133,Tomás Ruiz López,Ingeniería Industrial,7
+1134,Renata Ávila López,Derecho,3
+1135,Regina Romero Aguilar,Ingeniería Industrial,7
+1136,Mariana Fuentes Álvarez,Derecho,6
+1137,Marco Cruz Martínez,Matemáticas Aplicadas,5
+1138,Ricardo López Cruz,Derecho,4
+1139,Andrés Soto Peña,Ingeniería Industrial,7
+1140,Víctor Medina Castillo,Ciencia de Datos,2
+1141,Ximena Ávila González,Ciencia de Datos,8
+1142,Javier Mendoza Álvarez,Relaciones Internacionales,3
+1143,Elena Castro Chávez,Derecho,6
+1144,Iván Reyes Hernández,Matemáticas Aplicadas,2
+1145,Carlos Luna Aguilar,Derecho,8
+1146,Daniela Castillo Ruiz,Ciencia Política,4
+1147,Diego Domínguez Moreno,Ciencia de Datos,4
+1148,Regina Chávez Juárez,Computación,8
+1149,Mariana Morales Ruiz,Ingeniería Industrial,7
+1150,Paula Castillo Mendoza,Computación,5
+1151,Silvia Vázquez Vargas,Actuaría,3
+1152,Rosa Luna Juárez,Ingeniería en Negocios,7
+1153,Alejandro Reyes Ávila,Ingeniería en Negocios,6
+1154,Javier Cruz Castillo,Ciencia de Datos,10
+1155,Julia Domínguez Gutiérrez,Administración,8
+1156,Diego López Navarro,Computación,3
+1157,Jorge Cervantes Castillo,Ingeniería en Negocios,3
+1158,Joaquín Ávila Rodríguez,Ingeniería Industrial,5
+1159,Fabián Gómez Juárez,Administración,5
+1160,Isabel Díaz Martínez,Derecho,5
+1161,Óscar Domínguez Salazar,Computación,6
+1162,Silvia Vázquez Rivera,Ciencia Política,6
+1163,Eduardo Ávila Herrera,Administración,8
+1164,Pablo Medina Mendoza,Computación,7
+1165,Mateo Pacheco Torres,Relaciones Internacionales,9
+1166,Mateo Flores Flores,Relaciones Internacionales,5
+1167,Fernanda López Rivera,Actuaría,1
+1168,Raúl Domínguez Rojas,Relaciones Internacionales,7
+1169,Valeria Morales Castro,Ingeniería Industrial,9
+1170,Andrés Rojas Salazar,Computación,3
+1171,Joaquín Pérez Gómez,Matemáticas Aplicadas,6
+1172,Andrea Rodríguez García,Actuaría,3
+1173,Rosa Rodríguez Martínez,Derecho,2
+1174,Jorge Gutiérrez Chávez,Relaciones Internacionales,7
+1175,Andrés Vargas García,Economía,2
+1176,Gabriel García Torres,Relaciones Internacionales,7
+1177,Iván Morales Ibarra,Computación,6
+1178,Emilio Domínguez Díaz,Ciencia de Datos,1
+1179,Natalia Salazar Ibarra,Economía,8
+1180,Fernanda Domínguez Martínez,Contaduría,5
+1181,Andrés Ortiz Medina,Matemáticas Aplicadas,7
+1182,Leonardo Jiménez Ortiz,Derecho,4
+1183,Isabel Pérez Díaz,Computación,4
+1184,Gabriel González Ruiz,Computación,4
+1185,Ricardo Gómez Ruiz,Ingeniería Industrial,6
+1186,Rosa Castillo Guerrero,Derecho,7
+1187,Verónica Cervantes López,Ingeniería Industrial,7
+1188,Daniel Medina Flores,Matemáticas Aplicadas,7
+1189,Diana Luna Luna,Ingeniería en Negocios,3
+1190,Rosa Álvarez Morales,Actuaría,8
+1191,Rosa Martínez Sánchez,Ciencia Política,5
+1192,Silvia García Fuentes,Ciencia de Datos,2
+1193,Ricardo Juárez López,Ingeniería Industrial,1
+1194,Joaquín Martínez Fuentes,Contaduría,4
+1195,Tomás Ramírez Ávila,Ciencia Política,5
+1196,Andrea Juárez López,Computación,5
+1197,Elena Romero Salazar,Ingeniería en Negocios,5
+1198,Mónica Aguilar Hernández,Ciencia de Datos,2
+1199,Pablo Álvarez Romero,Derecho,1
+1200,Luisa Pérez Chávez,Actuaría,4
+1201,Marcela García Hernández,Relaciones Internacionales,6
+1202,Regina Mendoza Juárez,Ingeniería en Negocios,7
+1203,Fabián Reyes Rivera,Relaciones Internacionales,7
+1204,Raúl Aguilar Martínez,Relaciones Internacionales,3
+1205,Víctor Ortiz Díaz,Derecho,6
+1206,Tomás Jiménez Medina,Ciencia Política,6
+1207,Verónica Álvarez Cervantes,Contaduría,5
+1208,Marco Rivera Moreno,Economía,8
+1209,Valeria Guerrero Cervantes,Ingeniería en Negocios,4
+1210,Alma Soto Navarro,Ingeniería Industrial,7
+1211,Natalia Hernández González,Economía,4
+1212,Tomás Soto Vargas,Ciencia de Datos,2
+1213,Claudia Navarro Aguilar,Contaduría,6
+1214,Alejandro Mendoza Luna,Ingeniería en Negocios,5
+1215,Isabel Ortiz González,Ingeniería Industrial,4
+1216,Isabel Salazar Rodríguez,Ciencia de Datos,8
+1217,Pablo Gómez Cruz,Ciencia Política,4
+1218,Renata Ramírez Jiménez,Derecho,7
+1219,Patricia Medina Vázquez,Ciencia de Datos,8
+1220,Karla Vázquez Mendoza,Contaduría,2
+1221,Luisa Medina Chávez,Relaciones Internacionales,6
+1222,Jorge Rivera Aguilar,Ingeniería en Negocios,6
+1223,Luisa Peña Guerrero,Ingeniería Industrial,10
+1224,Eduardo Pérez Guerrero,Economía,8
+1225,Paulina Medina Guerrero,Computación,4
+1226,Ángel Castro Cervantes,Relaciones Internacionales,8
+1227,Sofía Gómez Herrera,Ciencia de Datos,3
+1228,Andrea Martínez Romero,Ingeniería en Negocios,3
+1229,Valeria Ibarra Mendoza,Relaciones Internacionales,8
+1230,Diana Martínez Juárez,Ciencia Política,3
+1231,Carlos Guerrero Herrera,Relaciones Internacionales,2
+1232,Mónica Gutiérrez Rivera,Ciencia Política,6
+1233,Claudia García Juárez,Ciencia Política,7
+1234,Valeria Cruz Juárez,Relaciones Internacionales,4
+1235,Julia Romero Moreno,Administración,3
+1236,Héctor García Cervantes,Ingeniería en Negocios,3
+1237,Miguel Romero Salazar,Ingeniería en Negocios,6
+1238,Emilio Gutiérrez Morales,Administración,5
+1239,Eduardo Ortiz Ortiz,Ingeniería Industrial,4
+1240,Ángel Flores Salazar,Actuaría,1
+1241,Andrea Morales Vázquez,Relaciones Internacionales,7
+1242,Lucía Ortiz Guerrero,Administración,3
+1243,Regina Romero Ávila,Relaciones Internacionales,9
+1244,Joaquín Pérez Ortiz,Ciencia de Datos,1
+1245,Rodrigo Hernández Luna,Ingeniería Industrial,8
+1246,Alejandro Sánchez Jiménez,Ciencia de Datos,5
+1247,Joaquín Rodríguez Aguilar,Ciencia Política,4
+1248,Paula Rivera Fuentes,Economía,1
+1249,Víctor Soto López,Derecho,7
+1250,Diana Castillo Vázquez,Ingeniería en Negocios,4
+1251,Mónica Rivera Hernández,Ingeniería en Negocios,5
+1252,Valeria Flores Torres,Computación,6
+1253,Sebastián Juárez Romero,Ingeniería en Negocios,3
+1254,Tomás Chávez Gómez,Contaduría,7
+1255,Pablo Cruz Ibarra,Ingeniería en Negocios,4
+1256,Eduardo Pérez López,Actuaría,3
+1257,Sofía Martínez Flores,Administración,2
+1258,Fabián Gómez Torres,Ingeniería en Negocios,7
+1259,Héctor Álvarez Moreno,Contaduría,4
+1260,Andrés Rojas Ávila,Ingeniería en Negocios,3
+1261,Emilio Domínguez Castro,Relaciones Internacionales,8
+1262,Marco Rojas Navarro,Actuaría,5
+1263,Mateo Cruz Rodríguez,Actuaría,5
+1264,Renata Moreno Salazar,Ingeniería en Negocios,5
+1265,Javier Castro Vargas,Ingeniería Industrial,10
+1266,Valeria Peña Morales,Derecho,5
+1267,Santiago Jiménez Pérez,Computación,5
+1268,Héctor Reyes García,Administración,5
+1269,Silvia Luna Guerrero,Ingeniería Industrial,5
+1270,Emilio Luna Torres,Ingeniería Industrial,6
+1271,Mónica Díaz Hernández,Matemáticas Aplicadas,8
+1272,Javier Torres Pérez,Derecho,5
+1273,Eduardo Díaz Ibarra,Ingeniería en Negocios,5
+1274,Alejandro Rodríguez Gutiérrez,Matemáticas Aplicadas,8
+1275,Raúl Luna García,Ingeniería en Negocios,3
+1276,Mateo Morales Martínez,Ingeniería Industrial,7
+1277,Emilio Mendoza Ibarra,Administración,6
+1278,Gloria Morales Rojas,Derecho,3
+1279,Camila Herrera Mendoza,Ingeniería Industrial,7
+1280,Marcela Juárez Castillo,Economía,6
+1281,Mónica Castro Pérez,Ciencia Política,2
+1282,Iván Cruz Vargas,Relaciones Internacionales,4
+1283,Elena Herrera Sánchez,Economía,8
+1284,Karla Juárez Gómez,Matemáticas Aplicadas,4
+1285,Leonardo Ortiz Moreno,Ingeniería en Negocios,3
+1286,Bárbara Vázquez Ramírez,Ingeniería Industrial,8
+1287,Miguel Torres Hernández,Ingeniería en Negocios,7
+1288,Iván Gómez Díaz,Economía,9
+1289,Silvia Ruiz Medina,Ciencia Política,6
+1290,Diego García López,Economía,7
+1291,Ricardo Ávila Ibarra,Derecho,6
+1292,Leonardo Soto Hernández,Ingeniería Industrial,6
+1293,Diana Castillo Morales,Administración,2
+1294,Isabel Domínguez Romero,Contaduría,4
+1295,Víctor Cruz Castro,Ciencia Política,5
+1296,Elena Rojas Navarro,Ciencia Política,5
+1297,Luisa Cruz Díaz,Derecho,7
+1298,Julia Guerrero Juárez,Ingeniería Industrial,10
+1299,Ximena González Gutiérrez,Contaduría,2
+1300,Valeria Gómez Hernández,Ingeniería en Negocios,7
+1301,Lucía Rivera Rojas,Actuaría,7
+1302,Carlos Díaz Torres,Economía,4
+1303,Julia Rodríguez Flores,Relaciones Internacionales,7
+1304,Adrián Ortiz Moreno,Matemáticas Aplicadas,8
+1305,Javier Peña Ortiz,Ingeniería Industrial,9
+1306,Camila Jiménez Navarro,Economía,5
+1307,Marcela Álvarez Peña,Economía,6
+1308,Daniela Moreno Álvarez,Ingeniería Industrial,5
+1309,Mónica Navarro Campos,Contaduría,3
+1310,Miguel Cruz Pérez,Relaciones Internacionales,8
+1311,Sofía Álvarez Álvarez,Ingeniería en Negocios,9
+1312,Gabriel Rivera Herrera,Economía,8
+1313,Marco Navarro Navarro,Ingeniería en Negocios,6
+1314,Andrés Hernández Ramírez,Ingeniería en Negocios,3
+1315,Isabel Reyes Reyes,Administración,3
+1316,Jorge Castro Castillo,Ciencia de Datos,1
+1317,Alma Gómez Rojas,Ciencia de Datos,2
+1318,Paulina López Ortiz,Derecho,2
+1319,Daniela Ruiz Navarro,Ciencia Política,4
+1320,Paula Rojas Martínez,Derecho,7
+1321,Sofía Medina Sánchez,Ingeniería en Negocios,5
+1322,Mateo Aguilar Soto,Administración,5
+1323,Adrián Ramírez Pacheco,Ingeniería Industrial,10
+1324,Rodrigo Herrera Ramírez,Relaciones Internacionales,9
+1325,Valeria Castro Navarro,Ingeniería Industrial,10
+1326,Daniela Juárez Juárez,Derecho,3
+1327,Sofía Ibarra Juárez,Ingeniería en Negocios,6
+1328,Paula Gutiérrez Ramírez,Ciencia de Datos,6
+1329,Gloria Domínguez Salazar,Administración,6
+1330,Daniela Castillo Cervantes,Economía,6
+1331,Ángel Aguilar Ramírez,Ingeniería en Negocios,7
+1332,Silvia Chávez Pacheco,Economía,5
+1333,Luisa Cervantes Reyes,Ciencia de Datos,1
+1334,Héctor Martínez Luna,Relaciones Internacionales,8
+1335,Daniela Luna Salazar,Contaduría,5
+1336,Sebastián Torres Ortiz,Actuaría,4
+1337,Rosa Ávila Rivera,Ingeniería Industrial,8
+1338,Raúl Sánchez González,Administración,4
+1339,Javier Álvarez Romero,Economía,8
+1340,Gloria Pacheco Ávila,Ingeniería en Negocios,3
+1341,Raúl Chávez Sánchez,Ingeniería Industrial,7
+1342,Miguel Reyes Campos,Computación,3
+1343,Rodrigo Mendoza Soto,Economía,4
+1344,Joaquín Pacheco Castillo,Ciencia de Datos,1
+1345,Gabriel Reyes Morales,Ingeniería Industrial,4
+1346,Natalia Ávila Ramírez,Computación,4
+1347,Mónica García López,Economía,7
+1348,Joaquín Mendoza Navarro,Relaciones Internacionales,6
+1349,Silvia Hernández Campos,Derecho,3
+1350,Sofía Aguilar Cervantes,Contaduría,4
+1351,Patricia Pacheco Rojas,Actuaría,4
+1352,Elena Gómez Ortiz,Computación,7
+1353,Víctor Jiménez Navarro,Ingeniería en Negocios,5
+1354,Regina Cruz Salazar,Administración,4
+1355,Lucía Aguilar Reyes,Computación,4
+1356,Víctor Gutiérrez Moreno,Ingeniería Industrial,8
+1357,Ximena Romero Álvarez,Relaciones Internacionales,5
+1358,Héctor Rivera Gómez,Derecho,4
+1359,Silvia López Gómez,Derecho,7
+1360,Regina Hernández García,Contaduría,4
+1361,Joaquín Rojas Rivera,Ingeniería Industrial,1
+1362,Joaquín Campos Flores,Ciencia de Datos,1
+1363,Alejandro Ortiz Gómez,Ciencia de Datos,3
+1364,Lucía Medina Navarro,Actuaría,3
+1365,Daniel Rodríguez García,Contaduría,7
+1366,Claudia Sánchez Reyes,Administración,5
+1367,Camila Castro Pérez,Economía,9
+1368,Patricia Guerrero Mendoza,Ciencia de Datos,1
+1369,Paulina López Flores,Derecho,7
+1370,Valeria Peña Cervantes,Derecho,7
+1371,Diego Juárez Gutiérrez,Ingeniería Industrial,8
+1372,Sebastián Morales Moreno,Contaduría,3
+1373,Mónica Peña Reyes,Actuaría,1
+1374,Sofía Reyes Juárez,Ingeniería en Negocios,5
+1375,Fabián Aguilar López,Computación,3
+1376,Diana Domínguez Jiménez,Ciencia de Datos,9
+1377,Bárbara Navarro Fuentes,Matemáticas Aplicadas,7
+1378,Paula Domínguez Campos,Computación,2
+1379,Raúl Pacheco Sánchez,Actuaría,1
+1380,Lucía Rodríguez Vargas,Matemáticas Aplicadas,5
+1381,Raúl Ibarra Salazar,Ingeniería Industrial,5
+1382,Tomás Reyes Luna,Ingeniería en Negocios,7
+1383,Gabriel Gutiérrez Campos,Ciencia de Datos,4
+1384,Ana Salazar Ramírez,Ciencia de Datos,2
+1385,Renata Soto Salazar,Economía,6
+1386,Javier Mendoza Reyes,Relaciones Internacionales,7
+1387,Ximena Salazar Álvarez,Ingeniería en Negocios,5
+1388,Tomás Álvarez Pacheco,Economía,8
+1389,Alejandro Hernández Jiménez,Contaduría,5
+1390,Héctor Martínez Morales,Ingeniería en Negocios,9
+1391,Raúl Castro Castillo,Derecho,4
+1392,Lucía García Juárez,Economía,8
+1393,Fernanda Rivera Peña,Ciencia de Datos,4
+1394,Ángel Castillo Campos,Actuaría,2
+1395,Gloria Cruz Pérez,Relaciones Internacionales,9
+1396,Ricardo Guerrero Álvarez,Ingeniería en Negocios,3
+1397,Diana Morales Torres,Contaduría,5
+1398,Ana Jiménez Soto,Derecho,7
+1399,Ricardo Salazar Ramírez,Relaciones Internacionales,6
+1400,Iván Cervantes Castro,Matemáticas Aplicadas,7
+1401,Gabriel Cruz Navarro,Economía,5
+1402,Luisa Juárez Sánchez,Contaduría,2
+1403,Raúl Gómez Chávez,Economía,5
+1404,Julia Guerrero Ramírez,Ingeniería en Negocios,3
+1405,Isabel Morales Cervantes,Contaduría,6
+1406,Rodrigo Cervantes Juárez,Economía,4
+1407,Fabián Salazar Navarro,Administración,3
+1408,Gabriel Rojas Flores,Relaciones Internacionales,6
+1409,Víctor González Ruiz,Economía,5
+1410,Diana Juárez Reyes,Ciencia Política,1
+1411,Isabel Peña Salazar,Ingeniería Industrial,5
+1412,Renata Luna Ortiz,Matemáticas Aplicadas,8
+1413,Lucía Torres Pérez,Contaduría,4
+1414,Raúl Reyes Vargas,Computación,3
+1415,Patricia Ruiz Vargas,Contaduría,4
+1416,Ángel Peña Ibarra,Ciencia Política,2
+1417,Mónica Herrera Rojas,Ingeniería Industrial,7
+1418,Diana Ávila Castillo,Derecho,4
+1419,Héctor Fuentes Campos,Computación,2
+1420,Tomás Luna Mendoza,Ingeniería en Negocios,5
+1421,Rodrigo Ortiz Álvarez,Derecho,6
+1422,Marcela Morales Guerrero,Actuaría,4
+1423,Paula Ávila Rivera,Ingeniería Industrial,10
+1424,Daniel Aguilar Sánchez,Derecho,7
+1425,Leonardo García Pérez,Computación,5
+1426,Óscar Domínguez Gómez,Computación,6
+1427,Julia Chávez Gómez,Derecho,7
+1428,Daniela Ramírez Ávila,Relaciones Internacionales,9
+1429,Bárbara Moreno Cruz,Matemáticas Aplicadas,8
+1430,Camila Medina Castillo,Relaciones Internacionales,7
+1431,Andrés Romero Vargas,Ciencia de Datos,2
+1432,Valeria Vázquez Rojas,Computación,4
+1433,Daniel Ávila Mendoza,Economía,8
+1434,Silvia Mendoza Fuentes,Derecho,3
+1435,Luisa Guerrero Castillo,Matemáticas Aplicadas,8
+1436,Gabriel Peña Castro,Ciencia de Datos,1
+1437,Ricardo Juárez Ortiz,Economía,7
+1438,Verónica Romero Jiménez,Computación,6
+1439,Daniel Díaz Mendoza,Derecho,7
+1440,Sofía Ramírez Herrera,Derecho,6
+1441,Tomás Torres Mendoza,Contaduría,1
+1442,Elena Salazar López,Ingeniería Industrial,7
+1443,Alejandro Juárez López,Economía,8
+1444,Tomás Medina Castillo,Ingeniería en Negocios,5
+1445,Diana Ortiz Domínguez,Matemáticas Aplicadas,7
+1446,Miguel Castro Guerrero,Ciencia de Datos,3
+1447,Mateo Medina Fuentes,Economía,7
+1448,Daniel Morales Jiménez,Ingeniería en Negocios,5
+1449,Diana García Castillo,Ciencia de Datos,9
+1450,Sofía Moreno Flores,Matemáticas Aplicadas,9
+1451,Patricia Hernández Martínez,Derecho,1
+1452,Regina Cervantes Guerrero,Relaciones Internacionales,6
+1453,Ximena Gómez López,Actuaría,1
+1454,Mariana Ibarra Guerrero,Actuaría,4
+1455,Javier Cruz Salazar,Contaduría,4
+1456,Mónica Navarro Fuentes,Relaciones Internacionales,6
+1457,Alma Ibarra Ibarra,Economía,2
+1458,Ángel Luna Guerrero,Contaduría,5
+1459,Elena González Herrera,Ingeniería en Negocios,3
+1460,Lucía Vargas Ibarra,Administración,3
+1461,Regina Morales Cervantes,Economía,7
+1462,Karla Ibarra González,Contaduría,4
+1463,Eduardo Herrera Ortiz,Derecho,8
+1464,Renata Castro García,Ingeniería en Negocios,4
+1465,Ximena Castillo López,Administración,5
+1466,Silvia Torres Rivera,Economía,6
+1467,Ximena Ruiz Díaz,Derecho,7
+1468,Natalia Flores Jiménez,Ciencia Política,10
+1469,Javier Morales Reyes,Contaduría,3
+1470,Diego Ortiz Morales,Computación,6
+1471,Raúl Aguilar Peña,Derecho,9
+1472,Iván Pacheco González,Ingeniería Industrial,1
+1473,Bárbara García Gutiérrez,Actuaría,5
+1474,Pablo Ruiz Campos,Ingeniería Industrial,7
+1475,Mónica Álvarez Luna,Relaciones Internacionales,9
+1476,Mateo Pérez Mendoza,Ingeniería en Negocios,6
+1477,Daniela Pérez Rivera,Matemáticas Aplicadas,6
+1478,Bárbara Campos Fuentes,Actuaría,2
+1479,Iván Aguilar Cervantes,Relaciones Internacionales,5
+1480,Óscar Martínez Ramírez,Ingeniería Industrial,6
+1481,Alejandro Navarro Luna,Computación,4
+1482,Víctor Aguilar Pérez,Ciencia de Datos,1
+1483,Diana Medina Díaz,Economía,6
+1484,Isabel Soto Ruiz,Ingeniería en Negocios,3
+1485,Bárbara Morales Chávez,Derecho,4
+1486,Silvia Rojas Ortiz,Administración,5
+1487,Víctor Torres Moreno,Ciencia de Datos,9
+1488,Daniel Gutiérrez Castro,Economía,8
+1489,Silvia Rodríguez Peña,Contaduría,6
+1490,Julia Guerrero Navarro,Ciencia de Datos,4
+1491,Ximena Rodríguez Pacheco,Derecho,7
+1492,Óscar Navarro López,Computación,3
+1493,Jorge Cervantes Guerrero,Ciencia Política,4
+1494,Paulina Vázquez Moreno,Contaduría,3
+1495,Daniela Castillo Vázquez,Computación,2
+1496,Marco Rojas Guerrero,Derecho,3
+1497,Patricia Ibarra Domínguez,Administración,7
+1498,Emilio Castillo Chávez,Economía,8
+1499,Carlos Peña Gómez,Actuaría,3
+1500,Julia Moreno Medina,Ciencia de Datos,2
+1501,Julia González Rodríguez,Derecho,8
+1502,Marcela Herrera Reyes,Ciencia de Datos,4
+1503,Leonardo Hernández Romero,Relaciones Internacionales,6
+1504,Adrián Ramírez Domínguez,Actuaría,4
+1505,Iván Domínguez Álvarez,Relaciones Internacionales,8
+1506,Pablo Rodríguez Luna,Actuaría,3
+1507,Miguel Romero Gutiérrez,Matemáticas Aplicadas,6
+1508,Julia Soto Rojas,Ingeniería Industrial,7
+1509,Raúl Campos Gutiérrez,Matemáticas Aplicadas,7
+1510,Eduardo Domínguez Ruiz,Matemáticas Aplicadas,6
+1511,Sebastián Medina Cruz,Derecho,2
+1512,Emilio Hernández Chávez,Ingeniería en Negocios,5
+1513,Mateo Vargas Herrera,Contaduría,3
+1514,Mariana Vázquez Ibarra,Derecho,4
+1515,Óscar Campos Sánchez,Derecho,3
+1516,Silvia López Aguilar,Ciencia de Datos,10
+1517,Paula Ruiz Pérez,Ciencia de Datos,4
+1518,Víctor Martínez López,Computación,3
+1519,Carlos Martínez Álvarez,Contaduría,2
+1520,Sebastián Sánchez Hernández,Ciencia de Datos,4
+1521,Silvia Ruiz Morales,Actuaría,4
+1522,Valeria Navarro Aguilar,Contaduría,5
+1523,Camila Aguilar Mendoza,Actuaría,1
+1524,Mateo Ruiz Ávila,Ingeniería Industrial,5
+1525,Santiago Vargas Chávez,Ciencia Política,6
+1526,Óscar Chávez Flores,Ingeniería Industrial,6
+1527,Eduardo Moreno Torres,Ingeniería en Negocios,4
+1528,Silvia Vargas Chávez,Economía,8
+1529,Camila García Castillo,Computación,2
+1530,Rodrigo Hernández Chávez,Contaduría,3
+1531,Rosa Álvarez Ruiz,Matemáticas Aplicadas,6
+1532,Iván Morales Moreno,Relaciones Internacionales,5
+1533,Javier González Rodríguez,Derecho,4
+1534,Mateo García Medina,Ciencia de Datos,1
+1535,Julia Medina Ortiz,Economía,8
+1536,Fabián Gómez Medina,Ingeniería Industrial,6
+1537,Luisa Ávila Moreno,Derecho,4
+1538,Ángel Ávila Peña,Economía,2
+1539,Víctor Mendoza García,Contaduría,9
+1540,Joaquín Soto Castro,Actuaría,2
+1541,Alejandro Vázquez Morales,Ciencia Política,6
+1542,Alejandro Herrera Navarro,Ingeniería en Negocios,6
+1543,Alejandro Aguilar Hernández,Economía,8
+1544,Mariana González Cervantes,Ingeniería Industrial,3
+1545,Paula Ortiz Martínez,Ingeniería en Negocios,6
+1546,Luisa Campos Herrera,Administración,4
+1547,Alejandro García García,Ciencia de Datos,1
+1548,Víctor Navarro Vázquez,Ciencia de Datos,6
+1549,Diego Moreno Rivera,Contaduría,6
+1550,Eduardo Torres Domínguez,Ciencia Política,5
+1551,Gloria Chávez Castro,Ciencia de Datos,3
+1552,Miguel Ibarra González,Actuaría,4
+1553,Mariana Juárez Jiménez,Relaciones Internacionales,2
+1554,Mateo Luna Vargas,Actuaría,1
+1555,Paula Rodríguez Rodríguez,Matemáticas Aplicadas,5
+1556,Rosa Castillo Torres,Derecho,6
+1557,Bárbara Castro Ramírez,Ingeniería en Negocios,4
+1558,Camila Juárez Luna,Administración,3
+1559,Karla Morales Cruz,Economía,7
+1560,Sebastián Chávez Juárez,Computación,6
+1561,Ángel Romero Romero,Derecho,7
+1562,Regina Moreno Cruz,Economía,5
+1563,Paula Jiménez Aguilar,Ingeniería Industrial,4
+1564,Bárbara Hernández García,Actuaría,2
+1565,Marcela Ortiz Fuentes,Matemáticas Aplicadas,2
+1566,Pablo Morales Pérez,Ciencia Política,6
+1567,Sebastián Campos Chávez,Derecho,5
+1568,Natalia Ortiz Medina,Ingeniería Industrial,3
+1569,Daniel Campos Martínez,Ciencia Política,5
+1570,Paula Herrera Romero,Derecho,4
+1571,Claudia Reyes Rodríguez,Derecho,3
+1572,Patricia Morales Hernández,Ingeniería en Negocios,7
+1573,Raúl Ramírez Domínguez,Economía,7
+1574,Gabriel Rivera López,Contaduría,5
+1575,Marcela Ruiz Guerrero,Ingeniería en Negocios,3
+1576,Valeria Mendoza Vargas,Ingeniería en Negocios,5
+1577,Iván Hernández Soto,Ingeniería en Negocios,4
+1578,Joaquín Rojas Romero,Economía,5
+1579,Alejandro Vargas Rodríguez,Matemáticas Aplicadas,5
+1580,Regina Salazar Díaz,Derecho,7
+1581,Emilio Soto Salazar,Actuaría,3
+1582,Natalia Romero Cruz,Contaduría,6
+1583,Fernanda Ramírez González,Administración,1
+1584,Renata Luna Rodríguez,Ingeniería en Negocios,7
+1585,Mónica López Ramírez,Derecho,6
+1586,Andrea Castillo Navarro,Derecho,3
+1587,Ricardo Martínez Fuentes,Economía,6
+1588,Héctor González López,Actuaría,3
+1589,Tomás Medina Rodríguez,Ciencia de Datos,8
+1590,Regina Luna Cruz,Matemáticas Aplicadas,5
+1591,Paulina Luna Ibarra,Matemáticas Aplicadas,5
+1592,Gabriel Ramírez Salazar,Economía,1
+1593,Carlos Juárez Mendoza,Actuaría,3
+1594,Fabián Rivera Navarro,Relaciones Internacionales,2
+1595,Mónica Castillo Flores,Administración,2
+1596,Andrea Medina Salazar,Actuaría,3
+1597,Sofía Domínguez Ibarra,Economía,5
+1598,Lucía Romero Fuentes,Ingeniería en Negocios,7
+1599,Víctor Fuentes Morales,Derecho,9
+1600,Julia Aguilar González,Derecho,7
+1601,Camila Cruz Cruz,Ingeniería en Negocios,6
+1602,Carlos Mendoza Pérez,Matemáticas Aplicadas,5
+1603,Mónica Rodríguez Rivera,Derecho,4
+1604,Diego García Jiménez,Ciencia Política,2
+1605,Gloria Castro Moreno,Ciencia de Datos,1
+1606,Marcela Flores Díaz,Computación,5
+1607,Paula Ávila Aguilar,Actuaría,1
+1608,Sebastián Peña Guerrero,Computación,3
+1609,Víctor Torres Castillo,Ingeniería en Negocios,6
+1610,Javier Vázquez Flores,Ciencia Política,4
+1611,Andrea Vázquez Pacheco,Relaciones Internacionales,8
+1612,Elena Navarro Ávila,Computación,3
+1613,Luisa García Fuentes,Ingeniería en Negocios,5
+1614,Paulina Rojas Ruiz,Relaciones Internacionales,8
+1615,Ricardo Domínguez Rivera,Administración,3
+1616,Mónica Guerrero Chávez,Administración,3
+1617,Andrés Torres Vargas,Ingeniería Industrial,9
+1618,Ricardo Peña Castro,Ciencia Política,4
+1619,Valeria Vázquez Aguilar,Ingeniería en Negocios,8
+1620,Ximena Cruz Romero,Actuaría,5
+1621,Renata Pacheco Salazar,Computación,5
+1622,Diego Pacheco Rivera,Contaduría,7
+1623,Adrián Romero Domínguez,Ingeniería Industrial,5
+1624,Verónica Domínguez Cervantes,Economía,6
+1625,Leonardo Cervantes Castro,Derecho,4
+1626,Ricardo García Moreno,Economía,5
+1627,Leonardo Medina Luna,Ingeniería Industrial,6
+1628,Gloria Moreno García,Relaciones Internacionales,7
+1629,Sofía Medina Rojas,Relaciones Internacionales,7
+1630,Ricardo Campos Sánchez,Derecho,4
+1631,Lucía Castro Soto,Computación,7
+1632,Fabián Romero Salazar,Ingeniería Industrial,7
+1633,Pablo Reyes Navarro,Computación,6
+1634,Paulina Domínguez García,Ingeniería Industrial,7
+1635,Óscar Luna Álvarez,Ingeniería Industrial,5
+1636,Bárbara Fuentes Ávila,Actuaría,4
+1637,Gabriel Salazar Castillo,Computación,4
+1638,Mateo Álvarez Romero,Ingeniería en Negocios,7
+1639,Raúl Rojas Reyes,Relaciones Internacionales,7
+1640,Ricardo Guerrero Castillo,Contaduría,4
+1641,Natalia González Gómez,Derecho,6
+1642,Carlos Ruiz Álvarez,Ingeniería en Negocios,7
+1643,Raúl Chávez Campos,Ingeniería en Negocios,5
+1644,Miguel Rodríguez Hernández,Ciencia de Datos,3
+1645,Adrián Rivera Salazar,Ciencia de Datos,3
+1646,Héctor Rojas Sánchez,Computación,7
+1647,Iván Rojas Campos,Actuaría,1
+1648,Renata Rivera Romero,Actuaría,7
+1649,Verónica Luna Medina,Administración,6
+1650,Ángel Domínguez López,Derecho,7
+1651,Iván Herrera Castillo,Ingeniería en Negocios,5
+1652,Daniel Moreno Pérez,Contaduría,4
+1653,Ángel Soto Guerrero,Ingeniería Industrial,6
+1654,Diana Morales Vázquez,Ingeniería en Negocios,6
+1655,Mateo Pacheco García,Ciencia de Datos,8
+1656,Daniel Cervantes Luna,Ingeniería Industrial,5
+1657,Ana Ibarra González,Economía,4
+1658,Bárbara Sánchez Soto,Computación,3
+1659,Sofía Aguilar López,Economía,4
+1660,Santiago Pérez García,Matemáticas Aplicadas,5
+1661,Silvia Fuentes Vázquez,Administración,3
+1662,Marcela Cervantes Hernández,Relaciones Internacionales,5
+1663,Verónica Jiménez Soto,Economía,6
+1664,Daniel Campos Ramírez,Ciencia Política,7
+1665,Carlos Navarro Rojas,Derecho,6
+1666,Pablo Jiménez Juárez,Relaciones Internacionales,8
+1667,Natalia Guerrero Chávez,Relaciones Internacionales,8
+1668,Daniela Navarro Rivera,Ingeniería en Negocios,4
+1669,Claudia Morales González,Matemáticas Aplicadas,9
+1670,Joaquín Ibarra Martínez,Ciencia de Datos,5
+1671,Tomás Aguilar Mendoza,Derecho,3
+1672,Ricardo Rodríguez Salazar,Contaduría,5
+1673,Raúl Rivera Fuentes,Economía,6
+1674,Andrea Peña Vázquez,Economía,7
+1675,Diana Vargas Morales,Relaciones Internacionales,6
+1676,Alejandro Ramírez Rodríguez,Ingeniería en Negocios,6
+1677,Tomás Aguilar Castro,Relaciones Internacionales,7
+1678,Rodrigo Rojas Torres,Derecho,6
+1679,Marcela Rivera Domínguez,Administración,6
+1680,Fabián Gómez Castillo,Contaduría,5
+1681,Regina Cruz Castillo,Economía,9
+1682,Silvia Ortiz Ortiz,Ingeniería en Negocios,10
+1683,Gloria Martínez Sánchez,Ciencia de Datos,4
+1684,Mónica Cervantes Guerrero,Economía,6
+1685,Jorge Sánchez Moreno,Ingeniería en Negocios,6
+1686,Regina Guerrero Peña,Ingeniería Industrial,7
+1687,Fernanda Morales Jiménez,Ingeniería Industrial,7
+1688,Daniel Ramírez Romero,Economía,5
+1689,Sebastián Pérez Castro,Derecho,1
+1690,Renata Ávila Pacheco,Ciencia de Datos,8
+1691,Jorge Ibarra Fuentes,Actuaría,1
+1692,Emilio Reyes Domínguez,Contaduría,5
+1693,Mónica Gutiérrez Ramírez,Administración,4
+1694,Santiago Díaz Ibarra,Ciencia de Datos,3
+1695,Paulina Pacheco Mendoza,Matemáticas Aplicadas,5
+1696,Leonardo Vázquez Luna,Ciencia Política,6
+1697,Paulina Pérez Mendoza,Ingeniería en Negocios,8
+1698,Paula Soto Luna,Ciencia de Datos,2
+1699,Camila Cervantes Campos,Relaciones Internacionales,9
+1700,Ximena Rodríguez Ávila,Matemáticas Aplicadas,1
+1701,Sofía Ruiz Salazar,Matemáticas Aplicadas,8
+1702,Isabel Ávila Juárez,Ingeniería Industrial,9
+1703,Leonardo Díaz Rojas,Matemáticas Aplicadas,8
+1704,Iván Pacheco Vázquez,Matemáticas Aplicadas,8
+1705,Leonardo Rojas Medina,Contaduría,3
+1706,Sebastián Campos Peña,Derecho,9
+1707,Marco Gómez Herrera,Contaduría,6
+1708,Héctor Ávila Gutiérrez,Relaciones Internacionales,8
+1709,Adrián Álvarez Campos,Relaciones Internacionales,6
+1710,Claudia Martínez Rojas,Ciencia Política,4
+1711,Diego Ibarra Gutiérrez,Ingeniería Industrial,8
+1712,Tomás Vázquez Fuentes,Economía,5
+1713,Andrea Pérez Jiménez,Relaciones Internacionales,6
+1714,Paulina Chávez García,Contaduría,5
+1715,Andrea Torres Reyes,Contaduría,3
+1716,Regina Juárez Peña,Contaduría,3
+1717,Andrés Rojas Luna,Ciencia de Datos,1
+1718,Lucía Soto Medina,Ingeniería en Negocios,6
+1719,Héctor Hernández González,Ciencia Política,3
+1720,Gloria Cervantes Mendoza,Derecho,4
+1721,Natalia Soto Castillo,Ingeniería en Negocios,6
+1722,Karla Fuentes Luna,Administración,5
+1723,Ximena García Ibarra,Ciencia de Datos,2
+1724,Iván Reyes Cervantes,Derecho,3
+1725,Miguel Luna Cervantes,Relaciones Internacionales,9
+1726,Alma Álvarez Ávila,Contaduría,5
+1727,Ximena Castillo Ibarra,Economía,5
+1728,Ximena Rodríguez Rodríguez,Ingeniería Industrial,5
+1729,Raúl Sánchez Ruiz,Ingeniería en Negocios,4
+1730,Andrea Mendoza Medina,Ciencia Política,2
+1731,Luisa Gómez Reyes,Contaduría,7
+1732,Ana Domínguez Rivera,Economía,6
+1733,Rodrigo Guerrero Chávez,Matemáticas Aplicadas,5
+1734,Marco Pacheco Álvarez,Contaduría,2
+1735,Ricardo Domínguez Soto,Ingeniería Industrial,10
+1736,Bárbara Ramírez González,Actuaría,2
+1737,Sofía Torres Chávez,Derecho,5
+1738,Julia Rojas Juárez,Ingeniería en Negocios,5
+1739,Ximena Morales Jiménez,Economía,8
+1740,Renata Guerrero Ibarra,Ingeniería en Negocios,7
+1741,Leonardo Ruiz Romero,Ciencia Política,5
+1742,Luisa Rodríguez Rodríguez,Matemáticas Aplicadas,5
+1743,Ximena Chávez Díaz,Derecho,6
+1744,Pablo Soto Rojas,Contaduría,4
+1745,Silvia Rivera Cervantes,Administración,4
+1746,Daniela Ruiz Vargas,Contaduría,5
+1747,Mónica Cruz López,Ingeniería Industrial,5
+1748,Alejandro Álvarez Rodríguez,Economía,6
+1749,Mariana Álvarez Peña,Ciencia de Datos,4
+1750,Iván Salazar Medina,Ingeniería en Negocios,4
+1751,Iván Cervantes Martínez,Ciencia Política,4
+1752,Santiago Mendoza Hernández,Ingeniería Industrial,1
+1753,Alma Salazar Hernández,Actuaría,7
+1754,Fabián Jiménez Morales,Ingeniería Industrial,7
+1755,Gloria Álvarez Ibarra,Economía,8
+1756,Joaquín Guerrero Martínez,Computación,3
+1757,Alma Álvarez Flores,Derecho,3
+1758,Luisa Ruiz Martínez,Ingeniería Industrial,4
+1759,Camila Morales Navarro,Ingeniería en Negocios,4
+1760,Elena Ibarra Fuentes,Ingeniería Industrial,8
+1761,Jorge Soto Mendoza,Administración,4
+1762,Rosa Romero Ortiz,Ingeniería en Negocios,4
+1763,Daniela Fuentes González,Relaciones Internacionales,4
+1764,Luisa Guerrero Mendoza,Actuaría,4
+1765,Jorge Navarro Mendoza,Administración,2
+1766,Óscar Aguilar Navarro,Relaciones Internacionales,7
+1767,Renata Pérez Soto,Ciencia Política,9
+1768,Eduardo Mendoza Martínez,Ciencia Política,3
+1769,Raúl Moreno Rojas,Economía,8
+1770,Héctor Sánchez Díaz,Ingeniería Industrial,1
+1771,Gloria Fuentes Castro,Derecho,6
+1772,Marco Moreno Moreno,Ciencia de Datos,7
+1773,Silvia Luna Luna,Ciencia de Datos,3
+1774,Mateo Peña Pacheco,Economía,10
+1775,Camila Rodríguez Vargas,Ingeniería en Negocios,4
+1776,Silvia Hernández Torres,Derecho,6
+1777,Paula Morales Cruz,Administración,3
+1778,Camila Peña Moreno,Relaciones Internacionales,7
+1779,Daniela García Morales,Actuaría,1
+1780,Iván Pérez Rodríguez,Actuaría,7
+1781,Rodrigo Torres López,Economía,6
+1782,Daniel Salazar Álvarez,Ingeniería en Negocios,3
+1783,Iván Vargas Moreno,Ingeniería en Negocios,6
+1784,Javier Luna Álvarez,Derecho,6
+1785,Emilio Álvarez Juárez,Ciencia Política,5
+1786,Isabel Torres Martínez,Ingeniería Industrial,7
+1787,Emilio García Domínguez,Derecho,2
+1788,Paula Pacheco Pacheco,Computación,3
+1789,Gabriel Peña Cervantes,Computación,7
+1790,Camila Ramírez Ibarra,Economía,10
+1791,Daniel Hernández Peña,Ingeniería Industrial,8
+1792,Miguel Rodríguez Rojas,Economía,6
+1793,Patricia Ramírez Navarro,Relaciones Internacionales,8
+1794,Javier Vargas Vargas,Relaciones Internacionales,5
+1795,Sofía Castillo Rivera,Ingeniería Industrial,8
+1796,Santiago Navarro Hernández,Matemáticas Aplicadas,9
+1797,Fernanda Fuentes Ortiz,Ciencia Política,2
+1798,Eduardo Mendoza Ibarra,Matemáticas Aplicadas,5
+1799,Adrián Domínguez Domínguez,Ingeniería en Negocios,3
+1800,Bárbara Rivera Álvarez,Ciencia Política,6
+1801,Carlos Luna Castro,Ingeniería Industrial,8
+1802,Rosa González Castro,Ciencia Política,6
+1803,Patricia Ruiz Domínguez,Computación,2
+1804,Carlos Herrera Vargas,Relaciones Internacionales,5
+1805,Gabriel Morales Castro,Relaciones Internacionales,6
+1806,Raúl Gómez Domínguez,Administración,4
+1807,Víctor Reyes Ruiz,Actuaría,3
+1808,Rosa Castro Chávez,Administración,5
+1809,Elena Jiménez Luna,Computación,4
+1810,Karla Torres Rivera,Relaciones Internacionales,6
+1811,Marco Castro Pérez,Ingeniería Industrial,9
+1812,Mateo Campos Mendoza,Ciencia de Datos,1
+1813,Ángel Moreno Vargas,Relaciones Internacionales,6
+1814,Verónica Morales González,Ingeniería en Negocios,6
+1815,Marcela Ramírez Ruiz,Ciencia Política,2
+1816,Diana Pacheco Soto,Economía,7
+1817,Camila Campos Rodríguez,Matemáticas Aplicadas,8
+1818,Gloria Sánchez Pérez,Relaciones Internacionales,5
+1819,Óscar Vargas Luna,Contaduría,3
+1820,Luisa García Castro,Ciencia Política,3
+1821,Mónica Ortiz Soto,Economía,9
+1822,Andrés Cruz Aguilar,Ingeniería en Negocios,6
+1823,Silvia Romero Rodríguez,Ingeniería Industrial,6
+1824,Sofía Gómez Chávez,Ciencia Política,5
+1825,Ximena Mendoza Vázquez,Derecho,4
+1826,Sebastián Cervantes Herrera,Economía,4
+1827,Ángel López Juárez,Administración,3
+1828,Rodrigo Fuentes Álvarez,Ingeniería en Negocios,5
+1829,Marco García Rodríguez,Matemáticas Aplicadas,8
+1830,Gabriel Vázquez González,Ingeniería Industrial,7
+1831,Regina Cervantes Moreno,Derecho,6
+1832,Tomás Peña Rojas,Ingeniería en Negocios,7
+1833,Gabriel Ávila Pérez,Actuaría,2
+1834,Carlos Chávez Cervantes,Economía,7
+1835,Andrés Mendoza Gómez,Computación,7
+1836,Sofía Castillo Herrera,Matemáticas Aplicadas,3
+1837,Isabel Ruiz Moreno,Ciencia Política,3
+1838,Raúl Castro Morales,Economía,4
+1839,Pablo López Gómez,Administración,4
+1840,Julia Guerrero Peña,Ingeniería en Negocios,3
+1841,Daniela Rojas Pacheco,Derecho,6
+1842,Santiago Romero Castro,Derecho,4
+1843,Daniel Ávila Moreno,Matemáticas Aplicadas,6
+1844,Gabriel Sánchez Díaz,Derecho,2
+1845,Elena Morales Reyes,Derecho,9
+1846,Rosa García Salazar,Ciencia Política,3
+1847,Santiago Castro Cruz,Relaciones Internacionales,7
+1848,Camila González Campos,Administración,2
+1849,Jorge Mendoza González,Economía,9
+1850,Daniel González Sánchez,Computación,6
+1851,Marcela Rodríguez Díaz,Administración,3
+1852,Verónica Navarro Peña,Ciencia de Datos,1
+1853,Diego Campos Herrera,Ingeniería en Negocios,7
+1854,Santiago Campos González,Economía,4
+1855,Daniel Luna García,Ingeniería en Negocios,4
+1856,Fernanda Cervantes Gutiérrez,Actuaría,3
+1857,Regina Chávez Ruiz,Matemáticas Aplicadas,6
+1858,Víctor Martínez Salazar,Economía,8
+1859,Leonardo Aguilar Ávila,Matemáticas Aplicadas,3
+1860,Natalia Ibarra Domínguez,Derecho,4
+1861,Rosa Gómez Torres,Ciencia de Datos,1
+1862,Andrea Cruz Pacheco,Derecho,3
+1863,Eduardo Chávez García,Ciencia Política,3
+1864,Joaquín Domínguez Campos,Economía,10
+1865,Sofía Aguilar Peña,Ingeniería Industrial,7
+1866,Sebastián García Gutiérrez,Ciencia Política,5
+1867,Andrés Reyes Domínguez,Administración,2
+1868,Valeria Aguilar Torres,Ingeniería en Negocios,5
+1869,Marcela Luna Rojas,Derecho,7
+1870,Isabel Vargas Ibarra,Ciencia de Datos,4
+1871,Pablo Luna Ramírez,Relaciones Internacionales,9
+1872,Santiago González Vargas,Ingeniería en Negocios,7
+1873,Regina Pacheco Luna,Ciencia de Datos,3
+1874,Renata Ramírez Rodríguez,Administración,6
+1875,Héctor Castro Luna,Ingeniería en Negocios,3
+1876,Gloria Rivera Gutiérrez,Economía,4
+1877,Héctor Ramírez Torres,Economía,7
+1878,Claudia Gómez Romero,Computación,4
+1879,Fernanda Ávila Castillo,Ciencia de Datos,1
+1880,Marcela Herrera Ortiz,Economía,6
+1881,Ximena Ruiz Gutiérrez,Economía,9
+1882,Lucía Pérez Chávez,Ingeniería en Negocios,3
+1883,Rodrigo Vázquez Gutiérrez,Contaduría,5
+1884,Gabriel Hernández Cervantes,Matemáticas Aplicadas,7
+1885,Julia Aguilar García,Ciencia de Datos,1
+1886,Joaquín Herrera Fuentes,Ciencia Política,6
+1887,Marcela Ortiz Campos,Ciencia de Datos,4
+1888,Emilio Pérez Álvarez,Relaciones Internacionales,5
+1889,Marco Díaz Morales,Ciencia de Datos,4
+1890,Ángel López Flores,Relaciones Internacionales,7
+1891,Bárbara Castillo Álvarez,Ingeniería Industrial,10
+1892,Lucía Flores Guerrero,Ingeniería Industrial,4
+1893,Joaquín Juárez Rodríguez,Ingeniería Industrial,5
+1894,Andrea Domínguez Moreno,Relaciones Internacionales,8
+1895,Ana Vargas Peña,Economía,2
+1896,Mariana Rivera Herrera,Ingeniería Industrial,6
+1897,Lucía Salazar Ávila,Administración,5
+1898,Sofía Vázquez Díaz,Administración,2
+1899,Iván Ortiz Herrera,Administración,4
+1900,Renata Moreno Jiménez,Relaciones Internacionales,6
+1901,Diana Herrera Gutiérrez,Matemáticas Aplicadas,6
+1902,Ximena Mendoza Morales,Relaciones Internacionales,6
+1903,Claudia González Juárez,Computación,3
+1904,Fernanda Pacheco Ávila,Ciencia Política,3
+1905,Marco Herrera Cruz,Relaciones Internacionales,6
+1906,Víctor Guerrero Herrera,Matemáticas Aplicadas,2
+1907,Mónica Ruiz López,Derecho,3
+1908,Eduardo Fuentes González,Economía,6
+1909,Javier Rojas González,Ingeniería Industrial,9
+1910,Tomás Álvarez Ramírez,Ciencia de Datos,4
+1911,Víctor Herrera Gutiérrez,Ciencia Política,9
+1912,Ximena Álvarez Cruz,Ingeniería en Negocios,7
+1913,Patricia González Medina,Ciencia de Datos,3
+1914,Leonardo Ramírez Romero,Ingeniería en Negocios,5
+1915,Lucía Ortiz Ruiz,Administración,4
+1916,Ricardo Ramírez Álvarez,Economía,4
+1917,Iván Rivera Cruz,Derecho,4
+1918,Marco Castillo Gómez,Computación,4
+1919,Iván Torres Sánchez,Actuaría,1
+1920,Verónica Juárez Rojas,Economía,8
+1921,Tomás García López,Ciencia de Datos,2
+1922,Sebastián Navarro Fuentes,Contaduría,4
+1923,Miguel Rivera Campos,Ingeniería en Negocios,8
+1924,Eduardo Vargas Reyes,Economía,9
+1925,Silvia Rivera Domínguez,Derecho,6
+1926,Andrea González Vargas,Matemáticas Aplicadas,3
+1927,Marco Hernández Peña,Ingeniería Industrial,4
+1928,Patricia Vargas Ruiz,Ingeniería Industrial,6
+1929,Fabián Salazar Díaz,Ciencia de Datos,1
+1930,Daniel Sánchez Hernández,Actuaría,1
+1931,Verónica Flores Gómez,Contaduría,6
+1932,Santiago Domínguez Castillo,Ciencia de Datos,1
+1933,Sofía Ruiz Cruz,Ciencia Política,6
+1934,Tomás Jiménez Aguilar,Ciencia Política,8
+1935,Andrés Rivera Díaz,Ciencia de Datos,8
+1936,Alejandro Chávez Torres,Ciencia Política,4
+1937,Ana Ramírez González,Contaduría,6
+1938,Rodrigo Moreno Pacheco,Derecho,7
+1939,Emilio Salazar Vázquez,Derecho,3
+1940,Mariana Rojas Medina,Ingeniería Industrial,7
+1941,Mariana Campos Torres,Matemáticas Aplicadas,6
+1942,Regina Flores Campos,Contaduría,3
+1943,Daniel Ortiz Vázquez,Ciencia de Datos,2
+1944,Renata Morales Luna,Administración,8
+1945,Luisa Flores Jiménez,Ingeniería en Negocios,6
+1946,Diego García Castillo,Economía,7
+1947,Alma Fuentes Juárez,Derecho,7
+1948,Héctor Jiménez Gutiérrez,Derecho,8
+1949,Regina Domínguez Pacheco,Economía,5
+1950,Gloria Domínguez Torres,Ciencia Política,5
+1951,Renata Rojas Chávez,Ciencia de Datos,7
+1952,Karla Hernández Vázquez,Administración,4
+1953,Bárbara Luna Ávila,Ciencia de Datos,3
+1954,Diana Ruiz Martínez,Matemáticas Aplicadas,5
+1955,Ximena Castillo Vázquez,Computación,1
+1956,Verónica Díaz Sánchez,Ingeniería Industrial,6
+1957,Andrés Rodríguez Luna,Ciencia Política,4
+1958,Karla Álvarez Rivera,Derecho,5
+1959,Andrea Mendoza Cruz,Ciencia de Datos,4
+1960,Verónica López Cervantes,Matemáticas Aplicadas,4
+1961,Eduardo Moreno Díaz,Derecho,6
+1962,Mariana Reyes Campos,Derecho,7
+1963,Emilio Domínguez Rivera,Actuaría,3
+1964,Ángel Cervantes Gómez,Ingeniería en Negocios,3
+1965,Iván Sánchez Torres,Economía,5
+1966,Jorge Chávez González,Ingeniería Industrial,4
+1967,Daniela Campos Díaz,Derecho,6
+1968,Mateo Ibarra Soto,Computación,7
+1969,Daniel Sánchez Fuentes,Actuaría,2
+1970,Rodrigo Gutiérrez Díaz,Relaciones Internacionales,5
+1971,Karla Pacheco Pacheco,Administración,2
+1972,Gabriel Ibarra Rojas,Matemáticas Aplicadas,5
+1973,Julia Gutiérrez Vargas,Contaduría,1
+1974,Ángel Pérez Campos,Matemáticas Aplicadas,9
+1975,Andrea Peña Vargas,Ingeniería Industrial,7
+1976,Silvia Campos Morales,Ciencia de Datos,3
+1977,Gabriel González Soto,Economía,7
+1978,Sebastián Mendoza Pérez,Ingeniería en Negocios,3
+1979,Ángel Ibarra Cruz,Ingeniería Industrial,7
+1980,Pablo Pacheco Hernández,Derecho,6
+1981,Eduardo Cervantes Reyes,Administración,4
+1982,Patricia Fuentes Morales,Relaciones Internacionales,9
+1983,Valeria Martínez Jiménez,Ciencia Política,5
+1984,Andrés Rodríguez Chávez,Relaciones Internacionales,3
+1985,Rosa Gómez Rojas,Derecho,5
+1986,Verónica Reyes Luna,Derecho,3
+1987,Camila Castillo Guerrero,Derecho,4
+1988,Gloria López Navarro,Economía,5
+1989,Paulina Rojas Herrera,Matemáticas Aplicadas,5
+1990,Mateo Peña Morales,Relaciones Internacionales,9
+1991,Renata Pacheco Álvarez,Derecho,3
+1992,Daniela Moreno López,Derecho,3
+1993,Alma Sánchez Aguilar,Ingeniería en Negocios,7
+1994,Fernanda Díaz Gutiérrez,Economía,4
+1995,Fabián Morales Luna,Ingeniería en Negocios,3
+1996,Óscar Luna Jiménez,Derecho,7
+1997,Camila Fuentes Ibarra,Ciencia de Datos,3
+1998,Julia López Aguilar,Ciencia Política,6
+1999,Andrés Ruiz Aguilar,Derecho,4
+2000,Ángel Chávez Gómez,Economía,4
+2001,Patricia Vargas Reyes,Actuaría,3
+2002,Lucía Soto Gutiérrez,Ciencia Política,5
+2003,Natalia Reyes López,Derecho,7
+2004,Mónica Peña Martínez,Actuaría,3
+2005,Carlos Rivera Rojas,Economía,6
+2006,Lucía Peña Juárez,Administración,5
+2007,Ximena López Ortiz,Economía,8
+2008,Raúl Aguilar García,Ciencia de Datos,3
+2009,Marcela Vargas Ruiz,Economía,8
+2010,Paulina Soto Pérez,Contaduría,5
+2011,Patricia López Cruz,Matemáticas Aplicadas,4
+2012,Jorge Pérez Herrera,Ingeniería Industrial,5
+2013,Isabel Flores Campos,Economía,8
+2014,Paula Ávila Chávez,Ingeniería Industrial,9
+2015,Natalia Reyes Cervantes,Ciencia de Datos,1
+2016,Víctor Jiménez Pérez,Economía,5
+2017,Diego Ávila Ramírez,Computación,3
+2018,Bárbara Soto Ramírez,Actuaría,2
+2019,Ana González Hernández,Economía,4
+2020,Ximena Cervantes Soto,Ingeniería en Negocios,4
+2021,Daniela Vázquez Medina,Relaciones Internacionales,7
+2022,Lucía Luna Juárez,Ciencia de Datos,4
+2023,Lucía Medina Sánchez,Derecho,6
+2024,Alma Castillo Ramírez,Actuaría,3
+2025,Paula Herrera Ibarra,Ciencia de Datos,4
+2026,Emilio Vargas Rodríguez,Relaciones Internacionales,5
+2027,Regina González López,Ingeniería en Negocios,4
+2028,Paulina Rivera Domínguez,Derecho,5
+2029,Raúl Díaz Juárez,Administración,3
+2030,Adrián Flores Navarro,Economía,7
+2031,Daniela Castro Díaz,Contaduría,6
+2032,Renata Torres Herrera,Derecho,4
+2033,Camila Pérez Medina,Administración,6
+2034,Eduardo Hernández Ruiz,Computación,5
+2035,Jorge Martínez Ibarra,Administración,7
+2036,Jorge Gutiérrez Pacheco,Actuaría,4
+2037,Verónica Rivera Martínez,Economía,4
+2038,Bárbara Gómez Jiménez,Economía,6
+2039,Verónica Juárez Vázquez,Ingeniería Industrial,8
+2040,Claudia Torres Vázquez,Ciencia Política,4
+2041,Renata Flores Martínez,Economía,10
+2042,Natalia Romero Castillo,Ingeniería Industrial,4
+2043,Víctor Gutiérrez Díaz,Relaciones Internacionales,3
+2044,Emilio Cruz Gutiérrez,Derecho,7
+2045,Lucía Díaz Ramírez,Ingeniería Industrial,9
+2046,Santiago Campos Hernández,Matemáticas Aplicadas,5
+2047,Mariana Fuentes Cruz,Ciencia Política,2
+2048,Rodrigo Gómez Aguilar,Economía,7
+2049,Jorge Álvarez Rodríguez,Computación,6
+2050,Lucía Juárez Moreno,Ingeniería Industrial,9
+2051,Carlos Flores Ávila,Actuaría,1
+2052,Mariana Ruiz Chávez,Actuaría,3
+2053,Iván Rivera Romero,Economía,7
+2054,Ángel García Vargas,Derecho,9
+2055,Andrés Ibarra Morales,Administración,6
+2056,Sofía Medina Rodríguez,Relaciones Internacionales,6
+2057,Sofía Domínguez Romero,Ciencia de Datos,9
+2058,Diego Vázquez Castillo,Ciencia de Datos,3
+2059,Marco Mendoza Díaz,Administración,5
+2060,Sebastián Ramírez Pacheco,Administración,2
+2061,Mateo Ramírez Vargas,Derecho,3
+2062,Emilio Peña Rodríguez,Economía,6
+2063,Gloria Juárez Martínez,Ciencia de Datos,3
+2064,Rodrigo Fuentes Navarro,Ingeniería en Negocios,4
+2065,Regina Chávez Gutiérrez,Ingeniería Industrial,6
+2066,Ricardo Fuentes Guerrero,Derecho,3
+2067,Patricia Navarro Salazar,Matemáticas Aplicadas,6
+2068,Diana Rivera Torres,Contaduría,9
+2069,Marcela Vázquez Rojas,Derecho,6
+2070,Eduardo Aguilar Martínez,Economía,10
+2071,Miguel Pérez Guerrero,Ingeniería en Negocios,8
+2072,Mariana Ávila Cervantes,Relaciones Internacionales,6
+2073,Rodrigo Díaz Campos,Computación,4
+2074,Isabel Castro Reyes,Actuaría,10
+2075,Karla Gutiérrez Cruz,Contaduría,5
+2076,Marco Castillo Pérez,Economía,7
+2077,Ángel Navarro Jiménez,Ingeniería en Negocios,3
+2078,Jorge Mendoza Ruiz,Ciencia de Datos,7
+2079,Renata Pérez Moreno,Administración,8
+2080,Regina Ibarra García,Actuaría,1
+2081,Claudia Soto Chávez,Derecho,7
+2082,Rosa García Mendoza,Ingeniería en Negocios,10
+2083,Verónica Campos Torres,Contaduría,3
+2084,Renata Morales López,Matemáticas Aplicadas,6
+2085,Sofía Salazar Pérez,Derecho,3
+2086,Joaquín Romero López,Contaduría,6
+2087,Gloria Peña Ávila,Economía,8
+2088,Marco Peña Romero,Administración,5
+2089,Isabel Navarro Martínez,Relaciones Internacionales,6
+2090,Marcela Herrera Álvarez,Derecho,4
+2091,Diana Guerrero López,Contaduría,7
+2092,Valeria Martínez Guerrero,Ingeniería Industrial,7
+2093,Ricardo Campos Luna,Derecho,6
+2094,Mateo Aguilar Gómez,Matemáticas Aplicadas,9
+2095,Fabián Vargas Castro,Derecho,3
+2096,Alejandro Guerrero Soto,Economía,6
+2097,Patricia Rojas Medina,Derecho,6
+2098,Santiago Chávez Rivera,Actuaría,2
+2099,Julia Mendoza Gómez,Administración,6
+2100,Julia Chávez Herrera,Relaciones Internacionales,4
+2101,Leonardo Herrera Torres,Administración,6
+2102,Isabel Rojas Ortiz,Ciencia de Datos,7
+2103,Luisa Moreno Martínez,Ingeniería en Negocios,9
+2104,Sebastián Herrera Mendoza,Computación,2
+2105,Mateo Aguilar Chávez,Ciencia Política,4
+2106,Fabián Mendoza Gómez,Derecho,5
+2107,Mariana Pacheco Campos,Relaciones Internacionales,8
+2108,Bárbara Domínguez Flores,Ciencia de Datos,3
+2109,Silvia Rivera Rivera,Ingeniería en Negocios,7
+2110,Diego Rojas Moreno,Ingeniería en Negocios,6
+2111,Héctor García Torres,Ingeniería en Negocios,7
+2112,Verónica Chávez Torres,Contaduría,10
+2113,Alma Ávila Ramírez,Computación,5
+2114,Leonardo Salazar Hernández,Ingeniería en Negocios,5
+2115,Ximena Torres Herrera,Administración,2
+2116,Eduardo Guerrero Moreno,Administración,2
+2117,Camila Ávila Cruz,Ingeniería Industrial,8
+2118,Karla Jiménez Flores,Computación,5
+2119,Raúl Mendoza Ruiz,Actuaría,8
+2120,Eduardo Díaz Martínez,Economía,7
+2121,Sofía González González,Ingeniería Industrial,4
+2122,Marcela Torres Pérez,Ingeniería Industrial,10
+2123,Andrés Jiménez Chávez,Derecho,7
+2124,Regina González Torres,Matemáticas Aplicadas,7
+2125,Mariana Díaz Romero,Actuaría,4
+2126,Fernanda Peña Navarro,Ingeniería en Negocios,4
+2127,Joaquín González Pérez,Derecho,5
+2128,Camila Cruz Vázquez,Ingeniería Industrial,9
+2129,Alma Ortiz Moreno,Administración,8
+2130,Joaquín Peña Sánchez,Computación,3
+2131,Fernanda Rivera Gutiérrez,Ciencia Política,5
+2132,Alma Díaz Hernández,Matemáticas Aplicadas,7
+2133,Joaquín Castro Hernández,Ingeniería Industrial,10
+2134,Jorge Soto Díaz,Derecho,4
+2135,Jorge Gutiérrez Ruiz,Computación,3
+2136,Santiago Ibarra Aguilar,Actuaría,4
+2137,Diana Romero Salazar,Administración,5
+2138,Ana Reyes Vargas,Ingeniería Industrial,2
+2139,Tomás Romero Ortiz,Administración,4
+2140,Alejandro Reyes Jiménez,Ingeniería en Negocios,5
+2141,Lucía López Juárez,Economía,8
+2142,Patricia Ruiz Rojas,Ingeniería en Negocios,7
+2143,Fernanda Domínguez Cruz,Ciencia Política,6
+2144,Diana Rivera Salazar,Administración,6
+2145,Pablo Jiménez Moreno,Derecho,6
+2146,Karla Castro Martínez,Contaduría,3
+2147,Paula Ibarra Álvarez,Administración,2
+2148,Julia Rojas González,Ingeniería en Negocios,5
+2149,Ximena Ramírez Luna,Economía,4
+2150,Héctor Soto Gómez,Contaduría,10
+2151,Mariana Gutiérrez Soto,Ingeniería Industrial,5
+2152,Bárbara Sánchez Pacheco,Derecho,6
+2153,Andrés García López,Ingeniería Industrial,5
+2154,Óscar Peña Vázquez,Matemáticas Aplicadas,4
+2155,Lucía Vázquez Gutiérrez,Matemáticas Aplicadas,6
+2156,Andrea Ortiz Rivera,Contaduría,6
+2157,Isabel Ruiz Aguilar,Ingeniería en Negocios,4
+2158,Elena Jiménez Cervantes,Relaciones Internacionales,8
+2159,Patricia Navarro Hernández,Ciencia de Datos,1
+2160,Diana Herrera Gómez,Ingeniería en Negocios,5
+2161,Adrián González Luna,Matemáticas Aplicadas,2
+2162,Ximena Peña Rivera,Ingeniería Industrial,8
+2163,Marcela Moreno Morales,Derecho,6
+2164,Raúl Cruz Cervantes,Ingeniería Industrial,3
+2165,Víctor García Gómez,Contaduría,3
+2166,Óscar Herrera Gómez,Derecho,3
+2167,Emilio Rodríguez Ibarra,Economía,6
+2168,Gabriel Rodríguez Ávila,Ciencia de Datos,1
+2169,Bárbara Campos Vargas,Ingeniería en Negocios,4
+2170,Daniela Torres Jiménez,Ingeniería en Negocios,4
+2171,Paulina Vargas Vargas,Economía,6
+2172,Héctor Ruiz Ramírez,Ingeniería en Negocios,3
+2173,Daniel Ibarra Ruiz,Ingeniería en Negocios,3
+2174,Bárbara Gómez Díaz,Matemáticas Aplicadas,2
+2175,Andrés Domínguez Vargas,Ingeniería Industrial,2
+2176,Rosa Juárez Pacheco,Relaciones Internacionales,9
+2177,Raúl Martínez Mendoza,Computación,4
+2178,Emilio Salazar Ibarra,Contaduría,3
+2179,Alma González Domínguez,Ciencia Política,8
+2180,Daniel López Sánchez,Ingeniería Industrial,6
+2181,Santiago Cervantes Ortiz,Ciencia Política,6
+2182,Alma Guerrero Mendoza,Derecho,3
+2183,Sebastián Guerrero Álvarez,Ingeniería Industrial,8
+2184,Santiago Ibarra Reyes,Actuaría,1
+2185,Mateo Torres Moreno,Ciencia Política,3
+2186,Alma Flores Medina,Computación,7
+2187,Santiago Ávila Navarro,Ingeniería Industrial,7
+2188,Julia Peña Domínguez,Administración,6
+2189,Emilio Soto Rodríguez,Ciencia de Datos,3
+2190,Emilio Gómez Domínguez,Derecho,4
+2191,Silvia Salazar Chávez,Ciencia Política,3
+2192,Ximena Chávez Peña,Ingeniería Industrial,10
+2193,Pablo Flores Ramírez,Matemáticas Aplicadas,3
+2194,Diana Chávez Ruiz,Derecho,4
+2195,Lucía Flores Rivera,Ingeniería Industrial,6
+2196,Renata Gutiérrez Rivera,Ingeniería Industrial,8
+2197,Fabián Juárez Salazar,Actuaría,2
+2198,Miguel Cruz Guerrero,Economía,9
+2199,Rosa Romero Martínez,Relaciones Internacionales,6
+2200,Daniel González Flores,Derecho,6
+2201,Joaquín López Domínguez,Actuaría,3
+2202,Alma Álvarez Moreno,Matemáticas Aplicadas,7
+2203,Renata Cruz Vázquez,Derecho,7
+2204,Héctor Aguilar García,Ingeniería Industrial,9
+2205,Andrés García Flores,Ingeniería Industrial,4
+2206,Gloria Álvarez Pérez,Contaduría,4
+2207,Iván Vázquez Jiménez,Actuaría,6
+2208,Javier Hernández Guerrero,Contaduría,2
+2209,Fernanda Cervantes Torres,Ciencia de Datos,2
+2210,Andrea Salazar Jiménez,Administración,2
+2211,Regina Salazar López,Derecho,7
+2212,Mateo Hernández Campos,Actuaría,1
+2213,Sofía Juárez Cervantes,Derecho,4
+2214,Paula Castillo Pacheco,Ingeniería Industrial,4
+2215,Pablo Soto Jiménez,Ingeniería en Negocios,5
+2216,Mariana Medina Díaz,Computación,4
+2217,Marcela Domínguez Díaz,Actuaría,1
+2218,Gloria Ávila Reyes,Economía,9
+2219,Jorge Jiménez Flores,Ciencia de Datos,1
+2220,Marco Ávila Vargas,Ciencia de Datos,4
+2221,Pablo Medina Cruz,Derecho,6
+2222,Eduardo Mendoza Sánchez,Contaduría,5
+2223,Iván Reyes Herrera,Derecho,7
+2224,Renata Martínez Sánchez,Administración,5
+2225,Adrián García Navarro,Derecho,3
+2226,Renata Pacheco Cruz,Relaciones Internacionales,4
+2227,Mónica Herrera Castillo,Administración,6
+2228,Sebastián Pacheco Moreno,Ciencia Política,3
+2229,Iván Chávez González,Ciencia Política,2
+2230,Julia García Jiménez,Ingeniería Industrial,4
+2231,Luisa Medina Salazar,Derecho,4
+2232,Verónica Domínguez Moreno,Derecho,7
+2233,Rosa Luna Romero,Relaciones Internacionales,7
+2234,Natalia Hernández Chávez,Ingeniería en Negocios,7
+2235,Paula Gómez Ávila,Ciencia Política,6
+2236,Mónica López Navarro,Relaciones Internacionales,8
+2237,Rosa Álvarez Sánchez,Administración,8
+2238,Gloria Sánchez Moreno,Ciencia de Datos,7
+2239,Ximena Guerrero Herrera,Computación,5
+2240,Ricardo López Guerrero,Ingeniería Industrial,10
+2241,Camila Jiménez Fuentes,Ingeniería Industrial,10
+2242,Joaquín Pérez Díaz,Administración,5
+2243,Daniel Rivera Domínguez,Matemáticas Aplicadas,5
+2244,Andrea Ibarra Navarro,Ingeniería Industrial,6
+2245,Regina Cervantes Cervantes,Derecho,5
+2246,Óscar Soto Cervantes,Ciencia Política,8
+2247,Gabriel Pacheco Luna,Ingeniería Industrial,9
+2248,Ángel Salazar Ortiz,Actuaría,2
+2249,Leonardo Navarro Álvarez,Administración,3
+2250,Alma Díaz Vázquez,Computación,2
+2251,Adrián Gutiérrez Fuentes,Derecho,7
+2252,Ana Vargas Juárez,Computación,7
+2253,Javier Gutiérrez Navarro,Derecho,2
+2254,Mónica Cervantes Navarro,Derecho,3
+2255,Elena García Jiménez,Ingeniería en Negocios,6
+2256,Miguel Rodríguez Castro,Contaduría,2
+2257,Andrea Chávez Mendoza,Economía,9
+2258,Rodrigo Flores Ruiz,Contaduría,8
+2259,Silvia Reyes Reyes,Economía,9
+2260,Claudia Medina Moreno,Economía,4
+2261,Ximena Castillo Rodríguez,Matemáticas Aplicadas,6
+2262,Daniel Castillo Salazar,Ingeniería Industrial,7
+2263,Paula Cruz Navarro,Relaciones Internacionales,7
+2264,Karla Pérez Salazar,Computación,6
+2265,Iván Pacheco Aguilar,Ciencia de Datos,4
+2266,Camila Romero Pacheco,Ingeniería Industrial,7
+2267,Diana Reyes Soto,Ingeniería en Negocios,3
+2268,Javier Herrera Moreno,Relaciones Internacionales,6
+2269,Marcela Vargas Castillo,Contaduría,3
+2270,Óscar Cervantes Guerrero,Administración,2
+2271,Valeria López Rivera,Relaciones Internacionales,8
+2272,Paulina Castillo Navarro,Administración,6
+2273,Bárbara Castillo Martínez,Matemáticas Aplicadas,7
+2274,Natalia Domínguez Ávila,Actuaría,6
+2275,Leonardo Castillo Flores,Economía,10
+2276,Javier Moreno Jiménez,Computación,6
+2277,Ximena Peña Cruz,Ciencia de Datos,3
+2278,Mónica Torres Ruiz,Derecho,6
+2279,Regina Moreno Rivera,Economía,9
+2280,Óscar Luna Romero,Ingeniería Industrial,10
+2281,Andrés Romero Castro,Ingeniería Industrial,5
+2282,Daniela Ibarra Pérez,Economía,8
+2283,Héctor Guerrero Campos,Relaciones Internacionales,8
+2284,Verónica Navarro Moreno,Ingeniería Industrial,7
+2285,Paula Castillo Ibarra,Matemáticas Aplicadas,4
+2286,Óscar Reyes Ávila,Computación,2
+2287,Ana Pérez Hernández,Contaduría,6
+2288,Tomás Pérez Chávez,Ingeniería en Negocios,5
+2289,Bárbara López Hernández,Derecho,5
+2290,Claudia Aguilar Díaz,Economía,4
+2291,Héctor Cervantes Ávila,Derecho,7
+2292,Ricardo Romero Guerrero,Ingeniería en Negocios,6
+2293,Miguel Flores Álvarez,Ciencia Política,5
+2294,Julia Luna Cruz,Relaciones Internacionales,5
+2295,Natalia Ramírez Vázquez,Ingeniería Industrial,8
+2296,Diana Rojas Pacheco,Actuaría,2
+2297,Alejandro Morales Castro,Computación,6
+2298,Fabián Rivera Díaz,Actuaría,3
+2299,Eduardo Díaz Hernández,Actuaría,5
+2300,Bárbara Díaz Soto,Computación,2
+2301,Fernanda Rivera Vázquez,Contaduría,7
+2302,Javier Vázquez Torres,Matemáticas Aplicadas,5
+2303,Ricardo Castillo Campos,Ciencia de Datos,4
+2304,Marco Mendoza Hernández,Ciencia de Datos,3
+2305,Fabián Rivera Peña,Ingeniería Industrial,8
+2306,Rosa Moreno Vargas,Matemáticas Aplicadas,4
+2307,Pablo Flores Salazar,Derecho,3
+2308,Emilio Vázquez Castillo,Ingeniería Industrial,7
+2309,Jorge Rivera Ávila,Ingeniería en Negocios,3
+2310,Iván Martínez Torres,Derecho,6
+2311,Alejandro Mendoza Díaz,Contaduría,3
+2312,Ximena Herrera Soto,Derecho,5
+2313,Alma Juárez García,Computación,3
+2314,Mateo Moreno Domínguez,Economía,10
+2315,Joaquín Flores Aguilar,Administración,4
+2316,Eduardo Ávila Campos,Contaduría,7
+2317,Víctor Pérez Pacheco,Ingeniería Industrial,4
+2318,Natalia Aguilar Ávila,Ciencia Política,3
+2319,Daniela Pérez Pacheco,Administración,2
+2320,Diego Campos Cervantes,Ingeniería Industrial,4
+2321,Ángel Gutiérrez Gómez,Administración,6
+2322,Regina Romero Salazar,Relaciones Internacionales,2
+2323,Valeria Hernández Rojas,Ciencia de Datos,2
+2324,Tomás Romero Díaz,Matemáticas Aplicadas,8
+2325,Santiago Ávila Soto,Actuaría,7
+2326,Renata Castillo Ávila,Ingeniería en Negocios,4
+2327,Diana Juárez Fuentes,Ingeniería Industrial,6
+2328,Mateo Reyes Sánchez,Ciencia de Datos,5
+2329,Paulina Guerrero Reyes,Economía,3
+2330,Leonardo Aguilar Navarro,Ingeniería en Negocios,4
+2331,Marco Cruz Castro,Economía,10
+2332,Óscar Rivera Domínguez,Economía,6
+2333,Raúl González Domínguez,Ingeniería Industrial,1
+2334,Tomás Salazar Campos,Ingeniería en Negocios,4
+2335,Paulina Guerrero Rodríguez,Ingeniería Industrial,6
+2336,Ana Torres Vázquez,Ciencia de Datos,4
+2337,Luisa Hernández Fuentes,Ingeniería Industrial,7
+2338,Leonardo Flores Vargas,Administración,2
+2339,Rodrigo López Flores,Matemáticas Aplicadas,9
+2340,Fernanda Herrera Vargas,Ingeniería Industrial,5
+2341,Rosa López Juárez,Computación,4
+2342,Tomás Álvarez Peña,Economía,7
+2343,Diego Ramírez Fuentes,Ingeniería en Negocios,4
+2344,Verónica Juárez García,Administración,4
+2345,Jorge Ramírez Mendoza,Contaduría,2
+2346,Ximena Flores Rodríguez,Contaduría,4
+2347,Emilio Ruiz Moreno,Economía,6
+2348,Alejandro Guerrero Cruz,Ciencia Política,2
+2349,Héctor Ibarra Medina,Administración,2
+2350,Santiago García Castro,Ciencia Política,2
+2351,Sofía Rodríguez García,Derecho,6
+2352,Joaquín López López,Economía,8
+2353,Sebastián Ibarra Jiménez,Matemáticas Aplicadas,6
+2354,Andrés Mendoza Vargas,Relaciones Internacionales,8
+2355,Silvia Chávez Torres,Ingeniería en Negocios,3
+2356,Claudia Reyes Mendoza,Computación,7
+2357,Gloria García Campos,Economía,10
+2358,Óscar Soto Ruiz,Computación,5
+2359,Raúl Pérez Gómez,Relaciones Internacionales,4
+2360,Natalia Vázquez Luna,Contaduría,9
+2361,Emilio González Ibarra,Economía,7
+2362,Andrea Herrera Guerrero,Contaduría,5
+2363,Lucía Pérez Gómez,Relaciones Internacionales,7
+2364,Bárbara Flores Gómez,Ingeniería Industrial,6
+2365,Leonardo López Jiménez,Derecho,6
+2366,Héctor Rivera Juárez,Actuaría,1
+2367,Ángel Álvarez Pérez,Ingeniería Industrial,6
+2368,Óscar López Álvarez,Relaciones Internacionales,5
+2369,Julia Flores García,Ingeniería en Negocios,6
+2370,Ximena Chávez Ortiz,Derecho,5
+2371,Emilio García Ortiz,Ingeniería en Negocios,3
+2372,Marcela Ibarra Rojas,Actuaría,9
+2373,Alejandro Rodríguez Rivera,Economía,7
+2374,Claudia García Castillo,Ingeniería Industrial,5
+2375,Gloria Cruz Salazar,Relaciones Internacionales,8
+2376,Gabriel Pacheco Campos,Ciencia Política,2
+2377,Alejandro Pérez García,Administración,5
+2378,Gloria Castro Domínguez,Ciencia Política,6
+2379,Mariana Rodríguez Flores,Ciencia Política,2
+2380,Raúl Sánchez López,Ingeniería Industrial,10
+2381,Bárbara Sánchez Martínez,Derecho,6
+2382,Alejandro Aguilar Castillo,Contaduría,4
+2383,Adrián Reyes Álvarez,Derecho,3
+2384,Mónica Castillo Sánchez,Derecho,3
+2385,Diana Gómez Morales,Ciencia de Datos,8
+2386,Valeria Moreno Peña,Derecho,4
+2387,Víctor Juárez López,Ingeniería en Negocios,4
+2388,Rosa Ramírez Reyes,Computación,5
+2389,Lucía García Reyes,Matemáticas Aplicadas,6
+2390,Víctor Guerrero Ibarra,Ingeniería Industrial,1
+2391,Paula Rojas Moreno,Economía,7
+2392,Carlos Jiménez Romero,Ingeniería en Negocios,6
+2393,Carlos Cruz Moreno,Ingeniería en Negocios,4
+2394,Renata Aguilar Jiménez,Administración,2
+2395,Ximena Chávez Guerrero,Relaciones Internacionales,6
+2396,Ana Moreno Jiménez,Ciencia de Datos,1
+2397,Lucía Ruiz Torres,Contaduría,2
+2398,Ximena Torres Luna,Matemáticas Aplicadas,8
+2399,Julia López Salazar,Ciencia de Datos,4
+2400,Verónica Cervantes Gutiérrez,Relaciones Internacionales,8
+2401,Jorge Luna Medina,Actuaría,1
+2402,Marcela Campos Moreno,Relaciones Internacionales,6
+2403,Alejandro Salazar Aguilar,Administración,3
+2404,Karla Gómez Salazar,Matemáticas Aplicadas,8
+2405,Fernanda Moreno Moreno,Derecho,2
+2406,Fabián Fuentes Sánchez,Ingeniería Industrial,10
+2407,Héctor Ibarra Campos,Derecho,7
+2408,Ricardo Ortiz Torres,Matemáticas Aplicadas,7
+2409,Patricia Gómez Castro,Economía,6
+2410,Joaquín Torres Peña,Derecho,4
+2411,Verónica Cervantes Vargas,Actuaría,2
+2412,Marco Ibarra Flores,Ciencia de Datos,2
+2413,Óscar Ávila Chávez,Contaduría,4
+2414,Jorge Rivera Romero,Ingeniería Industrial,7
+2415,Leonardo Fuentes Jiménez,Derecho,5
+2416,Marcela Vargas Romero,Contaduría,3
+2417,Karla Mendoza Jiménez,Economía,4
+2418,Silvia Campos Vázquez,Ingeniería en Negocios,3
+2419,Santiago García Gutiérrez,Ingeniería en Negocios,4
+2420,Eduardo Campos Pérez,Administración,2
+2421,Óscar Ramírez Ramírez,Actuaría,10
+2422,Tomás Medina Ortiz,Computación,2
+2423,Diana Gutiérrez Torres,Administración,3
+2424,Silvia González Cervantes,Contaduría,3
+2425,Alejandro Soto Luna,Ciencia de Datos,1
+2426,Miguel Morales Guerrero,Ingeniería Industrial,7
+2427,Mariana Domínguez Romero,Ingeniería Industrial,7
+2428,Paula Aguilar Juárez,Ciencia de Datos,3
+2429,Lucía Castro Cervantes,Ingeniería en Negocios,4
+2430,Gloria Mendoza Luna,Ingeniería en Negocios,5
+2431,Silvia Hernández Jiménez,Ingeniería Industrial,5
+2432,Elena Juárez Castillo,Ingeniería en Negocios,3
+2433,Andrés Castillo Cruz,Matemáticas Aplicadas,8
+2434,Emilio Vargas Ortiz,Computación,3
+2435,Isabel González Gómez,Ciencia de Datos,4
+2436,Gloria Pacheco Vázquez,Administración,5
+2437,Ángel Ortiz Cervantes,Economía,8
+2438,Silvia Soto Gómez,Ciencia de Datos,1
+2439,Miguel Medina Chávez,Derecho,6
+2440,Alejandro Soto Álvarez,Computación,5
+2441,Javier Luna Gómez,Matemáticas Aplicadas,8
+2442,Daniel Cervantes Martínez,Ingeniería en Negocios,3
+2443,Silvia Gómez Castillo,Computación,9
+2444,Diana Díaz Álvarez,Relaciones Internacionales,5
+2445,Andrés Salazar Ávila,Ciencia Política,3
+2446,Paula Gutiérrez Reyes,Ingeniería en Negocios,3
+2447,Paulina Gómez Gutiérrez,Ingeniería en Negocios,5
+2448,Bárbara Peña Castillo,Relaciones Internacionales,4
+2449,Ximena Reyes Rodríguez,Matemáticas Aplicadas,3
+2450,Emilio García Guerrero,Ingeniería en Negocios,5
+2451,Karla Martínez Pérez,Computación,4
+2452,Héctor Ramírez Rodríguez,Economía,9
+2453,Rosa Vargas Ortiz,Economía,4
+2454,Marco García Gómez,Ciencia de Datos,2
+2455,Diego Ramírez Reyes,Ingeniería Industrial,5
+2456,Elena Gutiérrez Castro,Derecho,2
+2457,Adrián Ruiz Hernández,Ciencia de Datos,1
+2458,Pablo Flores Ávila,Ingeniería Industrial,10
+2459,Isabel Romero García,Contaduría,5
+2460,Raúl Romero Sánchez,Ciencia de Datos,2
+2461,Andrés Gutiérrez Campos,Ciencia Política,4
+2462,Gloria Ortiz Sánchez,Relaciones Internacionales,7
+2463,Fernanda Hernández Pérez,Ciencia de Datos,3
+2464,Leonardo Álvarez Guerrero,Ciencia Política,4
+2465,Ximena Romero Ávila,Administración,3
+2466,Natalia Ramírez Herrera,Computación,4
+2467,Julia Morales Moreno,Relaciones Internacionales,9
+2468,Karla Medina Ramírez,Economía,4
+2469,Lucía Medina Hernández,Contaduría,4
+2470,Adrián Fuentes Jiménez,Administración,6
+2471,Héctor Chávez Fuentes,Ingeniería en Negocios,4
+2472,Diana Fuentes Moreno,Derecho,3
+2473,Fabián Navarro Morales,Ingeniería Industrial,6
+2474,Óscar Chávez Jiménez,Ciencia de Datos,3
+2475,Claudia Ortiz Herrera,Computación,6
+2476,Renata Gutiérrez Aguilar,Ingeniería en Negocios,6
+2477,Renata Sánchez Soto,Ingeniería Industrial,5
+2478,Verónica Mendoza Álvarez,Contaduría,5
+2479,Alma Castillo Cruz,Ciencia Política,6
+2480,Valeria Torres Gómez,Administración,2
+2481,Diana Sánchez Ávila,Actuaría,2
+2482,Diana González Moreno,Relaciones Internacionales,9
+2483,Patricia Rodríguez Romero,Ciencia de Datos,3
+2484,Verónica Morales Salazar,Actuaría,2
+2485,Claudia Hernández Morales,Ingeniería en Negocios,6
+2486,Rodrigo Gómez Cruz,Ingeniería en Negocios,6
+2487,Paulina Domínguez Fuentes,Ingeniería Industrial,6
+2488,Verónica Ruiz Castillo,Economía,4
+2489,Natalia Gutiérrez Campos,Ingeniería Industrial,6
+2490,Fernanda Mendoza Chávez,Economía,3
+2491,Jorge Torres Domínguez,Administración,5
+2492,Karla Ramírez Díaz,Ciencia Política,5
+2493,Daniela Fuentes Castro,Economía,8
+2494,Sofía Gutiérrez Ávila,Ciencia Política,3
+2495,Diana Herrera Vázquez,Ingeniería Industrial,6
+2496,Regina Aguilar Vargas,Economía,8
+2497,Santiago Campos Ramírez,Ingeniería Industrial,7
+2498,Claudia Ruiz Mendoza,Computación,3
+2499,Valeria Medina Díaz,Computación,2
+2500,Gabriel Fuentes Salazar,Economía,8
+2501,Luisa Castro Navarro,Ingeniería en Negocios,6
+2502,Ximena Ibarra Jiménez,Contaduría,4
+2503,Mónica Rivera Jiménez,Ciencia Política,4
+2504,Leonardo Gutiérrez Rojas,Derecho,7
+2505,Alejandro Ruiz Fuentes,Economía,10
+2506,Bárbara Ávila Chávez,Economía,8
+2507,Rodrigo Gutiérrez Gutiérrez,Economía,9
+2508,Diego Juárez Pacheco,Matemáticas Aplicadas,6
+2509,Karla Vázquez Rojas,Relaciones Internacionales,8
+2510,Andrea Díaz Vargas,Ingeniería Industrial,5
+2511,Paula Navarro Pacheco,Computación,5
+2512,Gloria Torres Castillo,Contaduría,8
+2513,Iván Morales Reyes,Administración,5
+2514,Daniela Mendoza Herrera,Economía,5
+2515,Mateo López González,Ciencia de Datos,2
+2516,Joaquín Cervantes Luna,Ingeniería Industrial,5
+2517,Elena Aguilar Flores,Matemáticas Aplicadas,4
+2518,Patricia Cervantes Martínez,Derecho,7
+2519,Bárbara Reyes Sánchez,Ingeniería Industrial,10
+2520,Paulina Campos Cervantes,Ingeniería en Negocios,5
+2521,Carlos Aguilar Salazar,Actuaría,1
+2522,Claudia Jiménez Vargas,Ciencia Política,4
+2523,Eduardo Campos Campos,Ingeniería en Negocios,6
+2524,Andrés Cruz Luna,Ciencia Política,4
+2525,Alejandro Morales Guerrero,Ciencia de Datos,3
+2526,Isabel Castillo Álvarez,Ingeniería en Negocios,3
+2527,Óscar Ibarra Torres,Computación,6
+2528,Daniela García Ávila,Ingeniería en Negocios,4
+2529,Fabián García Mendoza,Ingeniería en Negocios,3
+2530,Pablo Díaz Romero,Computación,3
+2531,Emilio Martínez Vargas,Derecho,5
+2532,Leonardo Vargas Herrera,Ingeniería Industrial,10
+2533,Leonardo Gutiérrez Cruz,Economía,9
+2534,Sofía Castro Sánchez,Matemáticas Aplicadas,7
+2535,Valeria Guerrero Flores,Economía,5
+2536,Sofía Medina López,Actuaría,4
+2537,Paulina Herrera Soto,Actuaría,3
+2538,Santiago Fuentes Reyes,Matemáticas Aplicadas,9
+2539,Verónica Pérez Rojas,Economía,5
+2540,Alejandro Vázquez Chávez,Administración,6
+2541,Karla Rivera Jiménez,Actuaría,5
+2542,Gloria Ruiz Gómez,Computación,8
+2543,Paulina Domínguez Herrera,Derecho,4
+2544,Miguel Álvarez Soto,Ingeniería en Negocios,4
+2545,Karla Domínguez Castro,Relaciones Internacionales,3
+2546,Paula Campos Aguilar,Contaduría,3
+2547,Mónica Navarro Flores,Ingeniería Industrial,8
+2548,Ximena Romero Jiménez,Ingeniería Industrial,8
+2549,Raúl Peña Campos,Derecho,5
+2550,Miguel Pérez Pérez,Ciencia Política,3
+2551,Natalia Gutiérrez Flores,Economía,10
+2552,Carlos Rodríguez Campos,Ingeniería Industrial,4
+2553,Ximena Torres Guerrero,Derecho,3
+2554,Paulina Rivera Navarro,Actuaría,6
+2555,Julia Salazar Vargas,Computación,6
+2556,Diana Luna López,Relaciones Internacionales,8
+2557,Paulina Moreno Gómez,Matemáticas Aplicadas,9
+2558,Alma Herrera Salazar,Matemáticas Aplicadas,7
+2559,Verónica Medina Medina,Administración,6
+2560,Alejandro Rivera Torres,Ingeniería Industrial,9
+2561,Tomás Rivera López,Actuaría,4
+2562,Adrián Ibarra Domínguez,Administración,4
+2563,Natalia Díaz Castro,Ingeniería en Negocios,1
+2564,Verónica Peña Soto,Economía,10
+2565,Claudia Álvarez Soto,Ciencia Política,7
+2566,Daniel Ruiz Morales,Computación,4
+2567,Karla Díaz Álvarez,Ingeniería en Negocios,4
+2568,Leonardo Castro Cruz,Matemáticas Aplicadas,7
+2569,Javier Moreno Vázquez,Ciencia Política,3
+2570,Claudia Chávez Chávez,Ciencia Política,2
+2571,Bárbara Martínez López,Derecho,6
+2572,Rodrigo Medina Cervantes,Actuaría,6
+2573,Claudia García Flores,Ciencia de Datos,2
+2574,Raúl Soto Cervantes,Administración,7
+2575,Julia Luna Mendoza,Computación,6
+2576,Daniel Aguilar Flores,Ingeniería en Negocios,5
+2577,Diana Jiménez Díaz,Economía,10
+2578,Tomás Ibarra Rodríguez,Computación,4
+2579,Marco Rivera Herrera,Contaduría,6
+2580,Sebastián Luna Domínguez,Ingeniería en Negocios,6
+2581,Marco Castro Ramírez,Actuaría,2
+2582,Regina Ibarra Álvarez,Ciencia Política,5
+2583,Gabriel Ramírez Ruiz,Ciencia Política,6
+2584,Adrián Navarro Ibarra,Ingeniería Industrial,8
+2585,Miguel Pacheco Campos,Economía,4
+2586,Sebastián Vázquez Guerrero,Matemáticas Aplicadas,5
+2587,Emilio Ruiz Reyes,Derecho,4
+2588,Diego Morales Torres,Economía,8
+2589,Emilio Soto Rivera,Administración,4
+2590,Diana Ortiz Reyes,Computación,3
+2591,Javier Gutiérrez Fuentes,Administración,6
+2592,Gloria Pacheco Álvarez,Derecho,2
+2593,Camila Morales Ávila,Administración,10
+2594,Rosa Rojas Fuentes,Derecho,3
+2595,Fernanda Romero Pacheco,Ciencia de Datos,7
+2596,Patricia García Ruiz,Economía,7
+2597,Mónica Cervantes Ruiz,Ingeniería en Negocios,7
+2598,Gloria Vázquez Rodríguez,Ciencia de Datos,1
+2599,Lucía Pacheco Gómez,Ingeniería en Negocios,3
+2600,Daniela Domínguez Cruz,Ciencia Política,6
+2601,Héctor Hernández Vázquez,Actuaría,4
+2602,Mariana Salazar Pérez,Actuaría,3
+2603,Claudia Vázquez Ramírez,Ingeniería Industrial,8
+2604,Lucía Castillo Martínez,Contaduría,3
+2605,Andrea Cervantes Medina,Relaciones Internacionales,8
+2606,Gloria Medina Ruiz,Computación,4
+2607,Luisa Rivera Díaz,Ciencia de Datos,2
+2608,Santiago Sánchez Morales,Economía,4
+2609,Raúl Juárez Hernández,Computación,3
+2610,Silvia Cruz Herrera,Ciencia de Datos,6
+2611,Marco Ortiz Rodríguez,Ingeniería en Negocios,3
+2612,Iván Cervantes González,Economía,6
+2613,Silvia Hernández Domínguez,Relaciones Internacionales,7
+2614,Leonardo Domínguez Morales,Ciencia Política,4
+2615,Adrián Reyes Castro,Administración,4
+2616,Fabián Jiménez Juárez,Ingeniería en Negocios,4
+2617,Marcela Chávez Cruz,Ciencia Política,6
+2618,Jorge Flores González,Ingeniería Industrial,7
+2619,Paula Domínguez Luna,Ingeniería en Negocios,5
+2620,Silvia Gómez Gómez,Computación,3
+2621,Javier Ortiz Ibarra,Computación,3
+2622,Natalia Pérez Aguilar,Actuaría,1
+2623,Víctor Sánchez Salazar,Contaduría,1
+2624,Paulina Mendoza Morales,Administración,7
+2625,Andrés Guerrero Chávez,Economía,3
+2626,Regina Morales Aguilar,Economía,5
+2627,Óscar Romero Ortiz,Administración,3
+2628,Joaquín Ruiz Gutiérrez,Actuaría,8
+2629,Miguel Ibarra Álvarez,Relaciones Internacionales,3
+2630,Julia Castro Cervantes,Economía,6
+2631,Sebastián Romero Gutiérrez,Ingeniería en Negocios,3
+2632,Paulina Jiménez Pacheco,Matemáticas Aplicadas,5
+2633,Leonardo Herrera Luna,Ingeniería en Negocios,7
+2634,Carlos Campos López,Relaciones Internacionales,6
+2635,Héctor Navarro Hernández,Administración,2
+2636,Regina Rivera Ramírez,Ciencia de Datos,7
+2637,Javier Cervantes Aguilar,Ingeniería Industrial,6
+2638,Bárbara Aguilar Ruiz,Relaciones Internacionales,5
+2639,Iván Cervantes Aguilar,Contaduría,2
+2640,Rodrigo Vargas Juárez,Derecho,5
+2641,Lucía Ruiz Chávez,Matemáticas Aplicadas,8
+2642,Mariana Moreno Aguilar,Actuaría,1
+2643,Leonardo García Gutiérrez,Actuaría,5
+2644,Gloria Ortiz Rojas,Relaciones Internacionales,7
+2645,Diana Díaz Ruiz,Ciencia Política,4
+2646,Silvia Pacheco Navarro,Relaciones Internacionales,8
+2647,Mateo Díaz Cervantes,Ciencia de Datos,8
+2648,Renata Gutiérrez Rojas,Actuaría,4
+2649,Iván Rodríguez Reyes,Actuaría,4
+2650,Ximena Ortiz Castro,Ciencia de Datos,1
+2651,Fabián López Soto,Ciencia de Datos,5
+2652,Fernanda Rodríguez Herrera,Derecho,3
+2653,Jorge Gómez Morales,Computación,2
+2654,Eduardo González Fuentes,Derecho,5
+2655,Diana Luna Castro,Ingeniería Industrial,3
+2656,Lucía Castro Salazar,Ingeniería Industrial,4
+2657,Sebastián Fuentes Cervantes,Ciencia de Datos,6
+2658,Paula Jiménez Campos,Derecho,3
+2659,Gabriel López Chávez,Ingeniería Industrial,8
+2660,Gabriel Campos Campos,Ingeniería en Negocios,7
+2661,Sebastián Aguilar Pacheco,Ciencia de Datos,2
+2662,Lucía Torres Martínez,Ciencia de Datos,5
+2663,Lucía Cruz Navarro,Derecho,3
+2664,Diego Peña Cruz,Actuaría,5
+2665,Emilio Aguilar García,Ingeniería Industrial,6
+2666,Sebastián López Juárez,Ingeniería en Negocios,4
+2667,Santiago Cruz Reyes,Derecho,6
+2668,Ángel Herrera Ramírez,Ciencia de Datos,3
+2669,Renata López Pacheco,Actuaría,6
+2670,Raúl Morales Ramírez,Ingeniería Industrial,5
+2671,Diana Chávez Ortiz,Ciencia Política,4
+2672,Jorge Guerrero Rivera,Derecho,6
+2673,Marco Ramírez Medina,Administración,3
+2674,Adrián Martínez Ávila,Ciencia de Datos,1
+2675,Mariana Juárez Moreno,Derecho,4
+2676,Diego Chávez Torres,Economía,1
+2677,Ángel Soto Ávila,Ingeniería en Negocios,6
+2678,Sebastián Mendoza Chávez,Derecho,3
+2679,Diego Mendoza Juárez,Relaciones Internacionales,7
+2680,Camila Cruz Rodríguez,Contaduría,4
+2681,Eduardo Cruz Pacheco,Derecho,5
+2682,Fabián Peña Reyes,Ingeniería Industrial,4
+2683,Mariana Rodríguez Reyes,Ciencia Política,5
+2684,Fabián Ruiz Jiménez,Actuaría,2
+2685,Sofía Luna Soto,Administración,8
+2686,Bárbara Fuentes Díaz,Administración,4
+2687,Verónica Peña Ávila,Administración,3
+2688,Verónica Castro Ramírez,Derecho,5
+2689,Bárbara Torres Sánchez,Ingeniería en Negocios,4
+2690,Carlos Mendoza González,Derecho,7
+2691,Camila Ávila Herrera,Matemáticas Aplicadas,8
+2692,Santiago Ramírez Salazar,Ingeniería en Negocios,7
+2693,Bárbara Soto Díaz,Ciencia de Datos,6
+2694,Miguel Ortiz Jiménez,Ciencia Política,9
+2695,Ángel Hernández Pérez,Ingeniería Industrial,5
+2696,Rosa Domínguez Torres,Ingeniería Industrial,6
+2697,Paula Juárez López,Ingeniería Industrial,7
+2698,Pablo Martínez Soto,Derecho,5
+2699,Andrea Ávila Castillo,Ingeniería en Negocios,6
+2700,Joaquín Guerrero Vargas,Ciencia de Datos,3
+2701,Valeria Romero Fuentes,Ciencia Política,5
+2702,Regina Rodríguez Hernández,Relaciones Internacionales,3
+2703,Raúl Rodríguez Rojas,Economía,7
+2704,Alma Castillo Rodríguez,Ingeniería Industrial,5
+2705,Alma Ruiz Cervantes,Ingeniería Industrial,5
+2706,Jorge Ávila Gómez,Actuaría,9
+2707,Andrea Soto Mendoza,Economía,7
+2708,Camila Ruiz Ibarra,Ingeniería en Negocios,4
+2709,Karla Pacheco Herrera,Contaduría,4
+2710,Alma Morales Domínguez,Ciencia Política,2
+2711,Silvia Romero Aguilar,Matemáticas Aplicadas,5
+2712,Diana Vázquez Rivera,Computación,2
+2713,Mateo Ibarra Castro,Derecho,7
+2714,Paula Jiménez Herrera,Derecho,5
+2715,Adrián Castro Rivera,Ingeniería Industrial,6
+2716,Héctor Ramírez Ortiz,Ciencia de Datos,4
+2717,Paula Guerrero Aguilar,Contaduría,2
+2718,Alma Soto Sánchez,Economía,10
+2719,Raúl Vázquez Domínguez,Administración,4
+2720,Ángel Peña Campos,Derecho,3
+2721,Julia Moreno Rojas,Relaciones Internacionales,3
+2722,Pablo Morales Pacheco,Derecho,3
+2723,Gloria Guerrero Juárez,Ingeniería Industrial,7
+2724,Eduardo Salazar Rodríguez,Computación,4
+2725,Andrés Chávez Romero,Actuaría,2
+2726,Bárbara Soto Moreno,Relaciones Internacionales,9
+2727,Camila Mendoza Pacheco,Ingeniería Industrial,8
+2728,Alma Hernández Jiménez,Computación,6
+2729,Lucía Rojas Moreno,Ciencia Política,6
+2730,Carlos Fuentes Cervantes,Contaduría,3
+2731,Raúl Reyes Gutiérrez,Ingeniería Industrial,7
+2732,Sebastián Herrera Rojas,Ciencia de Datos,2
+2733,Silvia Aguilar Medina,Computación,4
+2734,Rodrigo Luna Guerrero,Contaduría,5
+2735,Isabel Pacheco Jiménez,Ingeniería Industrial,8
+2736,Mateo Hernández Fuentes,Actuaría,9
+2737,Jorge Vázquez Castillo,Matemáticas Aplicadas,5
+2738,Javier Díaz Vargas,Ciencia de Datos,1
+2739,Camila Pacheco Álvarez,Economía,6
+2740,Bárbara Pérez López,Derecho,3
+2741,Patricia Soto Soto,Ingeniería Industrial,4
+2742,Mateo Romero Pacheco,Ciencia Política,3
+2743,Tomás Romero Medina,Derecho,3
+2744,Fernanda García Rojas,Derecho,4
+2745,Mónica Cervantes Jiménez,Relaciones Internacionales,6
+2746,Paulina Pérez Juárez,Derecho,5
+2747,Daniel Castro Torres,Relaciones Internacionales,5
+2748,Marcela Álvarez Domínguez,Actuaría,4
+2749,Daniel Peña López,Contaduría,3
+2750,Fabián Chávez Hernández,Actuaría,2
+2751,Ángel Ortiz González,Economía,6
+2752,Joaquín Ibarra Romero,Actuaría,3
+2753,Andrés Morales González,Ingeniería Industrial,4
+2754,Lucía Fuentes Vázquez,Economía,7
+2755,Diego Cruz Aguilar,Computación,6
+2756,Alma Jiménez Ortiz,Computación,5
+2757,Héctor Soto Soto,Computación,3
+2758,Rosa Flores Sánchez,Actuaría,1
+2759,Ximena Ibarra Romero,Administración,8
+2760,Elena Fuentes Sánchez,Derecho,6
+2761,Daniel Cruz Juárez,Ciencia de Datos,5
+2762,Pablo Soto González,Contaduría,3
+2763,Sebastián Domínguez Domínguez,Administración,7
+2764,Gloria Ruiz Soto,Ciencia de Datos,7
+2765,Raúl Domínguez Morales,Ciencia de Datos,4
+2766,Leonardo Ruiz Rojas,Derecho,3
+2767,Gabriel Romero López,Contaduría,3
+2768,Patricia Juárez Salazar,Ingeniería Industrial,8
+2769,Javier Rodríguez Domínguez,Computación,4
+2770,Rodrigo Rivera Soto,Ingeniería Industrial,7
+2771,Mariana López Ortiz,Administración,6
+2772,Fabián Torres Domínguez,Ingeniería en Negocios,6
+2773,Rosa Soto Rojas,Derecho,7
+2774,Tomás Moreno Sánchez,Ciencia de Datos,3
+2775,Alma Moreno Castro,Ciencia Política,5
+2776,Leonardo Álvarez Juárez,Actuaría,3
+2777,Karla Moreno Mendoza,Matemáticas Aplicadas,6
+2778,Héctor Flores Campos,Administración,6
+2779,Mateo Morales Ávila,Ingeniería Industrial,10
+2780,Andrea Rojas Reyes,Computación,6
+2781,Marco Navarro Reyes,Ingeniería Industrial,6
+2782,Ximena Medina Ruiz,Computación,3
+2783,Santiago Peña Castro,Ingeniería en Negocios,5
+2784,Andrés Cruz Castillo,Derecho,4
+2785,Iván Cruz Domínguez,Ingeniería Industrial,6
+2786,Claudia Vázquez Rodríguez,Economía,6
+2787,Diego Díaz Fuentes,Ciencia de Datos,6
+2788,Mónica Ramírez Pacheco,Economía,7
+2789,Héctor Chávez Álvarez,Administración,2
+2790,Regina Navarro Castillo,Ingeniería Industrial,5
+2791,Héctor Vázquez Pacheco,Economía,3
+2792,Mateo Campos Morales,Ingeniería Industrial,8
+2793,Gabriel Mendoza Guerrero,Relaciones Internacionales,5
+2794,Héctor Vázquez Jiménez,Relaciones Internacionales,1
+2795,Ana Salazar Martínez,Economía,5
+2796,Diego Rodríguez Moreno,Administración,6
+2797,Fernanda Ortiz Díaz,Actuaría,2
+2798,Lucía Medina Jiménez,Ingeniería Industrial,4
+2799,Raúl Chávez Álvarez,Ciencia de Datos,1
+2800,Andrés Torres Ramírez,Relaciones Internacionales,6
+2801,Leonardo Juárez Jiménez,Ingeniería Industrial,7
+2802,Marco Fuentes Vargas,Derecho,5
+2803,Diego Rodríguez Gómez,Economía,8
+2804,Gabriel Gutiérrez Ortiz,Economía,7
+2805,Leonardo Morales Moreno,Economía,10
+2806,Leonardo Rivera Cervantes,Derecho,7
+2807,Leonardo López Herrera,Ingeniería Industrial,8
+2808,Luisa Peña Cervantes,Computación,6
+2809,Lucía Gutiérrez Ramírez,Derecho,7
+2810,Patricia Vargas Peña,Administración,3
+2811,Gabriel Ibarra Soto,Ciencia Política,3
+2812,Mónica Moreno Fuentes,Relaciones Internacionales,6
+2813,Gabriel Ibarra Pérez,Matemáticas Aplicadas,1
+2814,Camila Moreno Pacheco,Derecho,7
+2815,Gabriel Peña Salazar,Derecho,9
+2816,Jorge Vargas Navarro,Ingeniería Industrial,3
+2817,Natalia Álvarez Castro,Ingeniería Industrial,7
+2818,Paula Navarro Castro,Ingeniería en Negocios,7
+2819,Renata Vázquez Castillo,Ingeniería Industrial,7
+2820,Alma Peña Sánchez,Matemáticas Aplicadas,7
+2821,Marco Rojas Ávila,Matemáticas Aplicadas,6
+2822,Daniela Ortiz Ortiz,Ciencia Política,6
+2823,Carlos Pérez Castro,Administración,2
+2824,Víctor Moreno Soto,Ingeniería en Negocios,7
+2825,Karla Díaz Peña,Actuaría,1
+2826,Paula Moreno Vargas,Actuaría,2
+2827,Adrián Hernández Morales,Ciencia de Datos,6
+2828,Raúl Castro Cruz,Derecho,6
+2829,Bárbara Aguilar Guerrero,Actuaría,6
+2830,Rosa Díaz Castro,Derecho,5
+2831,Andrea Ibarra Sánchez,Derecho,5
+2832,Andrea Peña Campos,Economía,6
+2833,Héctor Moreno Castillo,Computación,4
+2834,Raúl Ramírez Ortiz,Ingeniería en Negocios,6
+2835,Renata Fuentes Romero,Economía,10
+2836,Carlos Gutiérrez Aguilar,Relaciones Internacionales,10
+2837,Adrián Díaz Guerrero,Ciencia Política,2
+2838,Adrián Moreno Castillo,Economía,7
+2839,Julia Rivera Castro,Administración,9
+2840,Julia Flores Álvarez,Economía,4
+2841,Marco Luna Pérez,Actuaría,6
+2842,Claudia Castro Aguilar,Computación,4
+2843,Santiago Navarro Fuentes,Actuaría,9
+2844,Diego Vázquez Ruiz,Ciencia Política,6
+2845,Ricardo Peña Cervantes,Ciencia Política,4
+2846,Mateo Medina Domínguez,Ciencia Política,7
+2847,Renata Gutiérrez Fuentes,Ciencia Política,5
+2848,Ximena Mendoza Peña,Administración,5
+2849,Andrés Soto Gutiérrez,Ingeniería Industrial,9
+2850,Mariana Hernández Rivera,Contaduría,5
+2851,Carlos Juárez Aguilar,Ingeniería Industrial,10
+2852,Javier Luna Cruz,Actuaría,6
+2853,Leonardo Chávez Cruz,Derecho,6
+2854,Gabriel Moreno Luna,Derecho,4
+2855,Víctor Medina Torres,Ciencia de Datos,4
+2856,Javier Moreno Mendoza,Matemáticas Aplicadas,5
+2857,Ricardo Guerrero Medina,Contaduría,5
+2858,Fabián Ramírez Sánchez,Ingeniería Industrial,7
+2859,Eduardo Pérez Romero,Ingeniería en Negocios,3
+2860,Julia López Gutiérrez,Ciencia de Datos,3
+2861,Marcela Soto Vázquez,Economía,9
+2862,Tomás Campos González,Economía,8
+2863,Joaquín Martínez Guerrero,Ciencia de Datos,3
+2864,Emilio Hernández Soto,Actuaría,1
+2865,Verónica Rojas Navarro,Ingeniería Industrial,7
+2866,Ricardo Castro Vázquez,Economía,9
+2867,Lucía Ibarra Aguilar,Administración,2
+2868,Mariana Campos Romero,Ingeniería Industrial,6
+2869,Marcela Ruiz Cruz,Actuaría,2
+2870,Iván Rivera Vargas,Administración,4
+2871,Regina Pérez Morales,Relaciones Internacionales,6
+2872,Verónica Vargas Herrera,Ciencia de Datos,2
+2873,Fernanda Guerrero Chávez,Computación,3
+2874,Adrián Romero Reyes,Matemáticas Aplicadas,7
+2875,Jorge Juárez Gutiérrez,Ingeniería Industrial,6
+2876,Carlos Herrera Guerrero,Economía,7
+2877,Sofía Rojas Morales,Economía,7
+2878,Bárbara Ibarra Guerrero,Computación,2
+2879,Ricardo Ramírez Herrera,Actuaría,6
+2880,Rodrigo Gómez Mendoza,Actuaría,3
+2881,Ana Salazar Castro,Ingeniería en Negocios,5
+2882,Mateo Ramírez Herrera,Ingeniería en Negocios,4
+2883,Víctor Peña Pacheco,Derecho,6
+2884,Camila Campos Pacheco,Economía,8
+2885,Daniela Rivera Guerrero,Administración,2
+2886,Paula Vázquez Ruiz,Computación,2
+2887,Emilio Díaz Flores,Ingeniería en Negocios,7
+2888,Jorge Pérez Soto,Matemáticas Aplicadas,6
+2889,Mónica Jiménez Flores,Economía,10
+2890,Camila Hernández González,Derecho,7
+2891,Alejandro Medina Salazar,Contaduría,6
+2892,Óscar Reyes Salazar,Computación,5
+2893,Andrés Rojas Cruz,Economía,10
+2894,Iván Ibarra Sánchez,Ciencia Política,4
+2895,Isabel Cervantes Reyes,Ciencia Política,5
+2896,Silvia Ramírez Soto,Matemáticas Aplicadas,9
+2897,Jorge Ruiz Hernández,Derecho,5
+2898,Joaquín Luna Mendoza,Actuaría,9
+2899,Patricia Aguilar Rojas,Contaduría,5
+2900,Javier Torres Rivera,Economía,7
+2901,Lucía García Chávez,Ciencia Política,4
+2902,Mariana Álvarez Medina,Ciencia Política,9
+2903,Pablo Flores Vázquez,Administración,4
+2904,Sofía Aguilar Hernández,Administración,2
+2905,Verónica Cervantes Domínguez,Ciencia de Datos,1
+2906,Daniela Rodríguez Cruz,Ingeniería Industrial,10
+2907,Eduardo Romero Rivera,Economía,5
+2908,Alejandro Hernández Domínguez,Ciencia de Datos,2
+2909,Bárbara Martínez Díaz,Ciencia de Datos,1
+2910,Karla Rojas Gutiérrez,Ciencia Política,6
+2911,Daniel Rivera Reyes,Ingeniería Industrial,8
+2912,Daniela Navarro Juárez,Ingeniería en Negocios,7
+2913,Alma Rojas García,Computación,6
+2914,Karla Rojas Díaz,Computación,5
+2915,Mariana Rodríguez Díaz,Derecho,8
+2916,Iván Cruz Navarro,Ciencia de Datos,4
+2917,Jorge Soto Peña,Actuaría,2
+2918,Patricia Moreno Flores,Economía,6
+2919,Lucía Álvarez Ávila,Derecho,5
+2920,Leonardo Medina Domínguez,Contaduría,3
+2921,Víctor Flores Rivera,Relaciones Internacionales,7
+2922,Héctor Soto Reyes,Computación,3
+2923,Verónica González Cruz,Actuaría,1
+2924,Bárbara Díaz Jiménez,Computación,1
+2925,Joaquín Álvarez González,Relaciones Internacionales,6
+2926,Emilio Gutiérrez Torres,Ciencia Política,6
+2927,Emilio Díaz Castro,Ciencia Política,9
+2928,Leonardo Rodríguez Gómez,Matemáticas Aplicadas,5
+2929,Silvia Juárez Ramírez,Economía,7
+2930,Jorge Díaz Chávez,Ingeniería Industrial,5
+2931,Alejandro Castillo Álvarez,Administración,5
+2932,Elena Morales Hernández,Ingeniería en Negocios,7
+2933,Daniel Luna Salazar,Derecho,4
+2934,Ximena Fuentes Salazar,Ingeniería en Negocios,6
+2935,Sebastián Reyes Martínez,Matemáticas Aplicadas,7
+2936,Renata Juárez Gómez,Ciencia de Datos,1
+2937,Carlos Torres Peña,Relaciones Internacionales,9
+2938,Natalia Herrera Hernández,Derecho,6
+2939,Iván Pérez Hernández,Ciencia de Datos,7
+2940,Rosa Ruiz Campos,Ciencia Política,8
+2941,Daniela Fuentes Mendoza,Ciencia de Datos,4
+2942,Camila Fuentes Campos,Economía,6
+2943,Mateo Gutiérrez Domínguez,Matemáticas Aplicadas,6
+2944,Isabel Torres Reyes,Ciencia de Datos,2
+2945,Víctor Medina Ávila,Matemáticas Aplicadas,8
+2946,Karla Álvarez Rodríguez,Ciencia Política,4
+2947,Héctor Pérez Salazar,Economía,8
+2948,Mónica Díaz Rojas,Ingeniería en Negocios,5
+2949,Patricia Castro López,Ciencia Política,3
+2950,Tomás Aguilar Vázquez,Relaciones Internacionales,6
+2951,Paula Luna Sánchez,Matemáticas Aplicadas,7
+2952,Andrés Medina Moreno,Derecho,3
+2953,Tomás Juárez Jiménez,Derecho,6
+2954,Mónica Fuentes Guerrero,Ingeniería en Negocios,5
+2955,Raúl Campos Campos,Economía,9
+2956,Iván Campos Cervantes,Ingeniería en Negocios,4
+2957,Alma López Rivera,Actuaría,1
+2958,Marco Díaz Pacheco,Contaduría,5
+2959,Sofía Campos Medina,Relaciones Internacionales,6
+2960,Tomás Romero Ruiz,Ingeniería en Negocios,3
+2961,Ricardo Jiménez Campos,Ingeniería en Negocios,4
+2962,Rosa López Aguilar,Actuaría,2
+2963,Diana Guerrero Ruiz,Contaduría,2
+2964,Diana Hernández Salazar,Computación,6
+2965,Rosa García Rivera,Ingeniería en Negocios,3
+2966,Eduardo Flores Castillo,Ingeniería Industrial,10
+2967,Patricia Salazar López,Derecho,1
+2968,Silvia López Rodríguez,Computación,5
+2969,Regina Medina Soto,Ciencia Política,5
+2970,Héctor Pérez Domínguez,Ingeniería en Negocios,3
+2971,Luisa Díaz Moreno,Matemáticas Aplicadas,6
+2972,Mónica Pérez Mendoza,Matemáticas Aplicadas,4
+2973,Paulina Rivera Vargas,Computación,6
+2974,Daniela Salazar González,Economía,4
+2975,Rodrigo Ibarra Rodríguez,Derecho,4
+2976,Alejandro Rodríguez Morales,Derecho,7
+2977,Miguel Salazar Guerrero,Computación,2
+2978,Valeria Álvarez Herrera,Ingeniería en Negocios,3
+2979,Valeria Mendoza Cervantes,Contaduría,5
+2980,Ángel Moreno Aguilar,Matemáticas Aplicadas,6
+2981,Mónica Hernández Chávez,Administración,5
+2982,Ana Luna Castro,Ingeniería en Negocios,6
+2983,Miguel Morales Vargas,Ingeniería Industrial,8
+2984,Leonardo Vargas Aguilar,Relaciones Internacionales,9
+2985,Daniel Díaz Medina,Derecho,7
+2986,Jorge García Peña,Computación,5
+2987,Paulina Gutiérrez Peña,Ingeniería en Negocios,4
+2988,Gabriel Álvarez Pérez,Administración,3
+2989,Emilio Juárez Gómez,Ciencia Política,5
+2990,Isabel Ávila Castro,Contaduría,6
+2991,Pablo Rivera Mendoza,Economía,9
+2992,Ximena Cervantes Guerrero,Ciencia de Datos,1
+2993,Diana Pérez Castillo,Actuaría,2
+2994,Iván Torres Peña,Economía,4
+2995,Karla Reyes Gutiérrez,Derecho,5
+2996,Ricardo Guerrero Aguilar,Relaciones Internacionales,6
+2997,Mariana Guerrero Castillo,Derecho,3
+2998,Santiago Soto Luna,Contaduría,3
+2999,Verónica Álvarez Navarro,Ingeniería Industrial,8
+3000,Rodrigo Guerrero Castillo,Ingeniería en Negocios,5
