@@ -13,6 +13,8 @@ import time
 from collections import Counter, deque
 
 from carga import DatosCrudos, Usuario, leer_carpeta
+from ranking import Ranking
+from trie import Trie
 
 
 class Grafo:
@@ -21,8 +23,9 @@ class Grafo:
     def __init__(self, datos: DatosCrudos) -> None:
         """Construye el grafo con usuarios y amistades ya validados por carga.py.
 
-        Tiempo O(n + m) esperado, espacio O(n + m). Todo usuario tiene entrada en
-        adj, también los aislados (adj[u] == {}).
+        Tiempo O(n log n + m + Σ longitudes de nombres) esperado: adj O(n + m),
+        Trie O(Σ L), ranking AVL O(n log n). Espacio O(n + m + Σ L).
+        Todo usuario tiene entrada en adj, también los aislados (adj[u] == {}).
         K = max(1, mediana de interacciones_mes) se calcula aquí una sola vez y
         queda fijo: si cambiara con cada amistad agregada, la solidez de cadenas
         que no la usan cambiaría también.
@@ -36,6 +39,13 @@ class Grafo:
         self.m: int = len(datos.amistades)
         pesos = [w for _, _, w in datos.amistades]
         self.K: float = max(1, statistics.median(pesos)) if pesos else 1
+        # Índices que se mantienen junto con adj (no son cachés: nunca quedan viejos).
+        # El Trie solo depende de los nombres, que no cambian; el ranking se
+        # actualiza en agregar_amistad y eliminar_amistad, en la misma operación.
+        self.trie = Trie()
+        for u in sorted(self.usuarios):                 # ascendente: listas de ids ya ordenadas
+            self.trie.insertar(self.usuarios[u].nombre, u)
+        self.ranking = Ranking({u: len(vec) for u, vec in self.adj.items()})
         self.tiempo_carga: float = 0.0
 
     @classmethod
@@ -84,10 +94,12 @@ class Grafo:
             raise ValueError(f"no existe el usuario {u}")
 
     def agregar_amistad(self, a: int, b: int, interacciones: int) -> None:
-        """Agrega la amistad a–b con su número de interacciones. O(1) esperado.
+        """Agrega la amistad a–b y actualiza el ranking en la misma operación. O(log n).
 
-        Rechaza con ValueError (y sin modificar nada): a == b, id inexistente,
-        ya son amigos, interacciones negativas o no enteras.
+        Grafo O(1) esperado; ranking: a y b suben un grado, cada uno se borra y
+        reinserta en el AVL, O(log n). Rechaza con ValueError (y sin modificar
+        nada, ni grafo ni ranking): a == b, id inexistente, ya son amigos,
+        interacciones negativas o no enteras. Todo se valida antes de modificar.
         """
         self.validar_id(a)
         self.validar_id(b)
@@ -102,11 +114,14 @@ class Grafo:
         self.adj[a][b] = interacciones
         self.adj[b][a] = interacciones
         self.m += 1
+        self.ranking.cambiar_grado(a, len(self.adj[a]) - 1, len(self.adj[a]))
+        self.ranking.cambiar_grado(b, len(self.adj[b]) - 1, len(self.adj[b]))
 
     def eliminar_amistad(self, a: int, b: int) -> int:
-        """Elimina la amistad a–b y devuelve sus interacciones. O(1) esperado.
+        """Elimina la amistad a–b, actualiza el ranking y devuelve sus interacciones. O(log n).
 
-        Rechaza con ValueError si algún id no existe o si no son amigos.
+        Grafo O(1) esperado; ranking O(log n) como en agregar_amistad.
+        Rechaza con ValueError (sin modificar nada) si algún id no existe o si no son amigos.
         """
         self.validar_id(a)
         self.validar_id(b)
@@ -115,6 +130,8 @@ class Grafo:
         w = self.adj[a].pop(b)
         del self.adj[b][a]
         self.m -= 1
+        self.ranking.cambiar_grado(a, len(self.adj[a]) + 1, len(self.adj[a]))
+        self.ranking.cambiar_grado(b, len(self.adj[b]) + 1, len(self.adj[b]))
         return w
 
     # ---------- estructura global ----------
