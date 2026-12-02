@@ -69,3 +69,22 @@ def usuarios_a_k_saltos(g: Grafo, u: int, k: int) -> list[int]:
                 cola.append(v)
     del dist[u]
     return sorted(dist)
+
+
+def distancias_desde(g: Grafo, s: int) -> dict[int, int]:
+    """dist[v] = mínimo de saltos de s a v, para todo v alcanzable (incluido s con 0).
+
+    BFS completo, sin parada temprana. Tiempo O(n + m), espacio O(n). Lo usa
+    el comando ejemplos para comparar saltos mínimos contra los saltos de la
+    cadena más sólida desde s. Precondición: s existe.
+    """
+    dist: dict[int, int] = {s: 0}
+    cola = deque([s])
+    while cola:
+        u = cola.popleft()
+        du = dist[u] + 1
+        for v in g.adj[u]:
+            if v not in dist:
+                dist[v] = du
+                cola.append(v)
+    return dist

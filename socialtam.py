@@ -3,19 +3,24 @@
 Carga la red, imprime el resumen y abre una REPL que lee comandos de stdin, o del
 archivo de --script (UTF-8, con o sin BOM). Entrada y salida se configuran en
 UTF-8 para que los acentos funcionen igual en Windows que en Linux.
-Fases 2 a 4: separacion, ksaltos, sugerir, solida, troncal, buscar, ranking,
-agregar, eliminar. La REPL completa llega en la fase 5.
+Comandos: separacion, ksaltos, solida, troncal, sugerir, buscar, ranking,
+agregar, eliminar, info, ejemplos, ayuda y salir. «ejemplos» guarda sus
+elecciones como variables ($hub, $aislado, ...) que se pueden usar en cualquier
+comando: así demo.txt funciona con un conjunto cuyos ids no conocemos.
 """
 from __future__ import annotations
 
+import re
 import sys
 from typing import Callable, Iterable
 
+import ejemplos
 from busqueda import grados_separacion, usuarios_a_k_saltos
 from carga import ErrorCarga
 from grafo import Grafo
 from solidez import cadena_mas_solida, probabilidad
 from sugerencias import sugerir_amigos
+from trie import normalizar
 from troncal import guardar_csv, red_troncal
 
 
@@ -171,6 +176,46 @@ def cmd_eliminar(g: Grafo, args: list[str]) -> str:
     return f"Amistad {a}–{b} eliminada (tenía {w} interacciones); {_grados(g, a, b)}"
 
 
+MOSTRAR_AMIGOS = 20     # info imprime los primeros amigos por id; el conteo siempre es completo
+
+
+def cmd_info(g: Grafo, args: list[str]) -> str:
+    _args(args, 1, 1, "info u")
+    u = _entero(args[0], "u")
+    g.validar_id(u)
+    us = g.usuarios[u]
+    amigos = sorted(g.adj[u].items())
+    lineas = [f"Usuario {u}: {us.nombre}",
+              f"  Carrera: {us.carrera}   Semestre: {us.semestre}",
+              f"  Amigos: {len(amigos)}" + (" (aislado)" if not amigos else "")]
+    if amigos:
+        lineas.append("  (id, interacciones): " + str(amigos[:MOSTRAR_AMIGOS])
+                      + (f" … {MOSTRAR_AMIGOS} de {len(amigos)}" if len(amigos) > MOSTRAR_AMIGOS else ""))
+    return "\n".join(lineas)
+
+
+def _o_ninguno(x: object, texto: str) -> str:
+    return texto if x is not None else "ninguno en este conjunto"
+
+
+def texto_ejemplos(g: Grafo, e: ejemplos.Ejemplos) -> str:
+    """Texto del comando ejemplos: qué eligió, por qué y con qué variable usarlo."""
+    lineas = ["Ejemplos del conjunto cargado (variable → valor):"]
+    if e.hub is not None:
+        lineas.append(f"  $hub = {e.hub}: mayor número de amigos ({g.grado(e.hub)}), {g.nombre(e.hub)}")
+    lineas.append("  $aislado = " + _o_ninguno(e.aislado, f"{e.aislado}: sin amigos, "
+                                                         f"{g.nombre(e.aislado) if e.aislado is not None else ''}"))
+    lineas.append("  $sep_a $sep_b = " + _o_ninguno(e.sep, f"{e.sep[0]} {e.sep[1]}: componentes distintas"
+                                                     if e.sep else ""))
+    lineas.append("  $solida_a $solida_b = " + _o_ninguno(
+        e.solida, f"{e.solida[0]} {e.solida[1]}: {e.notas.get('solida', '')}" if e.solida else ""))
+    lineas.append("  $puente_a $puente_b = " + _o_ninguno(
+        e.puente, f"{e.puente[0]} {e.puente[1]}: amistad puente con {e.puente[2]} interacciones; "
+                  f"eliminarla separa a {e.puente[3]} usuario{'' if e.puente[3] == 1 else 's'}" if e.puente else ""))
+    lineas.append("  $prefijo = " + _o_ninguno(e.prefijo, f"{e.prefijo}: prefijo para buscar"))
+    return "\n".join(lineas)
+
+
 AYUDA = """Comandos:
   separacion a b        saltos de amistad entre a y b, o "sin camino"
   ksaltos u k           usuarios a k saltos o menos de u (sin incluir a u)
@@ -181,7 +226,12 @@ AYUDA = """Comandos:
   ranking k             los k usuarios con más amigos, como (id, número_de_amigos)
   agregar a b interacciones   agrega la amistad a–b (actualiza grafo y ranking)
   eliminar a b          elimina la amistad a–b (actualiza grafo y ranking)
+  info u                nombre, carrera, semestre y amigos de u
+  ejemplos              elige del conjunto cargado un hub, un aislado, un par en componentes
+                        distintas, un par cuya cadena más sólida tiene más saltos que la más
+                        corta, un puente y un prefijo; guarda cada uno como $variable
   ayuda                 esta lista
+  # texto               comentario (se ignora)
   salir                 termina"""
 
 COMANDOS: dict[str, Callable[[Grafo, list[str]], str]] = {
@@ -194,25 +244,57 @@ COMANDOS: dict[str, Callable[[Grafo, list[str]], str]] = {
     "ranking": cmd_ranking,
     "agregar": cmd_agregar,
     "eliminar": cmd_eliminar,
+    "info": cmd_info,
 }
 
+_VARIABLE = re.compile(r"\$(\w+)")
 
-def ejecutar(g: Grafo, linea: str) -> str | None:
+
+def _sustituir(linea: str, variables: dict[str, str]) -> str:
+    """Reemplaza cada $nombre por su valor; ValueError si no está definida. O(len(linea))."""
+    def valor(m: re.Match) -> str:
+        nombre = m.group(1)
+        if nombre not in variables:
+            if not variables:
+                raise ValueError(f"${nombre} no está definida: ejecuta «ejemplos» primero")
+            raise ValueError(f"${nombre} no está definida: este conjunto no tiene ese caso "
+                             "(ver la salida de «ejemplos»)")
+        return variables[nombre]
+    return _VARIABLE.sub(valor, linea)
+
+
+def ejecutar(g: Grafo, linea: str, variables: dict[str, str] | None = None) -> str | None:
     """Ejecuta una línea de la REPL y devuelve el texto a imprimir; None = salir.
 
+    variables: valores de $nombre; «ejemplos» los rellena (si se pasa un dict).
+    El nombre del comando se normaliza como los nombres de usuario: «Separación»
+    funciona igual que «separacion».
     Nunca lanza: una entrada inválida produce un mensaje, no un traceback.
     """
-    partes = linea.split()
-    if not partes or partes[0].startswith("#"):
+    if variables is None:
+        variables = {}
+    if linea.lstrip().startswith("#"):
+        return ""                   # comentario: no se sustituyen sus $variables
+    try:
+        partes = _sustituir(linea, variables).split() if "$" in linea else linea.split()
+    except ValueError as e:
+        return f"Error: {e}"
+    if not partes:
         return ""
-    cmd, args = partes[0].lower(), partes[1:]
+    cmd, args = normalizar(partes[0]), partes[1:]
     if cmd == "salir":
         return None
     if cmd == "ayuda":
         return AYUDA
-    if cmd not in COMANDOS:
-        return f"Comando desconocido: {cmd}. Escribe «ayuda»."
     try:
+        if cmd == "ejemplos":
+            _args(args, 0, 0, "ejemplos")
+            e = ejemplos.elegir(g)
+            variables.clear()
+            variables.update(e.variables())
+            return texto_ejemplos(g, e)
+        if cmd not in COMANDOS:
+            return f"Comando desconocido: {partes[0]}. Escribe «ayuda»."
         return COMANDOS[cmd](g, args)
     except ValueError as e:
         return f"Error: {e}"
@@ -235,7 +317,10 @@ def repl(g: Grafo, lineas: Iterable[str] | None = None) -> None:
 
     lineas = None: lee de stdin (con prompt si es una consola). Si las líneas
     vienen de un archivo (--script o stdin redirigido) cada comando se imprime
-    con eco «> comando», para que la salida muestre qué se ejecutó.
+    con eco «> comando», para que la salida muestre qué se ejecutó; si usa
+    $variables, el eco agrega entre corchetes el comando ya sustituido.
+    Comentarios y líneas vacías del archivo se copian tal cual a la salida.
+    Las variables viven durante toda la sesión; «ejemplos» las recalcula.
     """
     interactivo = lineas is None and sys.stdin.isatty()
     if interactivo:
@@ -243,11 +328,21 @@ def repl(g: Grafo, lineas: Iterable[str] | None = None) -> None:
         lineas = _lineas_stdin()
     elif lineas is None:
         lineas = sys.stdin
+    variables: dict[str, str] = {}
     for linea in lineas:
         linea = linea.rstrip("\r\n")
-        if not interactivo and linea.strip():
-            print(f"> {linea.strip()}")
-        salida = ejecutar(g, linea)
+        if not interactivo:
+            eco = linea.strip()
+            if not eco or eco.startswith("#"):
+                print(eco)                      # comentarios y líneas vacías dan estructura a la salida
+                continue
+            if "$" in eco:
+                try:
+                    eco += f"   [{' '.join(_sustituir(eco, variables).split())}]"
+                except ValueError:
+                    pass                        # ejecutar() reporta el error
+            print(f"> {eco}")
+        salida = ejecutar(g, linea, variables)
         if salida is None:
             break
         if salida:
