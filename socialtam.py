@@ -2,7 +2,7 @@
 
 Carga la red, imprime el resumen y abre una REPL que lee comandos de stdin
 (funciona también con `python socialtam.py <carpeta> < demo.txt`).
-Fase 2: separacion, ksaltos, sugerir. La REPL completa llega en la fase 5.
+Fases 2 y 3: separacion, ksaltos, sugerir, solida, troncal. La REPL completa llega en la fase 5.
 """
 from __future__ import annotations
 
@@ -13,7 +13,9 @@ from typing import Callable
 from busqueda import grados_separacion, usuarios_a_k_saltos
 from carga import ErrorCarga
 from grafo import Grafo
+from solidez import cadena_mas_solida, probabilidad
 from sugerencias import sugerir_amigos
+from troncal import guardar_csv, red_troncal
 
 
 def _num(x: float) -> str:
@@ -79,10 +81,55 @@ def cmd_sugerir(g: Grafo, args: list[str]) -> str:
     return f"Sugerencias para {u}, como (id, amigos_en_comun): {len(pares)}{extra}\n{mostrados}"
 
 
+def cmd_solida(g: Grafo, args: list[str]) -> str:
+    verbose = "-v" in args
+    args = [x for x in args if x != "-v"]
+    _args(args, 2, 2, "solida a b [-v]")
+    a, b = _entero(args[0], "a"), _entero(args[1], "b")
+    r = cadena_mas_solida(g, a, b)
+    if r is None:
+        return f"Cadena más sólida entre {a} y {b}: sin camino"
+    s, cadena = r
+    lineas = [f"Cadena más sólida entre {a} y {b}: solidez {s:.4f}, {len(cadena) - 1} saltos", str(cadena)]
+    if verbose:
+        for x, y in zip(cadena, cadena[1:]):
+            w = g.adj[x][y]
+            lineas.append(f"  {x} {g.nombre(x)} → {y} {g.nombre(y)}: "
+                          f"{w} interacciones, p = {probabilidad(w, g.K):.4f}")
+    return "\n".join(lineas)
+
+
+MOSTRAR_TRONCAL = 30    # la lista completa puede tener miles de amistades: --archivo la guarda toda
+
+
+def cmd_troncal(g: Grafo, args: list[str]) -> str:
+    ruta = None
+    if args:
+        if len(args) != 2 or args[0] != "--archivo":
+            raise ValueError("uso: troncal [--archivo ruta]")
+        ruta = args[1]
+    t = red_troncal(g)
+    lineas = [f"Red troncal: peso total {t.peso_total:,}, {len(t.amistades):,} amistades, {t.arboles} árboles",
+              "(a, b, interacciones):"]
+    lineas += [str(e) for e in t.amistades[:MOSTRAR_TRONCAL]]
+    if len(t.amistades) > MOSTRAR_TRONCAL:
+        lineas.append(f"… se muestran {MOSTRAR_TRONCAL} de {len(t.amistades):,}; "
+                      "usa «troncal --archivo ruta» para guardar la lista completa")
+    if ruta is not None:
+        try:
+            guardar_csv(t, ruta)
+        except OSError as e:
+            raise ValueError(f"no se pudo escribir {ruta}: {e.strerror}") from None
+        lineas.append(f"Lista completa guardada en {ruta}")
+    return "\n".join(lineas)
+
+
 AYUDA = """Comandos:
   separacion a b        saltos de amistad entre a y b, o "sin camino"
   ksaltos u k           usuarios a k saltos o menos de u (sin incluir a u)
   sugerir u [limite]    amigos de amigos de u, por amigos en común (limite solo recorta lo mostrado)
+  solida a b [-v]       cadena de máxima solidez Π p(e); -v muestra cada salto
+  troncal [--archivo ruta]  bosque de peso máximo; --archivo guarda la lista en CSV
   ayuda                 esta lista
   salir                 termina"""
 
@@ -90,6 +137,8 @@ COMANDOS: dict[str, Callable[[Grafo, list[str]], str]] = {
     "separacion": cmd_separacion,
     "ksaltos": cmd_ksaltos,
     "sugerir": cmd_sugerir,
+    "solida": cmd_solida,
+    "troncal": cmd_troncal,
 }
 
 
