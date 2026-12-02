@@ -80,6 +80,25 @@ Todo número o ejemplo del reporte sale de un script y se guarda en `resultados/
 
     python analisis/pares_reporte.py datos/pequeno    # → resultados/pares_pequeno.txt
 
+## Medición de tiempos (`bench.py`)
+
+    python bench.py datos/grande        # ≈ 25 s; escribe resultados/tiempos.md y resultados/tiempos.csv
+
+En Windows (terminal de VS Code, PowerShell), desde la carpeta del repositorio:
+
+    py -3 bench.py datos\grande
+
+Mide con `time.perf_counter` (calentamiento previo, recolector de basura apagado al medir) y reporta
+mediana y p95 en ms. Secciones: (1) cada operación con consultas aleatorias (`random.Random(2026)`) y
+casos fijos tomados de los datos (hub, aislado, extremos de la cadena larga, par entre componentes);
+(2) alternativas: ranking AVL vs Skip List vs reordenar, búsqueda Trie vs bisect vs lineal, adyacencia
+dict vs matriz n×n (memoria con `tracemalloc`); (3) escalamiento de BFS, Dijkstra y Prim en subgrafos de
+750, 1500, 2250 y 3000 usuarios con las razones t/(n+m) y t/((n+m)·log₂ n); (4) experimento de K:
+agregar una amistad de 2000 interacciones entre los extremos de la cadena larga y contar cuántas cadenas
+que no la usan cambian con K = mediana fija y con K = máximo. Los archivos incluyen la CPU y la versión de
+Python; cada máquina da tiempos distintos, así que el reporte cita el archivo generado, no números a mano.
+Cada alternativa se verifica contra la implementación del proyecto antes de medirla.
+
 ## Tests
 
     python -m unittest -v               # desde la raíz del repositorio
@@ -103,6 +122,7 @@ Los tests usan `datos/pequeno` y `datos/grande`; otra ubicación se indica con l
 | `analisis/pares_reporte.py` | Genera los pares de pequeño del reporte (producto contra cuello de botella contra menos saltos) en `resultados/` |
 | `criticas.py` | Puentes con Tarjan iterativo (low-link), O(n + m), y cuántos usuarios separa cada uno; lo usa `ejemplos` |
 | `ejemplos.py` | Comando `ejemplos`: elige casos del conjunto cargado (BFS y Dijkstra completos desde pocas fuentes, puentes) |
+| `bench.py` | Medición: operaciones, alternativas, escalamiento y experimento de K → `resultados/tiempos.md` y `.csv` |
 | `socialtam.py` | Punto de entrada, consola de comandos, `$variables`, `--script` y configuración UTF-8 |
 | `demo.txt` | Guion de la demo; funciona con cualquier conjunto gracias a `ejemplos` |
 | `tests/` | `python -m unittest`: hechos verificados de los datos, conjunto sintético, oráculos de fuerza bruta |
