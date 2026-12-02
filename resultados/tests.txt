@@ -1,0 +1,4 @@
+# Generado por reporte/generar_reporte.py: python -m unittest, Python 3.13.18, 26 s de reloj
+Ran 163 tests in 25.445s
+
+OK

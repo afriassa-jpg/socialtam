@@ -104,6 +104,19 @@ dominante), puentes y articulaciones, tasa de falsos positivos del Bloom medida 
 (1 − e^(−kn/m))^k en 6 niveles de llenado, memoria de un set de tuplas contra el Bloom
 (tracemalloc) y ejemplos del conteo de cadenas mínimas.
 
+## Reporte técnico (`reporte/`)
+
+    python reporte/generar_reporte.py            # ≈ 30 s: corre los tests y escribe reporte/reporte_tecnico.docx y .pdf
+    python reporte/generar_reporte.py --sin-tests   # reutiliza resultados/tests.txt
+
+Toma cada número de `resultados/` (tiempos.csv, pares_pequeno.txt, extra_grande.md, tests.txt) y de cargar
+`datos/pequeno` y `datos/grande` con el código del proyecto; si un archivo no tiene el formato esperado, se
+detiene en lugar de inventar un valor. Al final cuenta las páginas del PDF y revisa que la letra mínima sea 11 pt
+(falla si pasa de 3 páginas). Solo este script necesita dependencias externas: `pip install python-docx`
+(y `pypdf` y `pdfplumber`, opcionales, para contar páginas y medir la letra) y LibreOffice para el PDF; sin
+LibreOffice, abre el .docx en Word y guárdalo como PDF. Usa Calibri (LibreOffice la sustituye por Carlito,
+con las mismas medidas), así que el número de páginas coincide en Word.
+
 ## Medición de tiempos (`bench.py`)
 
     python bench.py datos/grande        # ≈ 25 s; escribe resultados/tiempos.md y resultados/tiempos.csv
@@ -149,6 +162,7 @@ Los tests usan `datos/pequeno` y `datos/grande`; otra ubicación se indica con l
 | `bloom.py` | Extra 3: Bloom Filter propio (m y k óptimos, doble hashing con blake2b) y `Descartes` para `descartar` y `sugerir_nuevas` |
 | `analisis/extra_reporte.py` | Genera los resultados del extra para el reporte en `resultados/extra_<conjunto>.md` |
 | `ejemplos.py` | Comando `ejemplos`: elige casos del conjunto cargado (BFS y Dijkstra completos desde pocas fuentes, puentes) |
+| `reporte/generar_reporte.py` | Genera el reporte técnico (.docx y .pdf) desde `resultados/`, sin números escritos a mano |
 | `bench.py` | Medición: operaciones, alternativas, escalamiento y experimento de K → `resultados/tiempos.md` y `.csv` |
 | `socialtam.py` | Punto de entrada, consola de comandos, `$variables`, `--script` y configuración UTF-8 |
 | `demo.txt` | Guion de la demo; funciona con cualquier conjunto gracias a `ejemplos` |
