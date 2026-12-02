@@ -4,7 +4,8 @@ Carga la red, imprime el resumen y abre una REPL que lee comandos de stdin, o de
 archivo de --script (UTF-8, con o sin BOM). Entrada y salida se configuran en
 UTF-8 para que los acentos funcionen igual en Windows que en Linux.
 Comandos: separacion, ksaltos, solida, troncal, sugerir, buscar, ranking,
-agregar, eliminar, info, ejemplos, ayuda y salir. «ejemplos» guarda sus
+agregar, eliminar, info, ejemplos, ayuda y salir; extra: comunidades, criticas,
+descartar, sugerir_nuevas y separacion -v. «ejemplos» guarda sus
 elecciones como variables ($hub, $aislado, ...) que se pueden usar en cualquier
 comando: así demo.txt funciona con un conjunto cuyos ids no conocemos.
 """
@@ -14,9 +15,12 @@ import re
 import sys
 from typing import Callable, Iterable
 
+import comunidades
 import ejemplos
-from busqueda import grados_separacion, usuarios_a_k_saltos
+from bloom import Descartes
+from busqueda import contar_cadenas_minimas, grados_separacion, usuarios_a_k_saltos
 from carga import ErrorCarga
+from criticas import puentes_entre_comunidades, tarjan
 from grafo import Grafo
 from solidez import cadena_mas_solida, probabilidad
 from sugerencias import sugerir_amigos
@@ -62,10 +66,16 @@ def _args(args: list[str], minimo: int, maximo: int, uso: str) -> None:
 
 
 def cmd_separacion(g: Grafo, args: list[str]) -> str:
-    _args(args, 2, 2, "separacion a b")
+    verbose = "-v" in args
+    args = [x for x in args if x != "-v"]
+    _args(args, 2, 2, "separacion a b [-v]")
     a, b = _entero(args[0], "a"), _entero(args[1], "b")
     d = grados_separacion(g, a, b)
-    return f"Grados de separación entre {a} y {b}: {'sin camino' if d is None else d}"
+    linea = f"Grados de separación entre {a} y {b}: {'sin camino' if d is None else d}"
+    if verbose and d is not None:       # extra 4: la línea obligatoria no cambia, -v agrega el conteo
+        _, cuantas = contar_cadenas_minimas(g, a, b)
+        linea += f"\nCadenas mínimas distintas (de {d} salto{'' if d == 1 else 's'}): {cuantas:,}"
+    return linea
 
 
 def cmd_ksaltos(g: Grafo, args: list[str]) -> str:
@@ -194,6 +204,83 @@ def cmd_info(g: Grafo, args: list[str]) -> str:
     return "\n".join(lineas)
 
 
+# ---------- funcionalidad extra ----------
+MOSTRAR_GRUPOS = 20
+
+
+def cmd_comunidades(g: Grafo, args: list[str]) -> str:
+    """Extra 1: propagación de etiquetas con la semilla 2026 y estabilidad con 2026, 2027 y 2028."""
+    _args(args, 0, 0, "comunidades")
+    ps, pares = comunidades.estabilidad(g)
+    p = ps[0]
+    principales, periferia = comunidades.principales_y_periferia(p)
+    q = lambda x: "no definida (sin amistades)" if x.modularidad is None else f"{x.modularidad:.4f}"
+    lineas = [f"Comunidades (propagación de etiquetas, semilla {comunidades.SEMILLAS_ESTABILIDAD[0]}): "
+              f"{len(principales)} grupos de {comunidades.MIN_TAMANO} o más usuarios; "
+              f"periferia: {len(periferia)} usuarios",
+              f"Iteraciones: {p.iteraciones} ({'convergió' if p.convergio else 'tope alcanzado'})   "
+              f"Modularidad Q = {q(p)} (pesos w + 1)",
+              "  tamaño  menor id  carrera dominante"]
+    for c in principales[:MOSTRAR_GRUPOS]:
+        carrera, k = comunidades.carrera_dominante(g, c)
+        lineas.append(f"  {len(c):>6}  {c[0]:>8}  {carrera} ({k} de {len(c)}, {k / len(c):.0%})")
+    if len(principales) > MOSTRAR_GRUPOS:
+        lineas.append(f"  … se muestran {MOSTRAR_GRUPOS} de {len(principales)} grupos")
+    lineas.append(f"Estabilidad con {len(ps)} semillas:")
+    for semilla, x in zip(comunidades.SEMILLAS_ESTABILIDAD, ps):
+        pr, pe = comunidades.principales_y_periferia(x)
+        lineas.append(f"  semilla {semilla}: {len(pr)} grupos, periferia {len(pe)}, Q = {q(x)}, "
+                      f"{x.iteraciones} iteraciones")
+    lineas += [f"  Rand ajustado {s1}–{s2}: {ari:.4f}" for s1, s2, ari in pares]
+    return "\n".join(lineas)
+
+
+def cmd_criticas(g: Grafo, args: list[str]) -> str:
+    """Extra 2: puentes (con usuarios separados) y puntos de articulación, Tarjan iterativo."""
+    _args(args, 0, 1, "criticas [limite]")
+    limite = _entero(args[0], "limite") if args else 10
+    if limite < 0:
+        raise ValueError("el límite no puede ser negativo")
+    ps, arts = tarjan(g)
+    unen = puentes_entre_comunidades(ps, comunidades.propagar_etiquetas(g).etiqueta)
+    lineas = [f"Amistades críticas (puentes): {len(ps)}; {len(unen)} unen comunidades distintas (★)",
+              "(a, b, interacciones, usuarios que quedarían separados), de más a menos separados:"]
+    lineas += [f"  {'★' if (a, b) in unen else ' '} {(a, b, w, s)}" for a, b, w, s in ps[:limite]]
+    if len(ps) > limite:
+        lineas.append(f"  … se muestran {limite} de {len(ps)}")
+    lineas.append(f"Usuarios críticos (puntos de articulación): {len(arts)}, como (id, piezas en que "
+                  f"queda su componente sin él):")
+    lineas.append(str(arts[:limite]) + (f" … {limite} de {len(arts)}" if len(arts) > limite else ""))
+    return "\n".join(lineas)
+
+
+def cmd_descartar(g: Grafo, args: list[str], d: Descartes) -> str:
+    """Extra 3: u rechaza la sugerencia v (se guarda en el Bloom Filter)."""
+    _args(args, 2, 2, "descartar u v")
+    u, v = _entero(args[0], "u"), _entero(args[1], "v")
+    nuevo = d.descartar(u, v)
+    f = d.filtro
+    estado = (f"Bloom: {f.insertados:,} descartes, m = {f.m:,} bits ({f.bytes() / 1024:.0f} KB), k = {f.k}, "
+              f"falsos positivos esperados ≈ {f.tasa_teorica():.2e}")
+    if nuevo:
+        return f"{u} descartó la sugerencia {v}: sugerir_nuevas {u} ya no la mostrará\n{estado}"
+    return f"{v} ya figuraba como descartada para {u} (o es un falso positivo del filtro)\n{estado}"
+
+
+def cmd_sugerir_nuevas(g: Grafo, args: list[str], d: Descartes) -> str:
+    """Extra 3: sugerencias de u sin las que u descartó."""
+    _args(args, 1, 2, "sugerir_nuevas u [limite]")
+    u = _entero(args[0], "u")
+    limite = _entero(args[1], "limite") if len(args) == 2 else None
+    if limite is not None and limite < 0:
+        raise ValueError("el límite no puede ser negativo")
+    pares = d.sugerir_nuevas(u)
+    mostrados = pares if limite is None else pares[:limite]
+    extra = f" (se muestran {len(mostrados)})" if len(mostrados) < len(pares) else ""
+    return (f"Sugerencias nuevas para {u} (sin descartadas), como (id, amigos_en_comun): "
+            f"{len(pares)}{extra}\n{mostrados}")
+
+
 def _o_ninguno(x: object, texto: str) -> str:
     return texto if x is not None else "ninguno en este conjunto"
 
@@ -213,11 +300,12 @@ def texto_ejemplos(g: Grafo, e: ejemplos.Ejemplos) -> str:
         e.puente, f"{e.puente[0]} {e.puente[1]}: amistad puente con {e.puente[2]} interacciones; "
                   f"eliminarla separa a {e.puente[3]} usuario{'' if e.puente[3] == 1 else 's'}" if e.puente else ""))
     lineas.append("  $prefijo = " + _o_ninguno(e.prefijo, f"{e.prefijo}: prefijo para buscar"))
+    lineas.append("  $sugerido = " + _o_ninguno(e.sugerido, f"{e.sugerido}: primera sugerencia para $hub"))
     return "\n".join(lineas)
 
 
 AYUDA = """Comandos:
-  separacion a b        saltos de amistad entre a y b, o "sin camino"
+  separacion a b [-v]   saltos de amistad entre a y b, o "sin camino"; -v cuenta las cadenas mínimas
   ksaltos u k           usuarios a k saltos o menos de u (sin incluir a u)
   sugerir u [limite]    amigos de amigos de u, por amigos en común (limite solo recorta lo mostrado)
   solida a b [-v]       cadena de máxima solidez Π p(e); -v muestra cada salto
@@ -229,7 +317,14 @@ AYUDA = """Comandos:
   info u                nombre, carrera, semestre y amigos de u
   ejemplos              elige del conjunto cargado un hub, un aislado, un par en componentes
                         distintas, un par cuya cadena más sólida tiene más saltos que la más
-                        corta, un puente y un prefijo; guarda cada uno como $variable
+                        corta, un puente, un prefijo y una sugerencia del hub; guarda cada uno
+                        como $variable
+Extra:
+  comunidades           propagación de etiquetas: grupos, modularidad Q, carrera dominante y
+                        estabilidad con 3 semillas
+  criticas [limite]     puentes (cuántos separan, ★ si unen comunidades) y puntos de articulación
+  descartar u v         u rechaza la sugerencia v (Bloom Filter)
+  sugerir_nuevas u [limite]   sugerencias de u sin las que descartó
   ayuda                 esta lista
   # texto               comentario (se ignora)
   salir                 termina"""
@@ -245,6 +340,12 @@ COMANDOS: dict[str, Callable[[Grafo, list[str]], str]] = {
     "agregar": cmd_agregar,
     "eliminar": cmd_eliminar,
     "info": cmd_info,
+    "comunidades": cmd_comunidades,
+    "criticas": cmd_criticas,
+}
+CON_DESCARTES: dict[str, Callable[[Grafo, list[str], Descartes], str]] = {
+    "descartar": cmd_descartar,
+    "sugerir_nuevas": cmd_sugerir_nuevas,
 }
 
 _VARIABLE = re.compile(r"\$(\w+)")
@@ -263,10 +364,13 @@ def _sustituir(linea: str, variables: dict[str, str]) -> str:
     return _VARIABLE.sub(valor, linea)
 
 
-def ejecutar(g: Grafo, linea: str, variables: dict[str, str] | None = None) -> str | None:
+def ejecutar(g: Grafo, linea: str, variables: dict[str, str] | None = None,
+             descartes: Descartes | None = None) -> str | None:
     """Ejecuta una línea de la REPL y devuelve el texto a imprimir; None = salir.
 
     variables: valores de $nombre; «ejemplos» los rellena (si se pasa un dict).
+    descartes: el Bloom Filter de la sesión; si es None, descartar y
+    sugerir_nuevas usan uno nuevo que se olvida al terminar la llamada.
     El nombre del comando se normaliza como los nombres de usuario: «Separación»
     funciona igual que «separacion».
     Nunca lanza: una entrada inválida produce un mensaje, no un traceback.
@@ -293,6 +397,8 @@ def ejecutar(g: Grafo, linea: str, variables: dict[str, str] | None = None) -> s
             variables.clear()
             variables.update(e.variables())
             return texto_ejemplos(g, e)
+        if cmd in CON_DESCARTES:
+            return CON_DESCARTES[cmd](g, args, descartes if descartes is not None else Descartes(g))
         if cmd not in COMANDOS:
             return f"Comando desconocido: {partes[0]}. Escribe «ayuda»."
         return COMANDOS[cmd](g, args)
@@ -329,6 +435,7 @@ def repl(g: Grafo, lineas: Iterable[str] | None = None) -> None:
     elif lineas is None:
         lineas = sys.stdin
     variables: dict[str, str] = {}
+    descartes = Descartes(g)                    # los descartes duran toda la sesión
     for linea in lineas:
         linea = linea.rstrip("\r\n")
         if not interactivo:
@@ -342,7 +449,7 @@ def repl(g: Grafo, lineas: Iterable[str] | None = None) -> None:
                 except ValueError:
                     pass                        # ejecutar() reporta el error
             print(f"> {eco}")
-        salida = ejecutar(g, linea, variables)
+        salida = ejecutar(g, linea, variables, descartes)
         if salida is None:
             break
         if salida:

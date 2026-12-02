@@ -52,6 +52,20 @@ eliminar $sep_a $sep_b
 agregar $hub 99999999 3
 agregar $hub $aislado -4
 
+# Extra: el temario aplicado a la red (≈ 15 s cada pieza; las salidas obligatorias no cambian)
+# 1. Aleatorizado: propagación de etiquetas, modularidad Q y estabilidad con 3 semillas
+comunidades
+# 2. DFS: puentes con usuarios separados (★ = une comunidades) y puntos de articulación, Tarjan iterativo
+criticas 5
+# 3. Probabilístico: $hub descarta su primera sugerencia (Bloom Filter); sugerir no cambia, sugerir_nuevas la omite
+descartar $hub $sugerido
+sugerir $hub 3
+sugerir_nuevas $hub 3
+descartar $hub $sugerido
+# 4. Programación dinámica: cadenas mínimas distintas; a 2 saltos son los amigos en común
+separacion $hub $sugerido -v
+separacion $hub $puente_b -v
+
 # Entradas inválidas: mensaje, nunca traceback
 separacion uno dos
 ranking

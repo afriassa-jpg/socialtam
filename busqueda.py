@@ -88,3 +88,40 @@ def distancias_desde(g: Grafo, s: int) -> dict[int, int]:
                 dist[v] = du
                 cola.append(v)
     return dist
+
+
+def contar_cadenas_minimas(g: Grafo, a: int, b: int) -> tuple[int, int] | None:
+    """(saltos mínimos, número de cadenas mínimas distintas) entre a y b; None si no hay camino.
+
+    Programación dinámica sobre las capas del BFS: caminos[v] = Σ caminos[u]
+    sobre los predecesores u de v (vecinos con dist[u] = dist[v] − 1), con
+    caminos[a] = 1. Es correcta porque toda cadena mínima a→v pasa justo antes
+    por un predecesor y se divide así sin repetir ni omitir. El BFS saca los
+    vértices por capas: cuando se saca u, ya sumaron todos sus predecesores (capa
+    anterior completa), así que caminos[u] es final y se propaga a sus vecinos de
+    la capa siguiente. Se detiene al sacar el primer vértice de la capa de b.
+    Tiempo O(n + m); espacio O(n). Los conteos pueden crecer exponencialmente con
+    los saltos; los enteros de Python no se desbordan.
+    Casos borde: a == b → (0, 1) (la cadena vacía); componentes distintas → None;
+    id inexistente → ValueError.
+    """
+    g.validar_id(a)
+    g.validar_id(b)
+    if a == b:
+        return 0, 1
+    dist: dict[int, int] = {a: 0}
+    caminos: dict[int, int] = {a: 1}
+    cola = deque([a])
+    while cola:
+        u = cola.popleft()
+        if b in dist and dist[u] >= dist[b]:
+            break                               # la capa anterior a b ya se procesó: caminos[b] es final
+        du = dist[u] + 1
+        for v in g.adj[u]:
+            if v not in dist:
+                dist[v] = du
+                caminos[v] = caminos[u]
+                cola.append(v)
+            elif dist[v] == du:
+                caminos[v] += caminos[u]
+    return (dist[b], caminos[b]) if b in dist else None
