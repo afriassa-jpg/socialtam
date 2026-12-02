@@ -181,12 +181,18 @@ class ComandosFase5(unittest.TestCase):
                   os.devnull]
         rnd = random.Random(2026)
         v: dict[str, str] = {}
-        for _ in range(10_000):
-            linea = " ".join([rnd.choice(comandos)] + [rnd.choice(fichas) for _ in range(rnd.randint(0, 4))])
-            salida = socialtam.ejecutar(g, linea, v)
-            self.assertTrue(salida is None or isinstance(salida, str), linea)
-            if salida:
-                self.assertNotIn("Error inesperado", salida, linea)
+        antes = os.getcwd()
+        with tempfile.TemporaryDirectory() as d:
+            os.chdir(d)                     # «troncal --archivo x» escribe archivos: que no caigan en el repo
+            try:
+                for _ in range(10_000):
+                    linea = " ".join([rnd.choice(comandos)] + [rnd.choice(fichas) for _ in range(rnd.randint(0, 4))])
+                    salida = socialtam.ejecutar(g, linea, v)
+                    self.assertTrue(salida is None or isinstance(salida, str), linea)
+                    if salida:
+                        self.assertNotIn("Error inesperado", salida, linea)
+            finally:
+                os.chdir(antes)
         g.ranking.arbol.verificar()
         self.assertEqual(sorted(g.ranking.top(g.n)), sorted((u, len(a)) for u, a in g.adj.items()))
 
