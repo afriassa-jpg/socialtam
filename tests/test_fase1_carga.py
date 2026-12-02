@@ -297,11 +297,11 @@ class ConjuntoSintetico(unittest.TestCase):
     def test_cli_codigo_de_salida(self):
         script = os.path.join(apoyo.RAIZ, "socialtam.py")
         with tempfile.TemporaryDirectory() as d:
-            p = subprocess.run([sys.executable, script, d], capture_output=True, text=True, cwd=d)
+            p = subprocess.run([sys.executable, script, d], capture_output=True, text=True, cwd=d, stdin=subprocess.DEVNULL)
             self.assertEqual(p.returncode, 1)
             self.assertIn("no existe el archivo", p.stdout)
             self.assertNotIn("Traceback", p.stdout + p.stderr)
-            p = subprocess.run([sys.executable, script, apoyo.PEQUENO], capture_output=True, text=True, cwd=d)
+            p = subprocess.run([sys.executable, script, apoyo.PEQUENO], capture_output=True, text=True, cwd=d, stdin=subprocess.DEVNULL)
             self.assertEqual(p.returncode, 0)
             self.assertIn("Componentes: 3 (mayores: 26, 3, 1)", p.stdout)
 
@@ -312,7 +312,7 @@ class ConjuntoSintetico(unittest.TestCase):
             copia = os.path.join(d, "sorpresa con espacios")
             shutil.copytree(apoyo.GRANDE, copia)
             p = subprocess.run([sys.executable, script, copia], capture_output=True, text=True,
-                               cwd=d, encoding="utf-8")
+                               cwd=d, encoding="utf-8", stdin=subprocess.DEVNULL)
         self.assertEqual(p.returncode, 0, p.stderr)
         self.assertIn("Usuarios: 3,000   Amistades: 19,345", p.stdout)
         self.assertIn("Componentes: 3 (mayores: 2987, 12, 1)", p.stdout)

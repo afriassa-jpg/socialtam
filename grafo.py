@@ -76,7 +76,8 @@ class Grafo:
         return self.usuarios[u].nombre
 
     # ---------- actualización ----------
-    def _validar_id(self, u: object) -> None:
+    def validar_id(self, u: object) -> None:
+        """Lanza ValueError si u no es un entero (bool no cuenta) o no existe. O(1) esperado."""
         if not isinstance(u, int) or isinstance(u, bool):
             raise ValueError(f"el id {u!r} no es un entero")
         if u not in self.adj:
@@ -88,8 +89,8 @@ class Grafo:
         Rechaza con ValueError (y sin modificar nada): a == b, id inexistente,
         ya son amigos, interacciones negativas o no enteras.
         """
-        self._validar_id(a)
-        self._validar_id(b)
+        self.validar_id(a)
+        self.validar_id(b)
         if a == b:
             raise ValueError("un usuario no puede ser amigo de sí mismo")
         if not isinstance(interacciones, int) or isinstance(interacciones, bool):
@@ -107,8 +108,8 @@ class Grafo:
 
         Rechaza con ValueError si algún id no existe o si no son amigos.
         """
-        self._validar_id(a)
-        self._validar_id(b)
+        self.validar_id(a)
+        self.validar_id(b)
         if b not in self.adj[a]:
             raise ValueError(f"{a} y {b} no son amigos")
         w = self.adj[a].pop(b)
