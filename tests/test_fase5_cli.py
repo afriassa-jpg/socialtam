@@ -206,7 +206,8 @@ class ComandosFase5(unittest.TestCase):
 def correr(args: list[str], cwd: str, entrada: bytes | None = None) -> tuple[int, str]:
     p = subprocess.run([sys.executable, SCRIPT, *args], input=entrada, capture_output=True, cwd=cwd,
                        stdin=None if entrada is not None else subprocess.DEVNULL)
-    return p.returncode, (p.stdout + p.stderr).decode("utf-8")
+    # En Windows la salida en modo texto escribe "\r\n"; los tests comparan contra "\n".
+    return p.returncode, (p.stdout + p.stderr).decode("utf-8").replace("\r\n", "\n")
 
 
 class Demo(unittest.TestCase):

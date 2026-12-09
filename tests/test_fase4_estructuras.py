@@ -341,7 +341,7 @@ class OpcionScript(unittest.TestCase):
         env = dict(os.environ, **(env_extra or {}))
         p = subprocess.run([sys.executable, self.SCRIPT, *args], input=entrada, capture_output=True,
                            cwd=cwd, env=env, stdin=None if entrada is not None else subprocess.DEVNULL)
-        return p.returncode, p.stdout.decode("utf-8"), p.stderr.decode("utf-8")
+        return p.returncode, p.stdout.decode("utf-8").replace("\r\n", "\n"), p.stderr.decode("utf-8").replace("\r\n", "\n")
 
     def test_script_utf8_con_bom_y_crlf_desde_otro_directorio(self):
         with tempfile.TemporaryDirectory() as d:
