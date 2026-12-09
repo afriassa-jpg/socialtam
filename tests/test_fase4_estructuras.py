@@ -114,8 +114,14 @@ class BusquedaPrefijo(unittest.TestCase):
             t.insertar(nombre, uid)
         self.assertEqual(t.buscar("mar"), [7, 42, 1000])
         self.assertEqual(t.buscar("marc"), [42, 1000])
-        with self.assertRaises(ValueError):
-            t.insertar("Zoe", 5)        # ids desordenados: rompería el orden de las listas
+        # Insertar un id menor después mantiene el orden ascendente y evita duplicados
+        t.insertar("María López", 5)
+        t.insertar("María López", 5)
+        self.assertEqual(t.buscar("mar"), [5, 7, 42, 1000])
+        # Eliminar quita el id de todos sus prefijos
+        t.eliminar("marco Pérez", 42)
+        self.assertEqual(t.buscar("mar"), [5, 7, 1000])
+        self.assertEqual(t.buscar("marc"), [1000])
 
 
 # ---------- AVL y Skip List ----------
