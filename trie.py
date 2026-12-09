@@ -11,7 +11,6 @@ lineal comparando cada nombre, O(n·p) por consulta (lo prohíbe el enunciado).
 """
 from __future__ import annotations
 
-import bisect
 import unicodedata
 
 
@@ -41,36 +40,27 @@ class Trie:
 
     def __init__(self) -> None:
         self.raiz = _Nodo()
+        self.ultimo_id: int | None = None
         self.nodos = 1
 
     def insertar(self, nombre: str, uid: int) -> None:
-        """Inserta el nombre de uid manteniendo cada lista de ids en orden ascendente.
+        """Inserta el nombre de uid. Tiempo O(L), L = longitud del nombre; espacio O(L) en el peor caso.
 
-        Usa bisect para insertar en orden (sin duplicados), de modo que los ids
-        pueden llegar en cualquier orden. La raíz no guarda ids (el prefijo vacío
-        no es una consulta válida). Un nombre vacío solo se registra.
+        Exige ids estrictamente crecientes (ValueError si no): así cada lista
+        de ids queda ordenada por construcción. La raíz no guarda ids (el
+        prefijo vacío no es una consulta válida). Un nombre vacío solo se registra.
         """
+        if self.ultimo_id is not None and uid <= self.ultimo_id:
+            raise ValueError("los ids deben insertarse en orden ascendente")
+        self.ultimo_id = uid
         nodo = self.raiz
         for c in normalizar(nombre):
             hijo = nodo.hijos.get(c)
             if hijo is None:
                 hijo = nodo.hijos[c] = _Nodo()
                 self.nodos += 1
-            pos = bisect.bisect_left(hijo.ids, uid)
-            if pos == len(hijo.ids) or hijo.ids[pos] != uid:
-                hijo.ids.insert(pos, uid)
+            hijo.ids.append(uid)
             nodo = hijo
-
-    def eliminar(self, nombre: str, uid: int) -> None:
-        """Elimina a uid de todos los prefijos de nombre, si estaba presente."""
-        nodo = self.raiz
-        for c in normalizar(nombre):
-            nodo = nodo.hijos.get(c)
-            if nodo is None:
-                return
-            pos = bisect.bisect_left(nodo.ids, uid)
-            if pos < len(nodo.ids) and nodo.ids[pos] == uid:
-                nodo.ids.pop(pos)
 
     def buscar(self, prefijo: str) -> list[int]:
         """Ids (ascendentes) cuyo nombre completo normalizado empieza con el prefijo normalizado.
